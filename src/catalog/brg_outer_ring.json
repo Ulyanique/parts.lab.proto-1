@@ -1,0 +1,36 @@
+{
+  "id": "brg_outer_ring",
+  "category": "components",
+  "title": "Кольцо наружное подшипника шарикового",
+  "subtitle": "Деталь — радиальный однорядный",
+  "standards": [{ "code": "ISO 15" }, { "code": "ГОСТ 520-2011" }],
+  "materials": ["bearing_steel"],
+  "params": [
+    { "id": "D", "label": "Наружный диаметр D", "type": "number", "unit": "мм", "default": 47, "min": 8, "max": 400, "step": 1 },
+    { "id": "B", "label": "Ширина B", "type": "number", "unit": "мм", "default": 14, "min": 3, "max": 60, "step": 0.5 },
+    { "id": "dm", "label": "Диаметр центров шариков dm", "type": "number", "unit": "мм", "default": 33.5, "min": 5, "max": 300, "step": 0.5 },
+    { "id": "Dw", "label": "Диаметр шарика Dw", "type": "number", "unit": "мм", "default": 7.938, "min": 1.5, "max": 30, "step": 0.001 },
+    { "id": "r", "label": "Фаска r, min", "type": "number", "unit": "мм", "default": 1, "min": 0.1, "max": 3, "step": 0.1 }
+  ],
+  "vars": { "Ro": "dm/2+0.18*Dw", "Rg": "0.52*Dw", "gc": "dm/2-0.02*Dw", "zh": "sqrt(Rg*Rg-(Ro-gc)*(Ro-gc))" },
+  "designation": "`Кольцо наружное D=${D}`",
+  "dims": [
+    { "k": "D", "name": "Наружный диаметр", "v": "D" },
+    { "k": "D₁", "name": "Диаметр буртика", "v": "2*Ro" },
+    { "k": "B", "name": "Ширина", "v": "B" },
+    { "k": "r", "name": "Фаска", "v": "r" }
+  ],
+  "bodies": [
+    {
+      "name": "Кольцо наружное",
+      "material": "=material",
+      "tree": {
+        "op": "revolve",
+        "path": [
+          ["M", "Ro+r", "-B/2"], ["L", "D/2-r", "-B/2"], ["L", "D/2", "-B/2+r"], ["L", "D/2", "B/2-r"], ["L", "D/2-r", "B/2"],
+          ["L", "Ro+r", "B/2"], ["L", "Ro", "B/2-r"], ["L", "Ro", "zh"], ["A", "Ro", "-zh", "gc", 0], ["L", "Ro", "-B/2+r"], ["Z"]
+        ]
+      }
+    }
+  ]
+}

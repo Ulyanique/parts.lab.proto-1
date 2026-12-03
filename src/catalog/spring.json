@@ -1,0 +1,48 @@
+{
+  "id": "din2095_spring",
+  "category": "springs",
+  "title": "Пружина сжатия цилиндрическая",
+  "subtitle": "Проволока круглого сечения, концы поджаты и шлифованы",
+  "standards": [
+    { "code": "DIN EN 13906-1" },
+    { "code": "DIN 2095", "note": "допуски" },
+    { "code": "ГОСТ 13764-86", "note": "общие требования" }
+  ],
+  "note": "n — число рабочих витков, полное число витков nt = n + 2. Шаг p = (L₀ − 1,5·d)/n (концы поджаты и шлифованы). Правая навивка.",
+  "materials": ["spring_steel", "stainless_a2", "steel_black"],
+  "params": [
+    { "id": "d", "label": "Диаметр проволоки d", "type": "choice", "unit": "мм", "default": 1.5, "options": [0.5, 0.6, 0.8, 1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6] },
+    { "id": "Do", "label": "Наружный диаметр D", "type": "number", "unit": "мм", "default": 16, "min": 3, "max": 80, "step": 0.5 },
+    { "id": "L0", "label": "Длина свободная L₀", "type": "number", "unit": "мм", "default": 40, "min": 5, "max": 250, "step": 1 },
+    { "id": "n", "label": "Рабочих витков n", "type": "number", "default": 6, "min": 2, "max": 20, "step": 0.5 }
+  ],
+  "vars": {
+    "Dm": "Do-d",
+    "p": "max((L0-1.5*d)/n, 1.06*d)",
+    "pe": "1.02*d",
+    "idx": "Dm/d"
+  },
+  "designation": "`Пружина ${d}×${Do}×${L0}`",
+  "dims": [
+    { "k": "d", "name": "Диаметр проволоки", "v": "d" },
+    { "k": "D", "name": "Наружный диаметр", "v": "Do" },
+    { "k": "Dm", "name": "Средний диаметр", "v": "Dm" },
+    { "k": "L₀", "name": "Свободная длина", "v": "L0" },
+    { "k": "n", "name": "Рабочих витков", "v": "n", "unit": "шт" },
+    { "k": "p", "name": "Шаг", "v": "p" },
+    { "k": "c", "name": "Индекс пружины Dm/d", "v": "idx", "unit": "" }
+  ],
+  "bodies": [
+    {
+      "name": "Пружина",
+      "material": "=material",
+      "tree": {
+        "op": "intersect",
+        "children": [
+          { "op": "helix", "R": "Dm/2", "wire": "d", "pitch": [[1, "pe"], ["n", "p"], [1, "pe"]], "z0": "-0.25*d", "perTurn": 56 },
+          { "op": "cylinder", "r": "Do/2+1", "z0": 0, "z1": "L0", "seg": 24 }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "iso2338",
+  "category": "fasteners",
+  "title": "Штифт цилиндрический",
+  "subtitle": "Допуск m6 / h8, незакалённый",
+  "standards": [
+    { "code": "ISO 2338" },
+    { "code": "DIN 7" },
+    { "code": "ГОСТ 3128-70" }
+  ],
+  "materials": ["steel_plain", "steel_zinc", "stainless_a2", "brass"],
+  "params": [
+    { "id": "size", "label": "Диаметр d", "type": "table" },
+    { "id": "length", "label": "Длина l", "type": "choice", "unit": "мм", "default": 20,
+      "options": [4,5,6,8,10,12,14,16,18,20,22,24,26,28,30,32,35,40,45,50,55,60,70,80,90,100],
+      "filter": "v>=lmin && v<=lmax" }
+  ],
+  "table": {
+    "2":  { "d": 2,  "c": 0.35, "lmin": 6,  "lmax": 20 },
+    "3":  { "d": 3,  "c": 0.5,  "lmin": 8,  "lmax": 30 },
+    "4":  { "d": 4,  "c": 0.63, "lmin": 8,  "lmax": 40 },
+    "5":  { "d": 5,  "c": 0.8,  "lmin": 10, "lmax": 50 },
+    "6":  { "d": 6,  "c": 1,    "lmin": 12, "lmax": 60 },
+    "8":  { "d": 8,  "c": 1.2,  "lmin": 14, "lmax": 80 },
+    "10": { "d": 10, "c": 1.6,  "lmin": 18, "lmax": 100 },
+    "12": { "d": 12, "c": 2,    "lmin": 22, "lmax": 100 },
+    "16": { "d": 16, "c": 2.5,  "lmin": 26, "lmax": 100 },
+    "20": { "d": 20, "c": 3,    "lmin": 35, "lmax": 100 }
+  },
+  "designation": "`Штифт ${d}×${length} (ISO 2338)`",
+  "dims": [
+    { "k": "d", "name": "Диаметр", "v": "d" },
+    { "k": "l", "name": "Длина", "v": "length" },
+    { "k": "c", "name": "Фаска торца ≈", "v": "c" }
+  ],
+  "bodies": [
+    {
+      "name": "Штифт",
+      "material": "=material",
+      "tree": {
+        "op": "revolve",
+        "path": [["M", 0, 0], ["L", "d/2-c", 0], ["L", "d/2", "c"], ["L", "d/2", "length-c"], ["L", "d/2-c", "length"], ["L", 0, "length"], ["Z"]]
+      }
+    }
+  ]
+}

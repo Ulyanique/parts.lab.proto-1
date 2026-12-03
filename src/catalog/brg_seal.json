@@ -1,0 +1,23 @@
+{
+  "id": "brg_seal",
+  "category": "components",
+  "title": "Уплотнение / шайба защитная подшипника",
+  "subtitle": "Деталь — кольцо профильного сечения (2RS / ZZ)",
+  "standards": [{ "code": "ISO 15", "note": "суффиксы 2RS, 2RSR, ZZ" }],
+  "materials": ["nbr", "steel_plain", "fkm"],
+  "params": [
+    { "id": "Ri", "label": "Внутренний радиус", "type": "number", "unit": "мм", "default": 12, "min": 2, "max": 150, "step": 0.1 },
+    { "id": "Ro", "label": "Наружный радиус", "type": "number", "unit": "мм", "default": 21, "min": 3, "max": 200, "step": 0.1 },
+    { "id": "t", "label": "Толщина", "type": "number", "unit": "мм", "default": 0.7, "min": 0.2, "max": 2, "step": 0.1 }
+  ],
+  "vars": { "lipr": "Ri+max(0.6,(Ro-Ri)*0.2)" },
+  "designation": "`Уплотнение ${2*Ri}/${2*Ro}`",
+  "dims": [{ "k": "t", "name": "Толщина", "v": "t" }],
+  "bodies": [
+    {
+      "name": "Уплотнение",
+      "material": "=material",
+      "tree": { "op": "revolve", "path": [["M", "Ri", 0], ["L", "Ro", 0], ["L", "Ro", "t"], ["L", "lipr", "t"], ["L", "Ri", "t*0.4"], ["Z"]] }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "iso3601_oring",
+  "category": "seals",
+  "title": "Кольцо уплотнительное круглого сечения",
+  "subtitle": "Торообразное, неподвижное/подвижное уплотнение",
+  "standards": [
+    { "code": "ISO 3601-1" },
+    { "code": "DIN 3771" },
+    { "code": "ГОСТ 9833-73", "note": "размеры d₁×d₂ по ряду" }
+  ],
+  "materials": ["nbr", "fkm", "epdm", "silicone"],
+  "params": [
+    { "id": "d1", "label": "Внутренний диаметр d₁", "type": "number", "unit": "мм", "default": 20, "min": 3, "max": 300, "step": 0.5 },
+    { "id": "d2", "label": "Сечение d₂", "type": "choice", "unit": "мм", "default": 2.5, "options": [1, 1.5, 1.78, 2, 2.4, 2.5, 2.62, 3, 3.53, 4, 5, 5.33, 6.99] }
+  ],
+  "designation": "`Кольцо ${d1}×${d2} (ISO 3601)`",
+  "dims": [
+    { "k": "d₁", "name": "Внутренний диаметр", "v": "d1" },
+    { "k": "d₂", "name": "Диаметр сечения", "v": "d2" },
+    { "k": "D", "name": "Наружный диаметр", "v": "d1+2*d2" }
+  ],
+  "bodies": [{ "name": "Кольцо", "material": "=material", "tree": { "op": "torus", "R": "d1/2+d2/2", "r": "d2/2", "seg": 128, "sec": 40 } }]
+}
