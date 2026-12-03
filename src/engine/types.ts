@@ -69,7 +69,6 @@ export interface PartDef {
   designation?: string;
   bodies?: BodyDef[];
   assembly?: AsmEntry[];
-  hidden?: boolean;
 }
 
 export interface Body {
@@ -84,7 +83,6 @@ export interface Body {
 export interface BuildResult {
   def: PartDef;
   params: Record<string, string | number>;
-  scope: Record<string, any>;
   designation: string;
   dims: { k: string; name: string; value: number; unit: string }[];
   bodies: Body[];

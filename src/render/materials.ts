@@ -125,7 +125,7 @@ export function getMaterial(id: string, textures = true): THREE.MeshPhysicalMate
 
 /* ---------- студийное окружение для PMREM ---------- */
 
-export function makeEnvironment(renderer: THREE.WebGLRenderer): THREE.Texture {
+export function makeEnvironment(renderer: THREE.WebGLRenderer): THREE.WebGLRenderTarget {
   const scene = new THREE.Scene();
   const dome = new THREE.Mesh(
     new THREE.SphereGeometry(60, 48, 24),
@@ -162,5 +162,12 @@ export function makeEnvironment(renderer: THREE.WebGLRenderer): THREE.Texture {
   const pm = new THREE.PMREMGenerator(renderer);
   const rt = pm.fromScene(scene, 0.015, 0.1, 200);
   pm.dispose();
-  return rt.texture;
+  // временная сцена больше не нужна — освобождаем её геометрии и материалы
+  scene.traverse((o) => {
+    const m = o as THREE.Mesh;
+    if (!m.isMesh) return;
+    m.geometry.dispose();
+    (m.material as THREE.Material).dispose();
+  });
+  return rt;
 }

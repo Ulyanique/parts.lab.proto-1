@@ -1,0 +1,162 @@
+import { registry } from "../catalog";
+import { buildPart } from "./build";
+import type { BuildRequest, BuildResponse } from "./buildProtocol";
+import { deserializeResult, disposeResult } from "./transfer";
+import type { BuildResult, PartDef } from "./types";
+import BuildWorker from "./build.worker?worker&inline";
+
+/**
+ * Клиент сборки моделей.
+ *
+ * Сборка идёт в Web Worker, поэтому интерфейс не подвисает на тяжёлых деталях
+ * (до нескольких секунд). Пока воркер занят, новый запрос заменяет ожидающий:
+ * промежуточные значения параметров не копятся в очереди. Результаты кэшируются
+ * (LRU), при вытеснении освобождаются GPU-буферы. Если воркер недоступен
+ * (CSP, старый браузер, ошибка загрузки), сборка выполняется в основном потоке.
+ */
+
+export interface BuildOutcome {
+  result: BuildResult;
+  /** время сборки, мс */
+  ms: number;
+}
+
+/** Запрос отменён более новым запросом */
+export class BuildCancelled extends Error {
+  constructor() {
+    super("Сборка отменена");
+    this.name = "BuildCancelled";
+  }
+}
+
+type Job = {
+  key: string;
+  def: PartDef;
+  params: Record<string, string | number>;
+  resolve: (o: BuildOutcome) => void;
+  reject: (e: Error) => void;
+};
+
+const MAX_CACHE = 24;
+const cache = new Map<string, BuildOutcome>();
+const inflight = new Map<string, Promise<BuildOutcome>>();
+let worker: Worker | null = null;
+let workerBroken = false;
+let seq = 0;
+let active: { id: number; job: Job } | null = null;
+let queued: Job | null = null;
+
+function remember(key: string, outcome: BuildOutcome) {
+  cache.set(key, outcome);
+  if (cache.size > MAX_CACHE) {
+    const oldest = cache.keys().next().value as string;
+    const dropped = cache.get(oldest)!;
+    cache.delete(oldest);
+    disposeResult(dropped.result);
+  }
+}
+
+function settle(outcome?: BuildOutcome, error?: Error) {
+  const a = active;
+  if (!a) return;
+  active = null;
+  if (outcome) {
+    remember(a.job.key, outcome);
+    a.job.resolve(outcome);
+  } else a.job.reject(error!);
+  if (queued) {
+    const next = queued;
+    queued = null;
+    run(next);
+  }
+}
+
+function runHere(job: Job) {
+  active = { id: ++seq, job };
+  // не в текущем макротаске, чтобы интерфейс успел показать индикатор
+  setTimeout(() => {
+    try {
+      const t0 = performance.now();
+      const result = buildPart(job.def, job.params, registry);
+      settle({ result, ms: performance.now() - t0 });
+    } catch (err) {
+      settle(undefined, err as Error);
+    }
+  }, 0);
+}
+
+function run(job: Job) {
+  const w = ensureWorker();
+  if (!w) {
+    runHere(job);
+    return;
+  }
+  const id = ++seq;
+  active = { id, job };
+  const req: BuildRequest = { id, partId: job.def.id, params: job.params };
+  w.postMessage(req);
+}
+
+function ensureWorker(): Worker | null {
+  if (worker || workerBroken) return worker;
+  try {
+    worker = new BuildWorker();
+    worker.onmessage = (e: MessageEvent<BuildResponse>) => {
+      const m = e.data;
+      if (!active || m.id !== active.id) return;
+      if ("error" in m) settle(undefined, new Error(m.error));
+      else settle({ result: deserializeResult(m.result), ms: m.ms });
+    };
+    worker.onerror = (e) => {
+      // воркер не запустился или упал: текущий и ожидающий запросы выполняем в основном потоке
+      console.warn("Web Worker сборки недоступен, переходим в основной поток:", e.message);
+      workerBroken = true;
+      worker?.terminate();
+      worker = null;
+      const a = active;
+      active = null;
+      if (a) runHere(a.job);
+      if (queued) {
+        const next = queued;
+        queued = null;
+        run(next);
+      }
+    };
+  } catch (err) {
+    console.warn("Web Worker сборки недоступен:", err);
+    workerBroken = true;
+    worker = null;
+  }
+  return worker;
+}
+
+/**
+ * Собирает модель (или возвращает её из кэша). key — ключ кэша: часть + параметры.
+ * Отклоняется с BuildCancelled, если запрос вытеснен более новым.
+ */
+export function requestBuild(def: PartDef, params: Record<string, string | number>, key: string): Promise<BuildOutcome> {
+  const hit = cache.get(key);
+  if (hit) {
+    cache.delete(key);
+    cache.set(key, hit);
+    return Promise.resolve(hit);
+  }
+  const again = inflight.get(key);
+  if (again) return again;
+  const promise = new Promise<BuildOutcome>((resolve, reject) => {
+    const job: Job = { key, def, params, resolve, reject };
+    if (active) {
+      queued?.reject(new BuildCancelled());
+      queued = job;
+    } else run(job);
+  });
+  inflight.set(key, promise);
+  const done = () => {
+    if (inflight.get(key) === promise) inflight.delete(key);
+  };
+  promise.then(done, done);
+  return promise;
+}
+
+// запускаем воркер заранее, чтобы он загрузился параллельно с первым рендером
+ensureWorker();

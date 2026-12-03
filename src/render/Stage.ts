@@ -34,6 +34,8 @@ export class Stage {
   section = { on: false, axis: "y" as SectionAxis, t: 0 };
   plane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 0);
   private raf = 0;
+  private disposed = false;
+  private env: THREE.WebGLRenderTarget;
   private ro: ResizeObserver;
   private el: HTMLElement;
 
@@ -52,7 +54,8 @@ export class Stage {
     el.appendChild(r.domElement);
     r.domElement.style.display = "block";
 
-    this.scene.environment = makeEnvironment(r);
+    this.env = makeEnvironment(r);
+    this.scene.environment = this.env.texture;
     this.scene.environmentIntensity = 1.0;
 
     this.camera = new THREE.PerspectiveCamera(26, 1, 0.1, 5000);
@@ -61,6 +64,8 @@ export class Stage {
     this.controls.dampingFactor = 0.08;
     this.controls.rotateSpeed = 0.7;
     this.controls.zoomSpeed = 0.9;
+    // отрисовка по требованию: кадр нужен только когда что-то изменилось
+    this.controls.addEventListener("change", this.request);
 
     this.model.rotation.x = -Math.PI / 2; // ось детали Z → вертикаль Y
     this.holder.add(this.model);
@@ -104,13 +109,20 @@ export class Stage {
     this.ro = new ResizeObserver(() => this.resize());
     this.ro.observe(el);
     this.resize();
-    const loop = () => {
-      this.raf = requestAnimationFrame(loop);
-      this.controls.update();
-      this.renderer.render(this.scene, this.camera);
-    };
-    loop();
   }
+
+  /** Запланировать один кадр (если он ещё не запланирован) */
+  private request = () => {
+    if (this.raf || this.disposed) return;
+    this.raf = requestAnimationFrame(this.frame);
+  };
+
+  private frame = () => {
+    this.raf = 0;
+    // update() при затухании движения вызывает событие change → следующий кадр
+    this.controls.update();
+    this.renderer.render(this.scene, this.camera);
+  };
 
   resize() {
     const w = this.el.clientWidth || 1, h = this.el.clientHeight || 1;
@@ -119,14 +131,22 @@ export class Stage {
     this.renderer.domElement.style.height = "100%";
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
+    this.request();
   }
 
+  /** Убирает модель и освобождает GPU-буферы её геометрий */
   clear() {
+    const done = new Set<THREE.BufferGeometry>();
     for (const it of this.items) {
-      this.model.remove(it.mesh);
-      this.model.remove(it.cap);
+      this.model.remove(it.mesh, it.cap);
+      const geo = it.mesh.geometry;
+      if (!done.has(geo)) {
+        done.add(geo);
+        geo.dispose();
+      }
     }
     this.items = [];
+    this.request();
   }
 
   setModel(res: BuildResult, keepView: boolean) {
@@ -199,6 +219,7 @@ export class Stage {
 
     this.applyWire();
     this.applySection();
+    this.request();
   }
 
   resetView() {
@@ -206,6 +227,8 @@ export class Stage {
     const dist = (this.radius / Math.sin(THREE.MathUtils.degToRad(this.camera.fov / 2))) * 1.05;
     this.camera.position.copy(this.center).addScaledVector(dir, dist);
     this.controls.target.copy(this.center);
+    this.controls.update();
+    this.request();
   }
 
   private applyMatrices(f: number) {
@@ -223,11 +246,13 @@ export class Stage {
   setExplode(f: number) {
     this.explodeF = f;
     this.applyMatrices(f);
+    this.request();
   }
 
   setWireframe(w: boolean) {
     this.wire = w;
     this.applyWire();
+    this.request();
   }
 
   private applyWire() {
@@ -237,6 +262,7 @@ export class Stage {
   setSection(on: boolean, axis: SectionAxis, t: number) {
     this.section = { on, axis, t };
     this.applySection();
+    this.request();
   }
 
   private applySection() {
@@ -260,10 +286,27 @@ export class Stage {
   }
 
   dispose() {
+    this.disposed = true;
     cancelAnimationFrame(this.raf);
+    this.raf = 0;
     this.ro.disconnect();
+    this.controls.removeEventListener("change", this.request);
     this.controls.dispose();
+    this.clear();
+    this.scene.environment = null;
+    this.env.dispose();
+    for (const m of this.mats) m.dispose();
+    this.mats.clear();
+    this.capMat.dispose();
+    this.ground.geometry.dispose();
+    (this.ground.material as THREE.Material).dispose();
+    const blobMat = this.blob.material as THREE.MeshBasicMaterial;
+    blobMat.map?.dispose();
+    blobMat.dispose();
+    this.blob.geometry.dispose();
+    this.key.shadow.map?.dispose();
     this.renderer.dispose();
+    this.renderer.forceContextLoss();
     this.renderer.domElement.remove();
   }
 }

@@ -61,7 +61,7 @@
           {
             "op": "intersect",
             "children": [
-              { "op": "prism", "sides": 6, "af": "S", "z0": "-k-1", "z1": 1 },
+              { "op": "prism", "sides": 6, "af": "S", "z0": "-k-1", "z1": "rf+1" },
               {
                 "op": "revolve",
                 "path": [

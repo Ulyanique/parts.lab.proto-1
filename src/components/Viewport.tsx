@@ -28,10 +28,11 @@ export default function Viewport({ result, keepView, wire, section, explode, onS
   }, []);
 
   useEffect(() => {
-    if (stage.current && result) {
+    if (!stage.current) return;
+    if (result) {
       stage.current.setExplode(explode);
       stage.current.setModel(result, keepView);
-    }
+    } else stage.current.clear();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [result]);
 
