@@ -11,7 +11,8 @@
     "lint": "eslint .",
     "test": "vitest run",
     "check": "tsx scripts/check.ts",
-    "sweep": "tsx scripts/sweep.ts"
+    "sweep": "tsx scripts/sweep.ts",
+    "crosscheck": "tsx scripts/crosscheck.ts"
   },
   "dependencies": {
     "react": "19.2.6",
