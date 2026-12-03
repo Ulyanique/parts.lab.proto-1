@@ -1,11 +1,12 @@
 import { useMemo, useState } from "react";
-import { CATEGORIES, ORDER, registry } from "../catalog";
+import pkg from "../../package.json";
+import { CATEGORIES, PART_IDS, registry } from "../catalog";
 
 export default function Sidebar({ current, onSelect }: { current: string; onSelect: (id: string) => void }) {
   const [q, setQ] = useState("");
   const groups = useMemo(() => {
     const ql = q.trim().toLowerCase();
-    const parts = ORDER.map((id) => registry[id]).filter(Boolean);
+    const parts = PART_IDS.map((id) => registry[id]);
     return CATEGORIES.map((c) => ({
       ...c,
       items: parts.filter(
@@ -21,7 +22,7 @@ export default function Sidebar({ current, onSelect }: { current: string; onSele
       <div className="px-5 pt-5 pb-4 border-b border-line">
         <div className="flex items-baseline justify-between">
           <h1 className="text-[13px] font-medium tracking-[0.02em] text-ink">Каталог деталей</h1>
-          <span className="mono text-[10px] text-faint">v1.0</span>
+          <span className="mono text-[10px] text-faint">v{pkg.version}</span>
         </div>
         <p className="mt-1 text-[11px] text-dim leading-snug">Параметрический генератор · ISO / DIN / ГОСТ</p>
         <input className="field mt-4" placeholder="Поиск: 4017, DIN 912, подшипник…" value={q} onChange={(e) => setQ(e.target.value)} />

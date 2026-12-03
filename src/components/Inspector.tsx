@@ -4,12 +4,7 @@ import { optLabel, optValue, paramOptions } from "../engine/params";
 import type { Stats } from "../engine/stats";
 import type { BuildResult, ParamDef, PartDef } from "../engine/types";
 import type { ExportKind } from "../engine/export";
-
-export const fmt = (v: number, d = 3) => {
-  if (!isFinite(v)) return "—";
-  const s = v.toFixed(d);
-  return s.includes(".") ? s.replace(/0+$/, "").replace(/\.$/, "") : s;
-};
+import { fmt } from "../utils/format";
 
 function Section({ title, children, right }: { title: string; children: React.ReactNode; right?: React.ReactNode }) {
   return (
@@ -47,6 +42,7 @@ interface Props {
   def: PartDef;
   params: Record<string, string | number>;
   setParam: (id: string, v: string | number) => void;
+  onReset: () => void;
   result: BuildResult | null;
   stats: Stats | null;
   busy: boolean;
@@ -56,7 +52,7 @@ interface Props {
   onSnapshot: () => void;
 }
 
-export default function Inspector({ def, params, setParam, result, stats, busy, error, genMs, onExport, onSnapshot }: Props) {
+export default function Inspector({ def, params, setParam, onReset, result, stats, busy, error, genMs, onExport, onSnapshot }: Props) {
   const [showAll, setShowAll] = useState(false);
   const matId = String(params.material ?? def.material ?? def.materials?.[0] ?? "");
   const single = !def.assembly && def.materials && def.materials.length > 0;
@@ -70,7 +66,14 @@ export default function Inspector({ def, params, setParam, result, stats, busy, 
       </div>
 
       <div className="flex-1 overflow-y-auto min-h-0">
-        <Section title="Параметры">
+        <Section
+          title="Параметры"
+          right={
+            <button className="text-[10px] text-dim hover:text-ink" onClick={onReset} title="Вернуть значения по умолчанию">
+              сбросить
+            </button>
+          }
+        >
           <div className="space-y-3">
             {def.params.map((p) => {
               const v = params[p.id];

@@ -101,8 +101,8 @@ export function pathToSegs(path: any[][]): Seg[] {
       const p: P2 = [c[1], c[2]];
       const cc: P2 = [c[3], c[4]];
       const R = Math.hypot(cur[0] - cc[0], cur[1] - cc[1]);
-      let a0 = Math.atan2(cur[1] - cc[1], cur[0] - cc[0]);
-      let a1 = Math.atan2(p[1] - cc[1], p[0] - cc[0]);
+      const a0 = Math.atan2(cur[1] - cc[1], cur[0] - cc[0]);
+      const a1 = Math.atan2(p[1] - cc[1], p[0] - cc[0]);
       let da = a1 - a0;
       while (da > Math.PI) da -= 2 * Math.PI;
       while (da < -Math.PI) da += 2 * Math.PI;

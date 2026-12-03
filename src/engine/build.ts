@@ -2,6 +2,7 @@ import * as THREE from "three";
 import { Brush, Evaluator, ADDITION, SUBTRACTION, INTERSECTION } from "three-bvh-csg";
 import { ev, makeScope, num, Scope } from "./expr";
 import { MB, box, helixCircle, helixRect, lathe, pathToSegs, prism, sphereSegs, threadRod, torus, triCount, volumeOf } from "./mesh";
+import { repairGeometry } from "./topology";
 import type { AsmEntry, Body, BuildResult, PartDef, Registry } from "./types";
 
 /* ------------------------------------------------------------------ */
@@ -12,7 +13,11 @@ const evaluator = new Evaluator();
 evaluator.useGroups = false;
 evaluator.attributes = ["position", "normal"];
 
+/** Признак: при построении текущего тела применялся CSG (его результат нужно «чинить») */
+let csgUsed = false;
+
 function csg(op: number, a: THREE.BufferGeometry, b: THREE.BufferGeometry): THREE.BufferGeometry {
+  csgUsed = true;
   const A = new Brush(a);
   const B = new Brush(b);
   A.updateMatrixWorld();
@@ -25,6 +30,10 @@ function csg(op: number, a: THREE.BufferGeometry, b: THREE.BufferGeometry): THRE
 }
 
 const fold = (op: number, list: THREE.BufferGeometry[]) => list.reduce((acc, g) => csg(op, acc, g));
+/** Список геометрий → одно тело. union возвращает список, чтобы не сворачивать CSG без нужды,
+ *  но там, где нужен именно один операнд, список обязан быть слит: иначе пересекающиеся
+ *  части дают двойной объём и вложенные оболочки. */
+const merge = (list: THREE.BufferGeometry[]) => (list.length === 1 ? list[0] : fold(ADDITION, list));
 
 /* ------------------------------------------------------------------ */
 /* Дерево операций                                                     */
@@ -100,15 +109,15 @@ function evalNode(node: any, scope: Scope): THREE.BufferGeometry[] {
       if (!kids.length) throw new Error(`${node.op}: нет операндов`);
       if (node.op === "union") out = kids.flat();
       else {
-        const first = fold(ADDITION, kids[0]);
-        const rest = kids.slice(1).flat();
+        const first = merge(kids[0]);
+        const rest = kids.slice(1).map(merge);
         out = [rest.reduce((acc, g) => csg(node.op === "subtract" ? SUBTRACTION : INTERSECTION, acc, g), first)];
       }
       break;
     }
     case "array": {
       const count = n("count");
-      const child = evalNode(node.child, scope);
+      const child = merge(evalNode(node.child, scope));
       const start = node.start !== undefined ? n("start") : 0;
       out = [];
       for (let k = 0; k < count; k++) {
@@ -118,7 +127,7 @@ function evalNode(node: any, scope: Scope): THREE.BufferGeometry[] {
           const st = ev(node.step, scope) as number[];
           M.premultiply(new THREE.Matrix4().makeTranslation(st[0] * k, st[1] * k, st[2] * k));
         }
-        for (const g of child) out.push(g.clone().applyMatrix4(M));
+        out.push(child.clone().applyMatrix4(M));
       }
       break;
     }
@@ -129,11 +138,13 @@ function evalNode(node: any, scope: Scope): THREE.BufferGeometry[] {
   return out;
 }
 
-export function buildTree(tree: any, scope: Scope): THREE.BufferGeometry {
+export function buildTree(tree: any, scope: Scope, repair = true): THREE.BufferGeometry {
+  csgUsed = false;
   const list = evalNode(tree, scope);
-  if (list.length === 1) return list[0];
   // несвязанные части одного тела → объединяем CSG
-  return fold(ADDITION, list);
+  const g = merge(list);
+  // CSG оставляет T-стыки: свариваем вершины, чтобы тело было замкнутым
+  return repair && csgUsed ? repairGeometry(g) : g;
 }
 
 /* ------------------------------------------------------------------ */
@@ -213,7 +224,7 @@ export function buildPart(def: PartDef, user: Record<string, string | number>, r
             matrix: M.clone().multiply(sb.matrix),
             material: e.material ? matOf(e.material, scope) : sb.material,
             volume: sb.volume,
-            explode: e.array ? ex : ex,
+            explode: ex,
           });
         }
       }
@@ -221,12 +232,8 @@ export function buildPart(def: PartDef, user: Record<string, string | number>, r
   }
   const dims = (def.dims ?? []).map((d) => ({ k: d.k, name: d.name, value: Number(ev(d.v, scope)), unit: d.unit ?? "мм" }));
   let tris = 0;
-  const seen = new Set<THREE.BufferGeometry>();
-  for (const b of bodies) {
-    if (!seen.has(b.geo)) { seen.add(b.geo); }
-    tris += triCount(b.geo);
-  }
-  return { def, params, scope, designation, dims, bodies, isAssembly: !!def.assembly, tris };
+  for (const b of bodies) tris += triCount(b.geo);
+  return { def, params, designation, dims, bodies, isAssembly: !!def.assembly, tris };
 }
 
 export { MB };

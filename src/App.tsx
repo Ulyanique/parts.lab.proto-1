@@ -1,27 +1,27 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { registry } from "./catalog";
-import { buildPart, defaultParams } from "./engine/build";
+import { defaultParams } from "./engine/build";
+import { BuildCancelled, requestBuild } from "./engine/buildClient";
 import { exportModel, ExportKind } from "./engine/export";
 import { normalizeParams } from "./engine/params";
 import { computeStats } from "./engine/stats";
 import type { BuildResult } from "./engine/types";
 import type { Stage, SectionAxis } from "./render/Stage";
+import { buildHash, readUrl, UrlState } from "./state/url";
 import Sidebar from "./components/Sidebar";
 import Inspector from "./components/Inspector";
 import Viewport from "./components/Viewport";
 
-const cache = new Map<string, BuildResult>();
+const readState = (): UrlState => readUrl(location.hash, registry, localStorage.getItem("part") ?? "iso4017");
 
 export default function App() {
-  const [partId, setPartId] = useState<string>(() => localStorage.getItem("part") && registry[localStorage.getItem("part")!] ? localStorage.getItem("part")! : "iso4017");
-  const [store, setStore] = useState<Record<string, Record<string, string | number>>>({});
+  const [state, setState] = useState<UrlState>(readState);
+  const { partId, store } = state;
   const def = registry[partId];
   const params = useMemo(() => normalizeParams(def, { ...defaultParams(def), ...(store[partId] ?? {}) }), [def, store, partId]);
 
-  const [result, setResult] = useState<BuildResult | null>(null);
-  const [busy, setBusy] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-  const [ms, setMs] = useState(0);
+  // результат последней завершённой сборки: key, модель, ошибка, время
+  const [built, setBuilt] = useState<{ key: string; result: BuildResult | null; error: string | null; ms: number } | null>(null);
   const lastPart = useRef<string>("");
   const [keepView, setKeepView] = useState(false);
 
@@ -32,63 +32,90 @@ export default function App() {
 
   const key = partId + JSON.stringify(params);
 
+  const busy = !built || built.key !== key;
+  const result = built?.result ?? null;
+  const error = built && built.key === key ? built.error : null;
+  const ms = built?.ms ?? 0;
+
+  // сборка модели в Web Worker; устаревший результат игнорируется
   useEffect(() => {
-    setBusy(true);
-    const h = setTimeout(() => {
-      try {
-        let r = cache.get(key);
-        const t0 = performance.now();
-        if (!r) {
-          r = buildPart(def, params, registry);
-          cache.set(key, r);
-          if (cache.size > 24) cache.delete(cache.keys().next().value!);
-        }
-        setMs(performance.now() - t0);
+    let cancelled = false;
+    requestBuild(def, params, key).then(
+      ({ result: r, ms: buildMs }) => {
+        if (cancelled) return;
         setKeepView(lastPart.current === partId);
         lastPart.current = partId;
-        setError(null);
-        setResult(r);
-      } catch (e) {
+        setBuilt({ key, result: r, error: null, ms: buildMs });
+      },
+      (e: unknown) => {
+        if (cancelled || e instanceof BuildCancelled) return;
         console.error(e);
-        setError((e as Error).message);
+        // старая модель не соответствует параметрам — не показываем её
+        setBuilt({ key, result: null, error: (e as Error).message, ms: 0 });
       }
-      setBusy(false);
-    }, 30);
-    return () => clearTimeout(h);
+    );
+    return () => {
+      cancelled = true;
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
+
+  // адрес страницы отражает деталь и параметры
+  useEffect(() => {
+    const hash = buildHash(def, params);
+    if (location.hash !== hash) history.replaceState(null, "", hash);
+  }, [def, params]);
+
+  useEffect(() => {
+    const onNav = () => setState(readState());
+    addEventListener("popstate", onNav);
+    addEventListener("hashchange", onNav);
+    return () => {
+      removeEventListener("popstate", onNav);
+      removeEventListener("hashchange", onNav);
+    };
+  }, []);
 
   const stats = useMemo(() => (result ? computeStats(result) : null), [result]);
 
   const select = (id: string) => {
+    if (id === partId) return;
     localStorage.setItem("part", id);
+    history.pushState(null, "", `#${id}`);
     setExplode(0);
     setSection((s) => ({ ...s, on: false }));
-    setPartId(id);
+    setState((s) => ({ partId: id, store: s.store }));
   };
 
   const setParam = useCallback(
-    (id: string, v: string | number) => setStore((s) => ({ ...s, [partId]: { ...(s[partId] ?? {}), ...params, [id]: v } })),
+    (id: string, v: string | number) => setState((s) => ({ ...s, store: { ...s.store, [partId]: { ...params, [id]: v } } })),
     [partId, params]
   );
 
-  const doExport = (k: ExportKind) => result && stats && exportModel(k, result, stats);
-  const snapshot = () => {
-    if (!stage.current || !result) return;
-    const a = document.createElement("a");
-    a.href = stage.current.snapshot();
-    a.download = `${result.designation.replace(/[^\p{L}\p{N}._×-]+/gu, "_")}.png`;
-    a.click();
-  };
+  const resetParams = () =>
+    setState((s) => {
+      const next = { ...s.store };
+      delete next[partId];
+      return { ...s, store: next };
+    });
 
   const shown = result && result.def.id === partId ? result : null;
+
+  const doExport = (k: ExportKind) => shown && stats && exportModel(k, shown, stats);
+  const snapshot = () => {
+    if (!stage.current || !shown) return;
+    const a = document.createElement("a");
+    a.href = stage.current.snapshot();
+    a.download = `${shown.designation.replace(/[^\p{L}\p{N}._×-]+/gu, "_")}.png`;
+    a.click();
+  };
 
   return (
     <div className="h-full flex">
       <Sidebar current={partId} onSelect={select} />
 
       <main className="relative flex-1 min-w-0 viewport-bg">
-        <Viewport result={result} keepView={keepView} wire={wire} section={section} explode={explode} onStage={(s) => (stage.current = s)} />
+        <Viewport result={shown} keepView={keepView} wire={wire} section={section} explode={explode} onStage={(s) => (stage.current = s)} />
 
         {/* заголовок */}
         <div className="absolute left-6 top-5 pointer-events-none select-none">
@@ -134,6 +161,7 @@ export default function App() {
         def={def}
         params={params}
         setParam={setParam}
+        onReset={resetParams}
         result={shown}
         stats={shown ? stats : null}
         busy={busy}

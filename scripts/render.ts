@@ -29,7 +29,6 @@ const c = bb.getCenter(new THREE.Vector3()), size = bb.getSize(new THREE.Vector3
 const a = (az * Math.PI) / 180, e = (el * Math.PI) / 180;
 const R = new THREE.Matrix4().makeRotationX(-Math.PI / 2 + e).multiply(new THREE.Matrix4().makeRotationZ(-a));
 const sc = (Math.min(W, H) * 0.9) / size;
-const L = new THREE.Vector3(0.4, 0.5, 0.8).normalize();
 for (const t of tris) {
   const sp = t.map((v: any) => { const q = v.p.clone().sub(c).applyMatrix4(R); const nn = v.n.clone().transformDirection(R); return { x: W / 2 + q.x * sc, y: H / 2 - q.y * sc, z: -q.z, n: nn, wy: v.p.z - c.z }; });
   if (clipY !== null && sp.every((s: any) => s.wy > clipY)) continue;
@@ -46,9 +45,8 @@ for (const t of tris) {
     const nx = l1 * A.n.x + l2 * B.n.x + l3 * C.n.x, ny = l1 * A.n.y + l2 * B.n.y + l3 * C.n.y, nz = l1 * A.n.z + l2 * B.n.z + l3 * C.n.z;
     const nl = Math.hypot(nx, ny, nz) || 1;
     const d1 = Math.max(0, (nx * 0.5 + ny * 0.6 + nz * 0.7) / nl / 1.0);
-    const d2 = Math.max(0, nz / nl) * 0.0;
     const rim = Math.max(0, -(nx * 0 + ny * 0 + nz * 1) / nl);
-    const v = 0.12 + 0.75 * d1 + 0.15 * (ny / nl * 0.5 + 0.5) + d2 + 0.1 * rim;
+    const v = 0.12 + 0.75 * d1 + 0.15 * (ny / nl * 0.5 + 0.5) + 0.1 * rim;
     // обратная грань — красным (инвертированные нормали)
     color[3 * k] = v * 0.78; color[3 * k + 1] = v * 0.8; color[3 * k + 2] = v * 0.85;
   }
