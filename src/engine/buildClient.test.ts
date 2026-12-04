@@ -95,11 +95,22 @@ describe("клиент сборки", () => {
     const worker = mocks.FakeWorker.instances[0];
     worker.postMessage.mockImplementation(() => { throw new Error("clone error"); });
     const b = requestBuild(def("b"), {}, "b");
-    worker.onmessage?.({ data: { id: 1, ms: 0, result: { def: { id: "a" }, bodies: [] } } });
+    worker.onmessage?.({ data: { id: 1, ms: 0, quality: [], result: { def: { id: "a" }, bodies: [] } } });
     await vi.runAllTimersAsync();
     expect((await a).result.def.id).toBe("a");
     expect((await b).result.def.id).toBe("b");
     expect(worker.terminate).toHaveBeenCalledOnce();
+  });
+
+  it("сохраняет диагностику воркера вместе с результатом в кэше", async () => {
+    const { requestBuild } = await import("./buildClient");
+    const a = requestBuild(def("a"), {}, "a");
+    const quality = [{ body: "корпус", open: 2, multi: 4, degenerate: 0, twins: 0 }];
+    const worker = mocks.FakeWorker.instances[0];
+    worker.onmessage?.({ data: { id: 1, ms: 1, quality, result: { def: { id: "a" }, bodies: [] } } });
+    expect((await a).quality).toEqual(quality);
+    expect((await requestBuild(def("a"), {}, "a")).quality).toEqual(quality);
+    expect(worker.postMessage).toHaveBeenCalledTimes(1);
   });
 
   it("отклоняет повреждённый ответ и продолжает очередь", async () => {
@@ -109,12 +120,12 @@ describe("клиент сборки", () => {
     const rejected = expect(a).rejects.toThrow("broken response");
     const b = requestBuild(def("b"), {}, "b");
     const worker = mocks.FakeWorker.instances[0];
-    worker.onmessage?.({ data: { id: 99, ms: 0, result: {} } });
+    worker.onmessage?.({ data: { id: 99, ms: 0, quality: [], result: {} } });
     expect(worker.postMessage).toHaveBeenCalledTimes(1);
-    worker.onmessage?.({ data: { id: 1, ms: 0, result: {} } });
+    worker.onmessage?.({ data: { id: 1, ms: 0, quality: [], result: {} } });
     await rejected;
     expect(worker.postMessage).toHaveBeenCalledTimes(2);
-    worker.onmessage?.({ data: { id: 2, ms: 1, result: { def: { id: "b" }, bodies: [] } } });
+    worker.onmessage?.({ data: { id: 2, ms: 1, quality: [], result: { def: { id: "b" }, bodies: [] } } });
     expect((await b).result.def.id).toBe("b");
   });
 });

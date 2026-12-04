@@ -1,6 +1,7 @@
 import { registry } from "../catalog";
 import { buildPart } from "./build";
 import type { BuildRequest, BuildResponse } from "./buildProtocol";
+import { inspectMeshQuality, type MeshIssue } from "./quality";
 import { deserializeResult, disposeResult } from "./transfer";
 import type { BuildResult, PartDef } from "./types";
 import BuildWorker from "./build.worker?worker&inline";
@@ -17,7 +18,8 @@ import BuildWorker from "./build.worker?worker&inline";
 
 export interface BuildOutcome {
   result: BuildResult;
-  /** время сборки, мс */
+  quality: MeshIssue[];
+  /** время сборки и диагностики, мс */
   ms: number;
 }
 
@@ -78,7 +80,8 @@ function runHere(job: Job) {
     try {
       const t0 = performance.now();
       const result = buildPart(job.def, job.params, registry);
-      settle({ result, ms: performance.now() - t0 });
+      const quality = inspectMeshQuality(result);
+      settle({ result, quality, ms: performance.now() - t0 });
     } catch (err) {
       settle(undefined, err as Error);
     }
@@ -134,7 +137,8 @@ function ensureWorker(): Worker | null {
       if ("error" in m) settle(undefined, new Error(m.error));
       else {
         try {
-          settle({ result: deserializeResult(m.result), ms: m.ms });
+          if (!Array.isArray(m.quality)) throw new Error("В ответе воркера нет диагностики сетки");
+          settle({ result: deserializeResult(m.result), quality: m.quality, ms: m.ms });
         } catch (err) {
           settle(undefined, err instanceof Error ? err : new Error(String(err)));
         }

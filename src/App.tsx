@@ -6,6 +6,7 @@ import { exportModel, ExportKind } from "./engine/export";
 import { normalizeParams } from "./engine/params";
 import { computeStats } from "./engine/stats";
 import type { BuildResult } from "./engine/types";
+import type { MeshIssue } from "./engine/quality";
 import type { Stage, SectionAxis } from "./render/Stage";
 import { buildHash, readUrl, UrlState } from "./state/url";
 import Sidebar from "./components/Sidebar";
@@ -21,7 +22,7 @@ export default function App() {
   const params = useMemo(() => normalizeParams(def, { ...defaultParams(def), ...(store[partId] ?? {}) }), [def, store, partId]);
 
   // результат последней завершённой сборки: key, модель, ошибка, время
-  const [built, setBuilt] = useState<{ key: string; result: BuildResult | null; error: string | null; ms: number } | null>(null);
+  const [built, setBuilt] = useState<{ key: string; result: BuildResult | null; error: string | null; ms: number; quality: MeshIssue[] } | null>(null);
   const lastPart = useRef<string>("");
   const [keepView, setKeepView] = useState(false);
   const [panel, setPanel] = useState<"catalog" | "inspector" | null>(null);
@@ -72,17 +73,17 @@ export default function App() {
   useEffect(() => {
     let cancelled = false;
     requestBuild(def, params, key).then(
-      ({ result: r, ms: buildMs }) => {
+      ({ result: r, ms: buildMs, quality }) => {
         if (cancelled) return;
         setKeepView(lastPart.current === partId);
         lastPart.current = partId;
-        setBuilt({ key, result: r, error: null, ms: buildMs });
+        setBuilt({ key, result: r, error: null, ms: buildMs, quality });
       },
       (e: unknown) => {
         if (cancelled || e instanceof BuildCancelled) return;
         console.error(e);
         // старая модель не соответствует параметрам — не показываем её
-        setBuilt({ key, result: null, error: (e as Error).message, ms: 0 });
+        setBuilt({ key, result: null, error: (e as Error).message, ms: 0, quality: [] });
       }
     );
     return () => {
@@ -160,12 +161,17 @@ export default function App() {
         <div className="model-title absolute left-6 top-5 pointer-events-none select-none">
           <div className="label mb-1.5">{def.standards.map((s) => s.code).join("  ·  ")}</div>
           <div className="text-[20px] font-light tracking-tight text-ink">{shown?.designation ?? def.title}</div>
+          {!busy && !!built?.quality.length && (
+            <button className="model-quality btn" onClick={() => {
+              if (window.matchMedia("(max-width: 1279px)").matches) setPanel("inspector");
+              else document.getElementById("quality-warning")?.scrollIntoView({ block: "nearest" });
+            }}>⚠ Дефекты сетки</button>
+          )}
         </div>
 
         {busy && (
           <div className="model-busy absolute right-6 top-5 flex items-center gap-2 text-[10px] mono text-dim"><span className="spinner" />генерация модели</div>
         )}
-
         {/* панель инструментов */}
         <div className="model-toolbar absolute left-1/2 -translate-x-1/2 bottom-5 flex items-end gap-px bg-[#0d0e0f]/90 backdrop-blur border border-line">
           <div className="flex items-center gap-1.5 p-2">
@@ -205,6 +211,7 @@ export default function App() {
           onReset={resetParams}
           result={shown}
           stats={shown ? stats : null}
+          quality={!busy && shown ? built?.quality ?? [] : []}
           busy={busy}
           error={error}
           genMs={ms}

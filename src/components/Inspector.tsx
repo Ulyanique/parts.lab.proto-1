@@ -2,6 +2,7 @@ import { useState } from "react";
 import { MAT_DATA } from "../engine/materialData";
 import { optLabel, optValue, paramOptions } from "../engine/params";
 import type { Stats } from "../engine/stats";
+import type { MeshIssue } from "../engine/quality";
 import type { BuildResult, ParamDef, PartDef } from "../engine/types";
 import type { ExportKind } from "../engine/export";
 import { fmt } from "../utils/format";
@@ -45,6 +46,7 @@ interface Props {
   onReset: () => void;
   result: BuildResult | null;
   stats: Stats | null;
+  quality: MeshIssue[];
   busy: boolean;
   error: string | null;
   genMs: number;
@@ -52,7 +54,7 @@ interface Props {
   onSnapshot: () => void;
 }
 
-export default function Inspector({ def, params, setParam, onReset, result, stats, busy, error, genMs, onExport, onSnapshot }: Props) {
+export default function Inspector({ def, params, setParam, onReset, result, stats, quality, busy, error, genMs, onExport, onSnapshot }: Props) {
   const [showAll, setShowAll] = useState(false);
   const matId = String(params.material ?? def.material ?? def.materials?.[0] ?? "");
   const single = !def.assembly && def.materials && def.materials.length > 0;
@@ -66,6 +68,22 @@ export default function Inspector({ def, params, setParam, onReset, result, stat
       </div>
 
       <div className="flex-1 overflow-y-auto min-h-0">
+        {quality.length > 0 && (
+          <div id="quality-warning" role="status" className="px-5 py-4 border-b border-line text-[11px] leading-relaxed text-ink">
+            <div className="text-accent font-medium mb-1">Предупреждение: дефекты сетки</div>
+            {quality.map((issue, i) => (
+              <div key={`${issue.body}-${i}`}>
+                {issue.body}: {[
+                  issue.open ? `открытые рёбра: ${issue.open}` : "",
+                  issue.multi ? `не-манифолдные направленные рёбра: ${issue.multi}` : "",
+                  issue.degenerate ? `вырождаются при сварке: ${issue.degenerate}` : "",
+                  issue.twins ? `пары совпадающих треугольников: ${issue.twins}` : "",
+                ].filter(Boolean).join("; ")}.
+              </div>
+            ))}
+            <p className="mt-1 text-dim">Проверка по допуску сварки; возможны проблемы при экспорте. Пересечения и z-fighting не проверяются.</p>
+          </div>
+        )}
         <Section
           title="Параметры"
           right={

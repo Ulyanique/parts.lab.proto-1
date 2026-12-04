@@ -87,3 +87,5 @@ input[type=range]::-moz-range-thumb { width: 10px; height: 14px; background: var
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+.model-quality { display: inline-block; margin-top: 8px; pointer-events: auto; color: #ffac81; background: #101112e8; border-color: #885036; }

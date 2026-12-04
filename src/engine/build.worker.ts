@@ -2,6 +2,7 @@ import { registry } from "../catalog";
 import { buildPart } from "./build";
 import type { BuildRequest, BuildResponse } from "./buildProtocol";
 import { serializeResult } from "./transfer";
+import { inspectMeshQuality } from "./quality";
 
 // Воркер не должен импортировать ничего, что обращается к DOM (three/examples, материалы и т. п.).
 interface WorkerScope {
@@ -20,8 +21,10 @@ ctx.onmessage = (e) => {
   }
   try {
     const t0 = performance.now();
-    const { data, transfer } = serializeResult(buildPart(def, params, registry));
-    ctx.postMessage({ id, ms: performance.now() - t0, result: data }, transfer);
+    const result = buildPart(def, params, registry);
+    const quality = inspectMeshQuality(result);
+    const { data, transfer } = serializeResult(result);
+    ctx.postMessage({ id, ms: performance.now() - t0, result: data, quality }, transfer);
   } catch (err) {
     ctx.postMessage({ id, error: (err as Error).message }, []);
   }
