@@ -24,6 +24,37 @@ export default function App() {
   const [built, setBuilt] = useState<{ key: string; result: BuildResult | null; error: string | null; ms: number } | null>(null);
   const lastPart = useRef<string>("");
   const [keepView, setKeepView] = useState(false);
+  const [panel, setPanel] = useState<"catalog" | "inspector" | null>(null);
+  const catalogButton = useRef<HTMLButtonElement>(null);
+  const inspectorButton = useRef<HTMLButtonElement>(null);
+  const closeButton = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!panel) return;
+    if (window.matchMedia("(max-width: 1279px)").matches) closeButton.current?.focus();
+    const media = window.matchMedia("(max-width: 1279px)");
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setPanel(null);
+        (panel === "catalog" ? catalogButton : inspectorButton).current?.focus();
+      } else if (event.key === "Tab" && media.matches) {
+        const drawer = document.getElementById(`${panel === "catalog" ? "catalog" : "inspector"}-panel`);
+        const controls = [...(drawer?.querySelectorAll<HTMLElement>('button:not(:disabled), input:not(:disabled), select:not(:disabled), [tabindex]:not([tabindex="-1"])') ?? [])]
+          .filter((element) => element.getClientRects().length > 0);
+        if (!controls.length) return;
+        const first = controls[0], last = controls[controls.length - 1];
+        if (event.shiftKey && (document.activeElement === first || !drawer?.contains(document.activeElement))) {
+          event.preventDefault(); last.focus();
+        } else if (!event.shiftKey && (document.activeElement === last || !drawer?.contains(document.activeElement))) {
+          event.preventDefault(); first.focus();
+        }
+      }
+    };
+    const onResize = () => { if (!media.matches) setPanel(null); };
+    window.addEventListener("keydown", onKey);
+    media.addEventListener("change", onResize);
+    return () => { window.removeEventListener("keydown", onKey); media.removeEventListener("change", onResize); };
+  }, [panel]);
 
   const [wire, setWire] = useState(false);
   const [section, setSection] = useState<{ on: boolean; axis: SectionAxis; t: number }>({ on: false, axis: "y", t: 0 });
@@ -111,65 +142,76 @@ export default function App() {
   };
 
   return (
-    <div className="h-full flex">
-      <Sidebar current={partId} onSelect={select} />
+    <div className="app-shell">
+      {panel && <button className="panel-backdrop" aria-label="Закрыть панель" onClick={() => { setPanel(null); (panel === "catalog" ? catalogButton : inspectorButton).current?.focus(); }} tabIndex={-1} />}
+      <div id="catalog-panel" className={`side-panel catalog-panel ${panel === "catalog" ? "panel-open" : ""}`} role={panel === "catalog" ? "dialog" : undefined} aria-modal={panel === "catalog" ? true : undefined} aria-label={panel === "catalog" ? "Каталог деталей" : undefined}>
+        {panel === "catalog" && <button ref={closeButton} className="panel-close btn" onClick={() => { setPanel(null); catalogButton.current?.focus(); }}>Закрыть каталог</button>}
+        <Sidebar current={partId} onSelect={(id) => { select(id); setPanel(null); catalogButton.current?.focus(); }} />
+      </div>
 
       <main className="relative flex-1 min-w-0 viewport-bg">
+        <div className="mobile-panel-controls">
+          <button ref={catalogButton} className="btn" aria-controls="catalog-panel" aria-expanded={panel === "catalog"} onClick={() => setPanel(panel === "catalog" ? null : "catalog")}>Каталог</button>
+          <button ref={inspectorButton} className="btn" aria-controls="inspector-panel" aria-expanded={panel === "inspector"} onClick={() => setPanel(panel === "inspector" ? null : "inspector")}>Параметры</button>
+        </div>
         <Viewport result={shown} keepView={keepView} wire={wire} section={section} explode={explode} onStage={(s) => (stage.current = s)} />
 
         {/* заголовок */}
-        <div className="absolute left-6 top-5 pointer-events-none select-none">
+        <div className="model-title absolute left-6 top-5 pointer-events-none select-none">
           <div className="label mb-1.5">{def.standards.map((s) => s.code).join("  ·  ")}</div>
           <div className="text-[20px] font-light tracking-tight text-ink">{shown?.designation ?? def.title}</div>
         </div>
 
         {busy && (
-          <div className="absolute right-6 top-5 flex items-center gap-2 text-[10px] mono text-dim"><span className="spinner" />генерация модели</div>
+          <div className="model-busy absolute right-6 top-5 flex items-center gap-2 text-[10px] mono text-dim"><span className="spinner" />генерация модели</div>
         )}
 
         {/* панель инструментов */}
-        <div className="absolute left-1/2 -translate-x-1/2 bottom-5 flex items-end gap-px bg-[#0d0e0f]/90 backdrop-blur border border-line">
+        <div className="model-toolbar absolute left-1/2 -translate-x-1/2 bottom-5 flex items-end gap-px bg-[#0d0e0f]/90 backdrop-blur border border-line">
           <div className="flex items-center gap-1.5 p-2">
-            <button className="btn" data-on={wire} onClick={() => setWire(!wire)}>Каркас</button>
-            <button className="btn" data-on={section.on} onClick={() => setSection({ ...section, on: !section.on })}>Сечение</button>
+            <button className="btn" data-on={wire} aria-pressed={wire} onClick={() => setWire(!wire)}>Каркас</button>
+            <button className="btn" data-on={section.on} aria-pressed={section.on} onClick={() => setSection({ ...section, on: !section.on })}>Сечение</button>
             <button className="btn" onClick={() => stage.current?.resetView()}>Вид</button>
           </div>
           {section.on && (
             <div className="flex items-center gap-3 p-2 pl-3 border-l border-line">
               <div className="flex gap-1">
                 {(["y", "x", "z"] as SectionAxis[]).map((a) => (
-                  <button key={a} className="btn mono w-7 !px-0 uppercase" data-on={section.axis === a} onClick={() => setSection({ ...section, axis: a })}>{a}</button>
+                  <button key={a} className="btn mono w-7 !px-0 uppercase" aria-label={`Ось сечения ${a.toUpperCase()}`} aria-pressed={section.axis === a} data-on={section.axis === a} onClick={() => setSection({ ...section, axis: a })}>{a}</button>
                 ))}
               </div>
-              <div className="w-28"><input type="range" min={-1} max={1} step={0.01} value={section.t} onChange={(e) => setSection({ ...section, t: parseFloat(e.target.value) })} /></div>
+              <div className="w-28"><input aria-label="Положение сечения" type="range" min={-1} max={1} step={0.01} value={section.t} onChange={(e) => setSection({ ...section, t: parseFloat(e.target.value) })} /></div>
             </div>
           )}
           {def.assembly && (
             <div className="flex items-center gap-3 p-2 pl-3 border-l border-line">
               <span className="label">Разнесение</span>
-              <div className="w-28"><input type="range" min={0} max={1} step={0.01} value={explode} onChange={(e) => setExplode(parseFloat(e.target.value))} /></div>
+              <div className="w-28"><input aria-label="Разнесение компонентов" type="range" min={0} max={1} step={0.01} value={explode} onChange={(e) => setExplode(parseFloat(e.target.value))} /></div>
             </div>
           )}
         </div>
 
-        <div className="absolute left-6 bottom-6 mono text-[10px] text-faint pointer-events-none select-none leading-relaxed">
+        <div className="model-hint absolute left-6 bottom-6 mono text-[10px] text-faint pointer-events-none select-none leading-relaxed">
           ЛКМ — вращение · ПКМ — сдвиг · колесо — масштаб<br />ось детали Z → вертикаль
         </div>
       </main>
 
-      <Inspector
-        def={def}
-        params={params}
-        setParam={setParam}
-        onReset={resetParams}
-        result={shown}
-        stats={shown ? stats : null}
-        busy={busy}
-        error={error}
-        genMs={ms}
-        onExport={doExport}
-        onSnapshot={snapshot}
-      />
+      <div id="inspector-panel" className={`side-panel inspector-panel ${panel === "inspector" ? "panel-open" : ""}`} role={panel === "inspector" ? "dialog" : undefined} aria-modal={panel === "inspector" ? true : undefined} aria-label={panel === "inspector" ? "Параметры детали" : undefined}>
+        {panel === "inspector" && <button ref={closeButton} className="panel-close btn" onClick={() => { setPanel(null); inspectorButton.current?.focus(); }}>Закрыть параметры</button>}
+        <Inspector
+          def={def}
+          params={params}
+          setParam={setParam}
+          onReset={resetParams}
+          result={shown}
+          stats={shown ? stats : null}
+          busy={busy}
+          error={error}
+          genMs={ms}
+          onExport={doExport}
+          onSnapshot={snapshot}
+        />
+      </div>
     </div>
   );
 }
