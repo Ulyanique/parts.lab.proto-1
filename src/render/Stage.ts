@@ -1,7 +1,8 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import type { BuildResult } from "../engine/types";
-import { assignBoxUV, getMaterial, makeEnvironment } from "./materials";
+import { getMaterial, makeEnvironment } from "./materials";
+import { assignMaterialUV } from "./materials/uv";
 
 interface Item {
   mesh: THREE.Mesh;
@@ -154,7 +155,7 @@ export class Stage {
     this.mats.clear();
     const prevR = this.radius;
     for (const b of res.bodies) {
-      assignBoxUV(b.geo, 14);
+      assignMaterialUV(b.geo);
       const mat = getMaterial(b.material);
       this.mats.add(mat);
       const mesh = new THREE.Mesh(b.geo, mat);
