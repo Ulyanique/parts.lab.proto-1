@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { MAT_DATA } from "../engine/materialData";
 import { optLabel, optValue, paramOptions } from "../engine/params";
 import type { Stats } from "../engine/stats";
@@ -19,10 +19,12 @@ function Section({ title, children, right }: { title: string; children: React.Re
   );
 }
 
-function NumberField({ p, value, onChange }: { p: ParamDef; value: number; onChange: (v: number) => void }) {
+function NumberField({ p, id, describedBy, value, onChange }: { p: ParamDef; id: string; describedBy?: string; value: number; onChange: (v: number) => void }) {
   return (
     <input
       key={value}
+      id={id}
+      aria-describedby={describedBy}
       type="number"
       className="field"
       defaultValue={value}
@@ -56,6 +58,7 @@ interface Props {
 
 export default function Inspector({ def, params, setParam, onReset, result, stats, quality, busy, error, genMs, onExport, onSnapshot }: Props) {
   const [showAll, setShowAll] = useState(false);
+  const fieldIdPrefix = useId();
   const matId = String(params.material ?? def.material ?? def.materials?.[0] ?? "");
   const single = !def.assembly && def.materials && def.materials.length > 0;
 
@@ -95,16 +98,20 @@ export default function Inspector({ def, params, setParam, onReset, result, stat
           <div className="space-y-3">
             {def.params.filter((p) => !p.hidden).map((p) => {
               const v = params[p.id];
+              const id = `${fieldIdPrefix}-param-${p.id}`;
+              const describedBy = p.unit ? `${id}-unit` : undefined;
               return (
-                <label key={p.id} className="block">
+                <div key={p.id}>
                   <div className="flex justify-between mb-1">
-                    <span className="text-[11px] text-dim">{p.label}</span>
-                    {p.unit && <span className="mono text-[10px] text-faint">{p.unit}</span>}
+                    <label htmlFor={id} className="text-[11px] text-dim">{p.label}</label>
+                    {p.unit && <span id={describedBy} className="mono text-[10px] text-faint">{p.unit}</span>}
                   </div>
                   {p.type === "number" ? (
-                    <NumberField p={p} value={Number(v)} onChange={(x) => setParam(p.id, x)} />
+                    <NumberField p={p} id={id} describedBy={describedBy} value={Number(v)} onChange={(x) => setParam(p.id, x)} />
                   ) : (
                     <select
+                      id={id}
+                      aria-describedby={describedBy}
                       className="field"
                       value={String(v)}
                       onChange={(e) => {
@@ -119,18 +126,18 @@ export default function Inspector({ def, params, setParam, onReset, result, stat
                       ))}
                     </select>
                   )}
-                </label>
+                </div>
               );
             })}
             {single && (
-              <label className="block">
-                <div className="text-[11px] text-dim mb-1">Материал</div>
-                <select className="field" value={matId} onChange={(e) => setParam("material", e.target.value)}>
+              <div>
+                <label htmlFor={`${fieldIdPrefix}-material`} className="block text-[11px] text-dim mb-1">Материал</label>
+                <select id={`${fieldIdPrefix}-material`} className="field" value={matId} onChange={(e) => setParam("material", e.target.value)}>
                   {def.materials!.map((m) => (
                     <option key={m} value={m}>{MAT_DATA[m]?.name ?? m}</option>
                   ))}
                 </select>
-              </label>
+              </div>
             )}
           </div>
         </Section>

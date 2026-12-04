@@ -45,6 +45,20 @@ try {
     assert.equal(await button.getAttribute('aria-pressed'), 'false');
     assert.deepEqual(errors, [], `Ошибки браузера ${viewport.width}`);
     console.log(`OK: ${viewport.width}×${viewport.height}, AO и сечение`);
+    await page.goto(`${base}/#brg_cage`, { waitUntil: 'networkidle' });
+    if (viewport.width < 1280) await page.getByRole('button', { name: 'Параметры', exact: true }).click();
+    const input = page.getByLabel('Диаметр центров шариков dm', { exact: true });
+    assert.equal(await input.count(), 1);
+    assert.equal(await input.getAttribute('type'), 'number');
+    const unitId = await input.getAttribute('aria-describedby');
+    assert(unitId, 'У числового параметра должна быть доступная единица измерения');
+    assert.equal(await page.evaluate(id => document.getElementById(id)?.textContent, unitId), 'мм');
+    assert.equal(await page.getByRole('spinbutton', { name: 'Диаметр центров шариков dm', exact: true }).count(), 1);
+    assert.equal(await page.getByRole('combobox', { name: 'Материал', exact: true }).count(), 1);
+    await page.locator('label').filter({ hasText: 'Диаметр центров шариков dm' }).click();
+    assert.equal(await input.evaluate(el => document.activeElement === el), true, 'Подпись должна передавать фокус полю');
+    assert.deepEqual(errors, [], `Ошибки полей ${viewport.width}`);
+    console.log(`OK: ${viewport.width}×${viewport.height}, подписи и единицы параметров`);
     await page.close();
   }
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, acceptDownloads: true });
@@ -52,7 +66,12 @@ try {
   page.on('pageerror', e => errors.push(e.message));
   page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
   await page.goto(`${base}/#iso4017?size=M8&length=30`, { waitUntil: 'networkidle' });
-  await page.locator('aside').last().locator('select').last().selectOption('steel_yzinc');
+  assert.equal(await page.getByLabel('Резьба d', { exact: true }).count(), 1);
+  const length = page.getByLabel('Длина l', { exact: true });
+  assert.equal(await length.count(), 1);
+  const lengthUnit = await length.getAttribute('aria-describedby');
+  assert.equal(await page.evaluate(id => document.getElementById(id)?.textContent, lengthUnit), 'мм');
+  await page.getByLabel('Материал', { exact: true }).selectOption('steel_yzinc');
   await page.waitForTimeout(1500);
   if (directory) await page.locator('canvas').screenshot({ path: path.join(directory, 'yellow-zinc.png') });
   const pending = page.waitForEvent('download');
