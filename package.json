@@ -13,7 +13,9 @@
     "check": "tsx scripts/check.ts",
     "sweep": "tsx scripts/sweep.ts",
     "crosscheck": "tsx scripts/crosscheck.ts",
-    "verify": "npm run typecheck && npm run lint && npm test && npm run check && npm run build"
+    "verify": "npm run typecheck && npm run lint && npm test && npm run check && npm run build",
+    "audit:assembly": "tsx scripts/audit-assembly.ts",
+    "test:visual": "node scripts/visual-test.mjs"
   },
   "dependencies": {
     "react": "19.2.6",
@@ -34,6 +36,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.15.0",
+    "playwright-core": "^1.65.2",
     "tailwindcss": "4.1.17",
     "tsx": "^4.23.15",
     "typescript": "5.9.3",

@@ -58,6 +58,7 @@ export default function App() {
   }, [panel]);
 
   const [wire, setWire] = useState(false);
+  const [ao, setAO] = useState(false);
   const [section, setSection] = useState<{ on: boolean; axis: SectionAxis; t: number }>({ on: false, axis: "y", t: 0 });
   const [explode, setExplode] = useState(0);
   const stage = useRef<Stage | null>(null);
@@ -155,7 +156,7 @@ export default function App() {
           <button ref={catalogButton} className="btn" aria-controls="catalog-panel" aria-expanded={panel === "catalog"} onClick={() => setPanel(panel === "catalog" ? null : "catalog")}>Каталог</button>
           <button ref={inspectorButton} className="btn" aria-controls="inspector-panel" aria-expanded={panel === "inspector"} onClick={() => setPanel(panel === "inspector" ? null : "inspector")}>Параметры</button>
         </div>
-        <Viewport result={shown} keepView={keepView} wire={wire} section={section} explode={explode} onStage={(s) => (stage.current = s)} />
+        <Viewport result={shown} keepView={keepView} wire={wire} ao={ao} section={section} explode={explode} onStage={(s) => (stage.current = s)} />
 
         {/* заголовок */}
         <div className="model-title absolute left-6 top-5 pointer-events-none select-none">
@@ -177,6 +178,7 @@ export default function App() {
           <div className="flex items-center gap-1.5 p-2">
             <button className="btn" data-on={wire} aria-pressed={wire} onClick={() => setWire(!wire)}>Каркас</button>
             <button className="btn" data-on={section.on} aria-pressed={section.on} onClick={() => setSection({ ...section, on: !section.on })}>Сечение</button>
+            <button className="btn" data-on={ao} aria-pressed={ao} title="Экранное затенение (отключается в каркасе и сечении)" onClick={() => setAO(!ao)}>AO</button>
             <button className="btn" onClick={() => stage.current?.resetView()}>Вид</button>
           </div>
           {section.on && (
