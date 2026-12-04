@@ -2,6 +2,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { registry } from "./catalog";
 import { defaultParams } from "./engine/build";
 import { BuildCancelled, requestBuild } from "./engine/buildClient";
+import { cageExperimentEnabled } from "@/engine/cageFeature";
+import type { CageMode } from "./engine/buildProtocol";
 import { exportModel, ExportKind } from "./engine/export";
 import { normalizeParams } from "./engine/params";
 import { computeStats } from "./engine/stats";
@@ -62,8 +64,12 @@ export default function App() {
   const [section, setSection] = useState<{ on: boolean; axis: SectionAxis; t: number }>({ on: false, axis: "y", t: 0 });
   const [explode, setExplode] = useState(0);
   const stage = useRef<Stage | null>(null);
+  // Only the separately built test application exposes this opt-in; never persisted.
+  const [testCageEnabled, setTestCageEnabled] = useState(false);
+  const supportsCageTest = cageExperimentEnabled && (partId === "brg_cage" || partId === "brg_6000");
+  const cageMode: CageMode = supportsCageTest && testCageEnabled ? "experimental" : "current";
 
-  const key = partId + JSON.stringify(params);
+  const key = JSON.stringify([partId, params, cageMode]);
 
   const busy = !built || built.key !== key;
   const result = built?.result ?? null;
@@ -73,7 +79,7 @@ export default function App() {
   // сборка модели в Web Worker; устаревший результат игнорируется
   useEffect(() => {
     let cancelled = false;
-    requestBuild(def, params, key).then(
+    requestBuild(def, params, key, cageMode).then(
       ({ result: r, ms: buildMs, quality }) => {
         if (cancelled) return;
         setKeepView(lastPart.current === partId);
@@ -132,7 +138,8 @@ export default function App() {
       return { ...s, store: next };
     });
 
-  const shown = result && result.def.id === partId ? result : null;
+  // Never label or export an older test-mode result as the newly selected mode.
+  const shown = result && result.def.id === partId && (!cageExperimentEnabled || !busy) ? result : null;
 
   const doExport = (k: ExportKind) => shown && stats && exportModel(k, shown, stats);
   const snapshot = () => {
@@ -219,6 +226,7 @@ export default function App() {
           genMs={ms}
           onExport={doExport}
           onSnapshot={snapshot}
+          cageExperiment={cageExperimentEnabled ? { available: supportsCageTest, enabled: testCageEnabled, onChange: setTestCageEnabled } : undefined}
         />
       </div>
     </div>

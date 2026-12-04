@@ -54,9 +54,10 @@ interface Props {
   genMs: number;
   onExport: (k: ExportKind) => void;
   onSnapshot: () => void;
+  cageExperiment?: { available: boolean; enabled: boolean; onChange: (enabled: boolean) => void };
 }
 
-export default function Inspector({ def, params, setParam, onReset, result, stats, quality, busy, error, genMs, onExport, onSnapshot }: Props) {
+export default function Inspector({ def, params, setParam, onReset, result, stats, quality, busy, error, genMs, onExport, onSnapshot, cageExperiment }: Props) {
   const [showAll, setShowAll] = useState(false);
   const fieldIdPrefix = useId();
   const matId = String(params.material ?? def.material ?? def.materials?.[0] ?? "");
@@ -71,6 +72,13 @@ export default function Inspector({ def, params, setParam, onReset, result, stat
       </div>
 
       <div className="flex-1 overflow-y-auto min-h-0">
+        {cageExperiment && (
+          <section className="px-5 py-4 border-b border-line text-[11px] leading-relaxed text-ink" aria-label="Ограниченный испытательный стенд">
+            <strong className="text-accent">Испытательная сборка — не для производства</strong>
+            <p className="text-dim">Экспериментальная геометрия изменяет экспорт и не подтверждена для изготовления. При ошибке явно вернитесь к обычному ядру.</p>
+            {cageExperiment.available && <label className="flex items-center gap-2 mt-2"><input type="checkbox" checked={cageExperiment.enabled} onChange={(e) => cageExperiment.onChange(e.target.checked)} />Экспериментальный сепаратор Manifold</label>}
+          </section>
+        )}
         {quality.length > 0 && (
           <div id="quality-warning" role="status" className="px-5 py-4 border-b border-line text-[11px] leading-relaxed text-ink">
             <div className="text-accent font-medium mb-1">Предупреждение: дефекты сетки</div>
@@ -218,7 +226,7 @@ export default function Inspector({ def, params, setParam, onReset, result, stat
             {busy ? <><span className="spinner" />генерация</> : result ? `${fmt(genMs, 0)} мс` : ""}
           </div>
         </div>
-        {error && <div className="text-[11px] text-accent mb-3 leading-snug">{error}</div>}
+        {error && <div role="alert" className="text-[11px] text-accent mb-3 leading-snug">{error}</div>}
         <div className="grid grid-cols-5 gap-1.5">
           {(["stl", "obj", "glb", "json"] as ExportKind[]).map((k) => (
             <button key={k} className="btn mono uppercase" disabled={!result || busy} onClick={() => onExport(k)}>{k}</button>

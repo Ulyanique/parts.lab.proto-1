@@ -28,7 +28,10 @@
     "test:worker:browser": "node scripts/test-worker-browser.mjs",
     "test:assembly:export": "node scripts/test-assembly-export-browser.mjs",
     "build:candidate:assembly": "vite build --config experiments/cage-assembly/vite.config.mjs",
-    "test:candidate:assembly": "node scripts/test-candidate-assembly-export.mjs"
+    "test:candidate:assembly": "node scripts/test-candidate-assembly-export.mjs",
+    "build:cage:integration": "vite build --mode cage-experiment",
+    "test:cage:integration": "node scripts/test-cage-integration-browser.mjs",
+    "audit:cage:integration:catalog": "tsx scripts/audit-cage-integration-catalog.ts"
   },
   "dependencies": {
     "react": "19.2.6",

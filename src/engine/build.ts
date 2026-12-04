@@ -182,7 +182,12 @@ export function resolveScope(def: PartDef, user: Record<string, string | number>
 
 const matOf = (m: string, scope: Scope) => (m.startsWith("=") ? String(ev(m.slice(1), scope)) : m);
 
-export function buildPart(def: PartDef, user: Record<string, string | number>, reg: Registry, depth = 0): BuildResult {
+/** Injectable cage builder for isolated experiments. The normal application supplies none. */
+export interface BuildOptions {
+  cageBuilder?: (def: PartDef, params: Record<string, string | number>) => THREE.BufferGeometry;
+}
+
+export function buildPart(def: PartDef, user: Record<string, string | number>, reg: Registry, depth = 0, options: BuildOptions = {}): BuildResult {
   if (depth > 6) throw new Error("Слишком глубокая вложенность сборки");
   const { scope, params } = resolveScope(def, user);
   if (def.id === "brg_cage") validateCageParameters(params);
@@ -194,7 +199,7 @@ export function buildPart(def: PartDef, user: Record<string, string | number>, r
 
     if (def.bodies) {
       for (const b of def.bodies) {
-        const geo = buildTree(b.tree, scope);
+        const geo = def.id === "brg_cage" && options.cageBuilder ? options.cageBuilder(def, params) : buildTree(b.tree, scope);
         owned.add(geo);
         if (def.id === "brg_cage") {
           const components = countMeshComponents(geo);
@@ -213,7 +218,7 @@ export function buildPart(def: PartDef, user: Record<string, string | number>, r
         if (!sub) throw new Error(`Компонент «${e.part}» не найден в каталоге`);
         const subParams: Record<string, any> = {};
         for (const [k, x] of Object.entries(e.params ?? {})) subParams[k] = ev(x, scope);
-        const res = buildPart(sub, subParams, reg, depth + 1);
+        const res = buildPart(sub, subParams, reg, depth + 1, options);
         for (const body of res.bodies) owned.add(body.geo);
         const count = e.array ? num(e.array.count, scope) : 1;
         const start = e.array?.polar?.start !== undefined ? num(e.array.polar.start, scope) : 0;

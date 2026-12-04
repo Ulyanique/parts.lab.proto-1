@@ -16,6 +16,7 @@ const mocks = vi.hoisted(() => {
     build: vi.fn((def: { id: string }) => ({ def, bodies: [], designation: def.id })),
     deserialize: vi.fn((data: unknown) => data),
     dispose: vi.fn(),
+    prepare: vi.fn(async () => ({ cageBuilder: () => null })),
   };
 });
 
@@ -23,6 +24,7 @@ vi.mock("../catalog", () => ({ registry: {} }));
 vi.mock("./build", () => ({ buildPart: mocks.build }));
 vi.mock("./transfer", () => ({ deserializeResult: mocks.deserialize, disposeResult: mocks.dispose }));
 vi.mock("./build.worker?worker&inline", () => ({ default: mocks.FakeWorker }));
+vi.mock("@/engine/cageFeature", () => ({ experimentalCageOptions: mocks.prepare }));
 
 const def = (id: string) => ({ id }) as PartDef;
 
@@ -33,11 +35,42 @@ beforeEach(() => {
   mocks.build.mockReset().mockImplementation((part: { id: string }) => ({ def: part, bodies: [], designation: part.id }));
   mocks.deserialize.mockReset().mockImplementation((data: unknown) => data);
   mocks.dispose.mockClear();
+  mocks.prepare.mockReset().mockResolvedValue({ cageBuilder: () => null });
   vi.spyOn(console, "warn").mockImplementation(() => {});
 });
 afterEach(() => { vi.useRealTimers(); vi.restoreAllMocks(); });
 
 describe("клиент сборки", () => {
+  it("разделяет кэш и очередь по режиму, даже если ключ одинаковый", async () => {
+    const { requestBuild } = await import("./buildClient");
+    const worker = mocks.FakeWorker.instances[0];
+    const current = requestBuild(def("a"), {}, "same", "current");
+    const experimental = requestBuild(def("a"), {}, "same", "experimental");
+    expect(worker.postMessage.mock.calls[0][0]).toMatchObject({ id: 1, cageMode: "current" });
+    worker.onmessage?.({ data: { id: 1, ms: 1, quality: [], result: { def: { id: "old" }, bodies: [] } } });
+    expect((await current).result.def.id).toBe("old");
+    expect(worker.postMessage.mock.calls[1][0]).toMatchObject({ id: 2, cageMode: "experimental" });
+    worker.onmessage?.({ data: { id: 2, ms: 1, quality: [], result: { def: { id: "candidate" }, bodies: [] } } });
+    expect((await experimental).result.def.id).toBe("candidate");
+    expect((await requestBuild(def("a"), {}, "same", "current")).result.def.id).toBe("old");
+    expect((await requestBuild(def("a"), {}, "same", "experimental")).result.def.id).toBe("candidate");
+    expect(worker.postMessage).toHaveBeenCalledTimes(2);
+  });
+
+  it("при отказе WASM не подменяет эксперимент обычным ядром и продолжает очередь", async () => {
+    const { requestBuild } = await import("./buildClient");
+    mocks.prepare.mockRejectedValueOnce(new Error("WASM заблокирован"));
+    const worker = mocks.FakeWorker.instances[0];
+    const experimental = requestBuild(def("a"), {}, "same", "experimental");
+    const rejected = expect(experimental).rejects.toThrow("WASM заблокирован");
+    const current = requestBuild(def("a"), {}, "same", "current");
+    worker.onerror?.({ message: "Worker недоступен" });
+    await vi.runAllTimersAsync();
+    await rejected;
+    expect((await current).result.def.id).toBe("a");
+    expect(mocks.prepare).toHaveBeenCalledTimes(1);
+    expect(mocks.build).toHaveBeenCalledTimes(1);
+  });
   it("после ошибки воркера последовательно выполняет активную и ожидающую сборки", async () => {
     const { requestBuild } = await import("./buildClient");
     const a = requestBuild(def("a"), {}, "a");

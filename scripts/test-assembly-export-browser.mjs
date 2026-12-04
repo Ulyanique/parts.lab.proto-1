@@ -51,6 +51,8 @@ try {
       await page.route('https://parts.test/', route => route.fulfill({ status: 200, contentType: 'text/html', headers: { 'Content-Security-Policy': "default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; worker-src 'none'" }, body: html }));
     }
     await page.goto(`${appUrl}#brg_6000?size=${spec.size}&seal=${spec.seal}`, { waitUntil: 'load' });
+    assert.equal(await page.getByRole('checkbox', { name: 'Экспериментальный сепаратор Manifold' }).count(), 0, 'Production UI не должен показывать эксперимент');
+    assert.equal(await page.getByLabel('Ограниченный испытательный стенд').count(), 0);
     await page.waitForFunction(() => [...document.querySelectorAll('button')].some(b => b.textContent === 'json' && !b.disabled), null, { timeout: 90_000 });
     for (const kind of ['json', 'stl', 'glb']) {
       const pending = page.waitForEvent('download', { timeout: 90_000 });

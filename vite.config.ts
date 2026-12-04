@@ -9,14 +9,17 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   plugins: [react(), tailwindcss(), viteSingleFile()],
   server: {
     allowedHosts: [".e2b.app"],
   },
   resolve: {
-    alias: {
-      "@": path.resolve(__dirname, "src"),
-    },
+    alias: [
+      // Explicit test build only; ordinary builds resolve the disabled production stub.
+      { find: "@/engine/cageFeature", replacement: path.resolve(__dirname, mode === "cage-experiment" ? "src/engine/experimental/cageFeature.ts" : "src/engine/cageFeature.ts") },
+      { find: "@", replacement: path.resolve(__dirname, "src") },
+    ],
   },
-});
+  build: mode === "cage-experiment" ? { outDir: "dist/cage-integration", emptyOutDir: true } : {},
+}));

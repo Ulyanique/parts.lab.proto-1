@@ -1,6 +1,7 @@
 import { registry } from "../catalog";
 import { buildPart } from "./build";
-import type { BuildRequest, BuildResponse } from "./buildProtocol";
+import type { BuildRequest, BuildResponse, CageMode } from "./buildProtocol";
+import { experimentalCageOptions } from "@/engine/cageFeature";
 import { inspectMeshQuality, type MeshIssue } from "./quality";
 import { deserializeResult, disposeResult } from "./transfer";
 import type { BuildResult, PartDef } from "./types";
@@ -35,6 +36,7 @@ type Job = {
   key: string;
   def: PartDef;
   params: Record<string, string | number>;
+  cageMode: CageMode;
   resolve: (o: BuildOutcome) => void;
   reject: (e: Error) => void;
 };
@@ -76,10 +78,11 @@ function settle(outcome?: BuildOutcome, error?: Error) {
 function runHere(job: Job) {
   active = { id: ++seq, job };
   // не в текущем макротаске, чтобы интерфейс успел показать индикатор
-  setTimeout(() => {
+  setTimeout(async () => {
     try {
       const t0 = performance.now();
-      const result = buildPart(job.def, job.params, registry);
+      const options = job.cageMode === "experimental" ? await experimentalCageOptions() : undefined;
+      const result = buildPart(job.def, job.params, registry, 0, options);
       const quality = inspectMeshQuality(result);
       settle({ result, quality, ms: performance.now() - t0 });
     } catch (err) {
@@ -96,7 +99,7 @@ function run(job: Job) {
   }
   const id = ++seq;
   active = { id, job };
-  const req: BuildRequest = { id, partId: job.def.id, params: job.params };
+  const req: BuildRequest = { id, partId: job.def.id, params: job.params, cageMode: job.cageMode };
   try {
     w.postMessage(req);
   } catch (err) {
@@ -158,7 +161,9 @@ function ensureWorker(): Worker | null {
  * Собирает модель (или возвращает её из кэша). key — ключ кэша: часть + параметры.
  * Отклоняется с BuildCancelled, если запрос вытеснен более новым.
  */
-export function requestBuild(def: PartDef, params: Record<string, string | number>, key: string): Promise<BuildOutcome> {
+export function requestBuild(def: PartDef, params: Record<string, string | number>, key: string, cageMode: CageMode = "current"): Promise<BuildOutcome> {
+  // The mode is part of the cache and inflight identity even if the caller reuses key.
+  key = JSON.stringify([cageMode, key]);
   const hit = cache.get(key);
   if (hit) {
     cache.delete(key);
@@ -168,7 +173,7 @@ export function requestBuild(def: PartDef, params: Record<string, string | numbe
   const again = inflight.get(key);
   if (again) return again;
   const promise = new Promise<BuildOutcome>((resolve, reject) => {
-    const job: Job = { key, def, params, resolve, reject };
+    const job: Job = { key, def, params, cageMode, resolve, reject };
     if (active) {
       queued?.reject(new BuildCancelled());
       queued = job;

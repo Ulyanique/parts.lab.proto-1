@@ -1,7 +1,7 @@
 import * as THREE from "three";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { registry } from "../catalog";
-import { buildPart, defaultParams } from "./build";
+import { buildPart, defaultParams, type BuildOptions } from "./build";
 import { normalizeParams } from "./params";
 import { computeStats } from "./stats";
 import { analyzeTopology } from "./topology";
@@ -13,6 +13,30 @@ const build = (id: string, over: Record<string, string | number> = {}) => {
 };
 
 describe("каталог", () => {
+  it("применяет переданный построитель только к вложенному сепаратору и пересчитывает метрики", () => {
+    const def = registry.brg_6000;
+    const params = normalizeParams(def, { ...defaultParams(def), size: "6000", seal: "2rs" });
+    const baseline = buildPart(def, params, registry);
+    const replacement = new THREE.BoxGeometry(1, 1, 1);
+    const cageBuilder = vi.fn<NonNullable<BuildOptions["cageBuilder"]>>(() => replacement);
+    const candidate = buildPart(def, params, registry, 0, { cageBuilder });
+    try {
+      expect(cageBuilder).toHaveBeenCalledOnce();
+      expect(cageBuilder.mock.calls[0][0].id).toBe("brg_cage");
+      expect(cageBuilder.mock.calls[0][1]).toMatchObject({ dm: 18, Dw: 4.763, Z: 7 });
+      const cage = candidate.bodies.find((b) => b.name === "Сепаратор")!;
+      expect(cage.geo).toBe(replacement);
+      expect(cage.volume).toBeCloseTo(1, 8);
+      const previousCage = baseline.bodies.find((b) => b.name === "Сепаратор")!;
+      expect(candidate.tris).toBe(baseline.tris - previousCage.geo.getIndex()!.count / 3 + 12);
+      expect(computeStats(candidate).volume).toBeCloseTo(computeStats(baseline).volume - previousCage.volume + 1, 6);
+      const others = (r: BuildResult) => r.bodies.filter((b) => b.name !== "Сепаратор").map((b) => [b.name, b.material, b.volume, b.matrix.toArray()]);
+      expect(others(candidate)).toEqual(others(baseline));
+    } finally {
+      for (const geo of new Set([...candidate.bodies, ...baseline.bodies].map((body) => body.geo))) geo.dispose();
+    }
+  });
+
   it("все детали собираются, имеют объём и замкнуты", () => {
     for (const id of Object.keys(registry)) {
       const r = build(id);
