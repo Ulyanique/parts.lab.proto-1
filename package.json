@@ -20,6 +20,8 @@
     "audit:bearing": "tsx scripts/audit-bearing.ts",
     "audit:cage:experimental": "tsx scripts/audit-cage-experimental.ts",
     "audit:cage:boundaries": "tsx scripts/audit-cage-boundaries.ts",
+    "audit:cage:export": "tsx scripts/export-cage-audit.ts",
+    "audit:cage:extremes": "tsx scripts/audit-cage-extremes.ts",
     "build:cage:browser": "vite build --config experiments/cage-browser/vite.config.mjs",
     "test:cage:browser": "node experiments/cage-browser/test.mjs",
     "test:worker:browser": "node scripts/test-worker-browser.mjs"

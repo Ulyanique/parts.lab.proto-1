@@ -1,6 +1,8 @@
 import * as THREE from 'three';
 import { GLTFExporter } from 'three/examples/jsm/exporters/GLTFExporter.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { STLExporter } from 'three/examples/jsm/exporters/STLExporter.js';
+import { STLLoader } from 'three/examples/jsm/loaders/STLLoader.js';
 import CageWorker from './worker.js?worker&inline';
 import { build } from './kernel';
 import { analyzeTopology } from '../../src/engine/topology';
@@ -8,7 +10,8 @@ import { volumeOf } from '../../src/engine/mesh';
 
 function viaWorker() {
   return new Promise((resolve, reject) => {
-    const worker = new CageWorker();
+    let worker;
+    try { worker = new CageWorker(); } catch (error) { reject(error); return; }
     worker.onmessage = ({ data }) => {
       worker.terminate();
       if (data.error) { reject(new Error(data.error)); return; }
@@ -23,32 +26,44 @@ function viaWorker() {
   });
 }
 async function run() {
-  const workerGeometry = await viaWorker();
-  // Эмулируется отказ запуска, а не production buildClient.
-  const fallbackGeometry = await Promise.reject(new Error('simulated worker failure')).catch(() => build());
-  const workerTopology = analyzeTopology(workerGeometry), fallbackTopology = analyzeTopology(fallbackGeometry);
-  const workerVolume = volumeOf(workerGeometry), fallbackVolume = volumeOf(fallbackGeometry);
-  const group = new THREE.Group();
-  group.add(new THREE.Mesh(workerGeometry, new THREE.MeshStandardMaterial()));
-  const glb = await new GLTFExporter().parseAsync(group, { binary: true });
-  const loaded = await new GLTFLoader().parseAsync(glb, '');
-  let exported;
-  loaded.scene.traverse(object => { if (object.isMesh) exported = object.geometry; });
-  if (!exported) throw new Error('GLB не содержит сетку');
-  const exportTopology = analyzeTopology(exported), exportVolume = volumeOf(exported);
-  const normalCounts = [workerGeometry, fallbackGeometry, exported].map(geo => {
-    const normal = geo.getAttribute('normal');
-    if (!normal || normal.count !== geo.getAttribute('position').count) throw new Error('Отсутствуют нормали');
-    for (let i = 0; i < normal.count; i++) {
-      const length = Math.hypot(normal.getX(i), normal.getY(i), normal.getZ(i));
-      if (!Number.isFinite(length) || Math.abs(length - 1) > 0.01) throw new Error('Некорректная нормаль');
-    }
-    return normal.count;
-  });
-  const result = { workerTopology, fallbackTopology, exportTopology, workerVolume, fallbackVolume, exportVolume, normalCounts, glbBytes: glb.byteLength };
-  for (const t of [workerTopology, fallbackTopology, exportTopology]) if (t.open || t.multi || t.degenerate || t.twins) throw new Error(`Дефект топологии: ${JSON.stringify(t)}`);
-  if (Math.abs(workerVolume - fallbackVolume) > 0.001 || Math.abs(workerVolume - exportVolume) > 0.001) throw new Error('Объёмы различаются');
-  workerGeometry.dispose(); fallbackGeometry.dispose(); exported.dispose();
-  return result;
+  let workerGeometry, localGeometry, stlGeometry, glbGeometry;
+  let material;
+  try {
+    let fallbackUsed = false;
+    const start = performance.now();
+    // В случае настоящего события error отдельный стенд использует локальную сборку.
+    workerGeometry = await viaWorker().catch(() => { fallbackUsed = true; return build(); });
+    const workerMs = performance.now() - start;
+    const localStart = performance.now();
+    localGeometry = await build();
+    const localMs = performance.now() - localStart;
+    material = new THREE.MeshStandardMaterial();
+    const group = new THREE.Group();
+    group.add(new THREE.Mesh(workerGeometry, material));
+    group.updateMatrixWorld(true);
+    const glb = await new GLTFExporter().parseAsync(group, { binary: true });
+    const loaded = await new GLTFLoader().parseAsync(glb, '');
+    loaded.scene.traverse(object => { if (object.isMesh) glbGeometry = object.geometry; });
+    if (!glbGeometry) throw new Error('GLB не содержит сетку');
+    const stl = new STLExporter().parse(group, { binary: true });
+    stlGeometry = new STLLoader().parse(stl.buffer);
+    const geometries = [workerGeometry, localGeometry, glbGeometry, stlGeometry];
+    const topologies = geometries.map(geo => analyzeTopology(geo)), volumes = geometries.map(geo => volumeOf(geo));
+    const normalCounts = geometries.map(geo => {
+      const normal = geo.getAttribute('normal');
+      if (!normal || normal.count !== geo.getAttribute('position').count) throw new Error('Отсутствуют нормали');
+      for (let i = 0; i < normal.count; i++) {
+        const length = Math.hypot(normal.getX(i), normal.getY(i), normal.getZ(i));
+        if (!Number.isFinite(length) || Math.abs(length - 1) > 0.01) throw new Error('Некорректная нормаль');
+      }
+      return normal.count;
+    });
+    for (const t of topologies) if (t.open || t.multi || t.degenerate || t.twins) throw new Error(`Дефект топологии: ${JSON.stringify(t)}`);
+    if (volumes.some(volume => Math.abs(volumes[0] - volume) > 0.001)) throw new Error('Объёмы различаются');
+    return { fallbackUsed, workerMs, localMs, topologies, volumes, normalCounts, glbBytes: glb.byteLength, stlBytes: stl.byteLength };
+  } finally {
+    for (const geo of [workerGeometry, localGeometry, glbGeometry, stlGeometry]) geo?.dispose();
+    material?.dispose();
+  }
 }
 run().then(result => { document.querySelector('#result').textContent = JSON.stringify(result, null, 2); document.body.dataset.status = 'ok'; }, error => { document.querySelector('#result').textContent = String(error); document.body.dataset.status = 'error'; });

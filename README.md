@@ -48,6 +48,8 @@ npm run build    # проверка типов + сборка в один фай
 | `npm run probe:cage -- [JSON]` | отдельный эксперимент сравнения CSG и manifold-3d, не применяется в приложении |
 | `npm run audit:cage:experimental` | эксперимент: табличные сборки, выборка поверхностей, binary STL round-trip и приближённые проверки |
 | `npm run audit:cage:boundaries` | исследование выбранных свободных параметров: печатает отказы и различия, не является нормативной проверкой |
+| `npm run audit:cage:extremes` | направленные крайние и некорректные параметры; проверяет зафиксированные отказы и внутреннюю топологию кандидата |
+| `npm run audit:cage:export` | временные STL и manifest для независимого анализа; инструкция и ограничения в [отчёте](docs/exchange/parts-proto-1-independent-cage-and-sync.md) |
 | `npm run test:visual` | браузерный smoke-тест AO, сечения, PNG и GLB; требуется запущенный сервер и Chromium |
 | `npm run test:worker:browser` | production single-file: Worker, сбой запуска и fallback, проверка параметров и JSON; требуется Chromium |
 
