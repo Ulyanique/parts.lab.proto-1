@@ -43,6 +43,22 @@ describe("каталог", () => {
     }
   });
 
+  it("плоская торцевая грань головки болта сохраняет нормали после CSG", () => {
+    const g = build("iso4017", { size: "M3", length: 30 }).bodies[0].geo;
+    const p = g.getAttribute("position"), n = g.getAttribute("normal"), index = g.getIndex()!;
+    const top = -registry.iso4017.table!.M3.k;
+    let corners = 0;
+    for (let i = 0; i < index.count; i += 3) {
+      const ids = [index.getX(i), index.getX(i + 1), index.getX(i + 2)];
+      if (!ids.every((id) => Math.abs(p.getZ(id) - top) < 1e-5)) continue;
+      for (const id of ids) {
+        expect(n.getZ(id)).toBeLessThan(-0.999);
+        corners++;
+      }
+    }
+    expect(corners).toBeGreaterThan(0);
+  });
+
   it("габариты шайбы ISO 7089 M3: 7 × 7 × 0,5 мм", () => {
     const s = computeStats(build("iso7089", { size: "M3" }));
     expect(s.size[0]).toBeCloseTo(7, 3);
