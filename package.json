@@ -22,9 +22,13 @@
     "audit:cage:boundaries": "tsx scripts/audit-cage-boundaries.ts",
     "audit:cage:export": "tsx scripts/export-cage-audit.ts",
     "audit:cage:extremes": "tsx scripts/audit-cage-extremes.ts",
+    "audit:cage:sampled": "tsx scripts/audit-cage-sampled.ts",
     "build:cage:browser": "vite build --config experiments/cage-browser/vite.config.mjs",
     "test:cage:browser": "node experiments/cage-browser/test.mjs",
-    "test:worker:browser": "node scripts/test-worker-browser.mjs"
+    "test:worker:browser": "node scripts/test-worker-browser.mjs",
+    "test:assembly:export": "node scripts/test-assembly-export-browser.mjs",
+    "build:candidate:assembly": "vite build --config experiments/cage-assembly/vite.config.mjs",
+    "test:candidate:assembly": "node scripts/test-candidate-assembly-export.mjs"
   },
   "dependencies": {
     "react": "19.2.6",
