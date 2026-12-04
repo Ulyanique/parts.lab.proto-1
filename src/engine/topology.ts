@@ -311,20 +311,21 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS): THREE
 
   // выходные буферы: только используемые вершины + новые вершины на рёбрах и в центрах
   const outPos: number[] = [], outNor: number[] = [], outIdx: number[] = [], outWid: number[] = [];
-  const outIndex = new Int32Array(W).fill(-1);
+  const outIndex = new Map<string, number>();
   const firstOut = new Int32Array(W).fill(-1);
-  /** вершина-угол: одна на все треугольники с этим welded id */
-  const emit = (v: number): number => {
-    let o = outIndex[v];
-    if (o < 0) {
-      o = outPos.length / 3;
-      outIndex[v] = o;
-      firstOut[v] = o;
-      const j = rep[v];
-      outPos.push(X[j], Y[j], Z[j]);
-      outNor.push(nor ? nor.getX(j) : 0, nor ? nor.getY(j) : 0, nor ? nor.getZ(j) : 0);
-      outWid.push(v);
-    }
+  /** Топологическая вершина общая, но её нормали на разных гранях могут отличаться. */
+  const emit = (v: number, corner: number): number => {
+    const nx = nor ? nor.getX(corner) : 0, ny = nor ? nor.getY(corner) : 0, nz = nor ? nor.getZ(corner) : 0;
+    const key = `${v}:${nx}:${ny}:${nz}`;
+    const cached = outIndex.get(key);
+    if (cached !== undefined) return cached;
+    const o = outPos.length / 3;
+    outIndex.set(key, o);
+    if (firstOut[v] < 0) firstOut[v] = o;
+    const j = rep[v];
+    outPos.push(X[j], Y[j], Z[j]);
+    outNor.push(nx, ny, nz);
+    outWid.push(v);
     return o;
   };
   /** вершина на ребре треугольника t (от угла k к углу k+1): своя на каждый треугольник, с интерполированной нормалью */
@@ -366,7 +367,7 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS): THREE
       if (s.length) { splits[k] = s; any = true; }
     }
     if (!any) {
-      outIdx.push(emit(v[0]), emit(v[1]), emit(v[2]));
+      outIdx.push(emit(v[0], corners[3 * t]), emit(v[1], corners[3 * t + 1]), emit(v[2], corners[3 * t + 2]));
       continue;
     }
     const nSplit = (splits[0].length ? 1 : 0) + (splits[1].length ? 1 : 0) + (splits[2].length ? 1 : 0);
@@ -376,10 +377,10 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS): THREE
       const k = splits.findIndex((s) => s.length);
       const c = v[(k + 2) % 3];
       if (splits[k].every((s) => onEdge(c, s.v).length === 0)) {
-        const co = emit(c);
-        const seq: number[] = [emit(v[k])];
+        const co = emit(c, corners[3 * t + ((k + 2) % 3)]);
+        const seq: number[] = [emit(v[k], corners[3 * t + k])];
         for (const q of splits[k]) seq.push(emitSplit(t, k, q));
-        seq.push(emit(v[(k + 1) % 3]));
+        seq.push(emit(v[(k + 1) % 3], corners[3 * t + ((k + 1) % 3)]));
         for (let i = 0; i + 1 < seq.length; i++) outIdx.push(co, seq[i], seq[i + 1]);
         continue;
       }
@@ -391,7 +392,7 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS): THREE
     for (let k = 0; k < 3; k++) {
       const ja = rep[v[k]];
       const ia = corners[3 * t + k];
-      ring.push(emit(v[k]));
+      ring.push(emit(v[k], ia));
       cx += X[ja]; cy += Y[ja]; cz += Z[ja];
       if (nor) { cnx += nor.getX(ia); cny += nor.getY(ia); cnz += nor.getZ(ia); }
       for (const q of splits[k]) {

@@ -21,6 +21,7 @@ export function readUrl(hash: string, registry: Registry, fallback: string): Url
     const sp = new URLSearchParams(query);
     const values: Record<string, string | number> = {};
     for (const p of registry[rawId].params) {
+      if (p.hidden) continue;
       const v = sp.get(p.id);
       if (v === null || v === "") continue;
       values[p.id] = p.type === "choice" || p.type === "number" ? Number(v) : v;
@@ -36,6 +37,7 @@ export function buildHash(def: PartDef, params: Record<string, string | number>)
   const defaults = defaultParams(def);
   const sp = new URLSearchParams();
   for (const p of def.params) {
+    if (p.hidden) continue;
     const v = params[p.id];
     if (v !== undefined && v !== defaults[p.id]) sp.set(p.id, String(v));
   }

@@ -1,6 +1,8 @@
 import * as THREE from "three";
 import { Brush, Evaluator, ADDITION, SUBTRACTION, INTERSECTION } from "three-bvh-csg";
 import { ev, makeScope, num, Scope } from "./expr";
+import { validateCageParameters } from "./cageParameters";
+import { countMeshComponents } from "./meshConnectivity";
 import { MB, box, helixCircle, helixRect, lathe, pathToSegs, prism, sphereSegs, threadRod, torus, triCount, volumeOf } from "./mesh";
 import { repairGeometry } from "./topology";
 import type { AsmEntry, Body, BuildResult, PartDef, Registry } from "./types";
@@ -180,60 +182,79 @@ export function resolveScope(def: PartDef, user: Record<string, string | number>
 
 const matOf = (m: string, scope: Scope) => (m.startsWith("=") ? String(ev(m.slice(1), scope)) : m);
 
-export function buildPart(def: PartDef, user: Record<string, string | number>, reg: Registry, depth = 0): BuildResult {
+/** Injectable cage builder for isolated experiments. The normal application supplies none. */
+export interface BuildOptions {
+  cageBuilder?: (def: PartDef, params: Record<string, string | number>) => THREE.BufferGeometry;
+}
+
+export function buildPart(def: PartDef, user: Record<string, string | number>, reg: Registry, depth = 0, options: BuildOptions = {}): BuildResult {
   if (depth > 6) throw new Error("Слишком глубокая вложенность сборки");
   const { scope, params } = resolveScope(def, user);
+  if (def.id === "brg_cage") validateCageParameters(params);
   const bodies: Body[] = [];
-  let designation = def.title;
-  if (def.designation) designation = String(ev(def.designation, scope));
+  const owned = new Set<THREE.BufferGeometry>();
+  try {
+    let designation = def.title;
+    if (def.designation) designation = String(ev(def.designation, scope));
 
-  if (def.bodies) {
-    for (const b of def.bodies) {
-      const geo = buildTree(b.tree, scope);
-      bodies.push({
-        name: b.name, geo, matrix: new THREE.Matrix4(), material: matOf(b.material, scope),
-        volume: volumeOf(geo), explode: [0, 0, 0],
-      });
+    if (def.bodies) {
+      for (const b of def.bodies) {
+        const geo = def.id === "brg_cage" && options.cageBuilder ? options.cageBuilder(def, params) : buildTree(b.tree, scope);
+        owned.add(geo);
+        if (def.id === "brg_cage") {
+          const components = countMeshComponents(geo);
+          if (components !== 1) throw new Error(`Сепаратор: сетка распалась на ${components} компонентов (проверка по вершинам).`);
+        }
+        bodies.push({
+          name: b.name, geo, matrix: new THREE.Matrix4(), material: matOf(b.material, scope),
+          volume: volumeOf(geo), explode: [0, 0, 0],
+        });
+      }
     }
-  }
-  if (def.assembly) {
-    for (const e of def.assembly as AsmEntry[]) {
-      if (e.when !== undefined && !ev(e.when, scope)) continue;
-      const sub = reg[e.part];
-      if (!sub) throw new Error(`Компонент «${e.part}» не найден в каталоге`);
-      const subParams: Record<string, any> = {};
-      for (const [k, x] of Object.entries(e.params ?? {})) subParams[k] = ev(x, scope);
-      const res = buildPart(sub, subParams, reg, depth + 1);
-      const count = e.array ? num(e.array.count, scope) : 1;
-      const start = e.array?.polar?.start !== undefined ? num(e.array.polar.start, scope) : 0;
-      const t = (e.t ? ev(e.t, scope) : [0, 0, 0]) as number[];
-      const rot = (e.rot ? ev(e.rot, scope) : [0, 0, 0]) as number[];
-      const ex = (e.explode ? ev(e.explode, scope) : [0, 0, 0]) as [number, number, number];
-      for (let k = 0; k < count; k++) {
-        const M = new THREE.Matrix4().makeRotationZ((((start + (360 * k) / count) * Math.PI) / 180) * (e.array ? 1 : 0));
-        M.multiply(new THREE.Matrix4().makeTranslation(t[0], t[1], t[2]));
-        M.multiply(
-          new THREE.Matrix4().makeRotationFromEuler(
-            new THREE.Euler((rot[0] * Math.PI) / 180, (rot[1] * Math.PI) / 180, (rot[2] * Math.PI) / 180, "XYZ")
-          )
-        );
-        for (const sb of res.bodies) {
-          bodies.push({
-            name: e.array ? `${e.name} ${k + 1}` : e.name,
-            geo: sb.geo,
-            matrix: M.clone().multiply(sb.matrix),
-            material: e.material ? matOf(e.material, scope) : sb.material,
-            volume: sb.volume,
-            explode: ex,
-          });
+    if (def.assembly) {
+      for (const e of def.assembly as AsmEntry[]) {
+        if (e.when !== undefined && !ev(e.when, scope)) continue;
+        const sub = reg[e.part];
+        if (!sub) throw new Error(`Компонент «${e.part}» не найден в каталоге`);
+        const subParams: Record<string, any> = {};
+        for (const [k, x] of Object.entries(e.params ?? {})) subParams[k] = ev(x, scope);
+        const res = buildPart(sub, subParams, reg, depth + 1, options);
+        for (const body of res.bodies) owned.add(body.geo);
+        const count = e.array ? num(e.array.count, scope) : 1;
+        const start = e.array?.polar?.start !== undefined ? num(e.array.polar.start, scope) : 0;
+        const t = (e.t ? ev(e.t, scope) : [0, 0, 0]) as number[];
+        const rot = (e.rot ? ev(e.rot, scope) : [0, 0, 0]) as number[];
+        const ex = (e.explode ? ev(e.explode, scope) : [0, 0, 0]) as [number, number, number];
+        for (let k = 0; k < count; k++) {
+          const M = new THREE.Matrix4().makeRotationZ((((start + (360 * k) / count) * Math.PI) / 180) * (e.array ? 1 : 0));
+          M.multiply(new THREE.Matrix4().makeTranslation(t[0], t[1], t[2]));
+          M.multiply(
+            new THREE.Matrix4().makeRotationFromEuler(
+              new THREE.Euler((rot[0] * Math.PI) / 180, (rot[1] * Math.PI) / 180, (rot[2] * Math.PI) / 180, "XYZ")
+            )
+          );
+          for (const sb of res.bodies) {
+            bodies.push({
+              name: e.array ? `${e.name} ${k + 1}` : e.name,
+              geo: sb.geo,
+              matrix: M.clone().multiply(sb.matrix),
+              material: e.material ? matOf(e.material, scope) : sb.material,
+              volume: sb.volume,
+              explode: ex,
+            });
+          }
         }
       }
     }
+    const dims = (def.dims ?? []).map((d) => ({ k: d.k, name: d.name, value: Number(ev(d.v, scope)), unit: d.unit ?? "мм" }));
+    let tris = 0;
+    for (const b of bodies) tris += triCount(b.geo);
+    return { def, params, designation, dims, bodies, isAssembly: !!def.assembly, tris };
+  } catch (error) {
+    // Части сборки уже могли быть построены до отказа следующего компонента.
+    for (const geo of owned) geo.dispose();
+    throw error;
   }
-  const dims = (def.dims ?? []).map((d) => ({ k: d.k, name: d.name, value: Number(ev(d.v, scope)), unit: d.unit ?? "мм" }));
-  let tris = 0;
-  for (const b of bodies) tris += triCount(b.geo);
-  return { def, params, designation, dims, bodies, isAssembly: !!def.assembly, tris };
 }
 
 export { MB };

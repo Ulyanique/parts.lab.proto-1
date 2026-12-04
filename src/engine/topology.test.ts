@@ -42,6 +42,42 @@ describe("аналитические тела", () => {
 });
 
 describe("repairGeometry", () => {
+  it("сохраняет нормали отдельных граней на острых рёбрах", () => {
+    const source = new THREE.BoxGeometry(2, 4, 6);
+    const result = repairGeometry(source);
+    expect(analyzeTopology(result).open).toBe(0);
+    expect(volumeOf(result)).toBeCloseTo(volumeOf(source), 5);
+    const p = result.getAttribute("position"), n = result.getAttribute("normal"), index = result.getIndex()!;
+    for (let i = 0; i < index.count; i += 3) {
+      const [a, b, c] = [index.getX(i), index.getX(i + 1), index.getX(i + 2)];
+      const face = new THREE.Vector3().fromBufferAttribute(p, b).sub(new THREE.Vector3().fromBufferAttribute(p, a))
+        .cross(new THREE.Vector3().fromBufferAttribute(p, c).sub(new THREE.Vector3().fromBufferAttribute(p, a))).normalize();
+      for (const vertex of [a, b, c]) expect(new THREE.Vector3().fromBufferAttribute(n, vertex).dot(face)).toBeGreaterThan(0.999);
+    }
+  });
+
+  it("сохраняет нормали плоской грани при делении её ребра на T-стыке", () => {
+    const a = new THREE.Vector3(0, 0, 0), b = new THREE.Vector3(2, 0, 0), c = new THREE.Vector3(0, 2, 0);
+    const mid = new THREE.Vector3(1, 1, 0), d = new THREE.Vector3(1, 1, 1);
+    const g = new THREE.BufferGeometry();
+    const pos: number[] = [], normals: number[] = [];
+    for (const [p, q, r] of [[a, b, c], [b, d, mid], [mid, d, c]]) {
+      const normal = q.clone().sub(p).cross(r.clone().sub(p)).normalize();
+      for (const v of [p, q, r]) { pos.push(...v.toArray()); normals.push(...normal.toArray()); }
+    }
+    g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+    g.setAttribute("normal", new THREE.Float32BufferAttribute(normals, 3));
+    const result = repairGeometry(g), idx = result.getIndex()!, p = result.getAttribute("position"), n = result.getAttribute("normal");
+    expect(analyzeTopology(result).open).toBe(4);
+    let checked = 0;
+    for (let i = 0; i < idx.count; i += 3) {
+      const ids = [idx.getX(i), idx.getX(i + 1), idx.getX(i + 2)];
+      if (!ids.every((id) => Math.abs(p.getZ(id)) < 1e-6)) continue;
+      for (const id of ids) { expect(n.getZ(id)).toBeCloseTo(1, 6); checked++; }
+    }
+    expect(checked).toBeGreaterThan(3);
+  });
+
   it("вычитание со смещением: открытых рёбер нет, объём сохранён", () => {
     const raw = csg(SUBTRACTION, cyl(5, 0, 10), cyl(2, -1, 11).applyMatrix4(new THREE.Matrix4().makeTranslation(1, 0, 0)));
     expect(analyzeTopology(raw).open).toBeGreaterThan(0);

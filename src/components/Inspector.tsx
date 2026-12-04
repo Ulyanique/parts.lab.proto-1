@@ -1,7 +1,8 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { MAT_DATA } from "../engine/materialData";
 import { optLabel, optValue, paramOptions } from "../engine/params";
 import type { Stats } from "../engine/stats";
+import type { MeshIssue } from "../engine/quality";
 import type { BuildResult, ParamDef, PartDef } from "../engine/types";
 import type { ExportKind } from "../engine/export";
 import { fmt } from "../utils/format";
@@ -18,10 +19,12 @@ function Section({ title, children, right }: { title: string; children: React.Re
   );
 }
 
-function NumberField({ p, value, onChange }: { p: ParamDef; value: number; onChange: (v: number) => void }) {
+function NumberField({ p, id, describedBy, value, onChange }: { p: ParamDef; id: string; describedBy?: string; value: number; onChange: (v: number) => void }) {
   return (
     <input
       key={value}
+      id={id}
+      aria-describedby={describedBy}
       type="number"
       className="field"
       defaultValue={value}
@@ -45,15 +48,18 @@ interface Props {
   onReset: () => void;
   result: BuildResult | null;
   stats: Stats | null;
+  quality: MeshIssue[];
   busy: boolean;
   error: string | null;
   genMs: number;
   onExport: (k: ExportKind) => void;
   onSnapshot: () => void;
+  cageExperiment?: { available: boolean; enabled: boolean; onChange: (enabled: boolean) => void };
 }
 
-export default function Inspector({ def, params, setParam, onReset, result, stats, busy, error, genMs, onExport, onSnapshot }: Props) {
+export default function Inspector({ def, params, setParam, onReset, result, stats, quality, busy, error, genMs, onExport, onSnapshot, cageExperiment }: Props) {
   const [showAll, setShowAll] = useState(false);
+  const fieldIdPrefix = useId();
   const matId = String(params.material ?? def.material ?? def.materials?.[0] ?? "");
   const single = !def.assembly && def.materials && def.materials.length > 0;
 
@@ -66,6 +72,29 @@ export default function Inspector({ def, params, setParam, onReset, result, stat
       </div>
 
       <div className="flex-1 overflow-y-auto min-h-0">
+        {cageExperiment && (
+          <section className="px-5 py-4 border-b border-line text-[11px] leading-relaxed text-ink" aria-label="Ограниченный испытательный стенд">
+            <strong className="text-accent">Испытательная сборка — не для производства</strong>
+            <p className="text-dim">Экспериментальная геометрия изменяет экспорт и не подтверждена для изготовления. При ошибке явно вернитесь к обычному ядру.</p>
+            {cageExperiment.available && <label className="flex items-center gap-2 mt-2"><input type="checkbox" checked={cageExperiment.enabled} onChange={(e) => cageExperiment.onChange(e.target.checked)} />Экспериментальный сепаратор Manifold</label>}
+          </section>
+        )}
+        {quality.length > 0 && (
+          <div id="quality-warning" role="status" className="px-5 py-4 border-b border-line text-[11px] leading-relaxed text-ink">
+            <div className="text-accent font-medium mb-1">Предупреждение: дефекты сетки</div>
+            {quality.map((issue, i) => (
+              <div key={`${issue.body}-${i}`}>
+                {issue.body}: {[
+                  issue.open ? `открытые рёбра: ${issue.open}` : "",
+                  issue.multi ? `не-манифолдные направленные рёбра: ${issue.multi}` : "",
+                  issue.degenerate ? `вырождаются при сварке: ${issue.degenerate}` : "",
+                  issue.twins ? `пары совпадающих треугольников: ${issue.twins}` : "",
+                ].filter(Boolean).join("; ")}.
+              </div>
+            ))}
+            <p className="mt-1 text-dim">Проверка по допуску сварки; возможны проблемы при экспорте. Пересечения и z-fighting не проверяются.</p>
+          </div>
+        )}
         <Section
           title="Параметры"
           right={
@@ -75,18 +104,22 @@ export default function Inspector({ def, params, setParam, onReset, result, stat
           }
         >
           <div className="space-y-3">
-            {def.params.map((p) => {
+            {def.params.filter((p) => !p.hidden).map((p) => {
               const v = params[p.id];
+              const id = `${fieldIdPrefix}-param-${p.id}`;
+              const describedBy = p.unit ? `${id}-unit` : undefined;
               return (
-                <label key={p.id} className="block">
+                <div key={p.id}>
                   <div className="flex justify-between mb-1">
-                    <span className="text-[11px] text-dim">{p.label}</span>
-                    {p.unit && <span className="mono text-[10px] text-faint">{p.unit}</span>}
+                    <label htmlFor={id} className="text-[11px] text-dim">{p.label}</label>
+                    {p.unit && <span id={describedBy} className="mono text-[10px] text-faint">{p.unit}</span>}
                   </div>
                   {p.type === "number" ? (
-                    <NumberField p={p} value={Number(v)} onChange={(x) => setParam(p.id, x)} />
+                    <NumberField p={p} id={id} describedBy={describedBy} value={Number(v)} onChange={(x) => setParam(p.id, x)} />
                   ) : (
                     <select
+                      id={id}
+                      aria-describedby={describedBy}
                       className="field"
                       value={String(v)}
                       onChange={(e) => {
@@ -101,18 +134,18 @@ export default function Inspector({ def, params, setParam, onReset, result, stat
                       ))}
                     </select>
                   )}
-                </label>
+                </div>
               );
             })}
             {single && (
-              <label className="block">
-                <div className="text-[11px] text-dim mb-1">Материал</div>
-                <select className="field" value={matId} onChange={(e) => setParam("material", e.target.value)}>
+              <div>
+                <label htmlFor={`${fieldIdPrefix}-material`} className="block text-[11px] text-dim mb-1">Материал</label>
+                <select id={`${fieldIdPrefix}-material`} className="field" value={matId} onChange={(e) => setParam("material", e.target.value)}>
                   {def.materials!.map((m) => (
                     <option key={m} value={m}>{MAT_DATA[m]?.name ?? m}</option>
                   ))}
                 </select>
-              </label>
+              </div>
             )}
           </div>
         </Section>
@@ -193,7 +226,7 @@ export default function Inspector({ def, params, setParam, onReset, result, stat
             {busy ? <><span className="spinner" />генерация</> : result ? `${fmt(genMs, 0)} мс` : ""}
           </div>
         </div>
-        {error && <div className="text-[11px] text-accent mb-3 leading-snug">{error}</div>}
+        {error && <div role="alert" className="text-[11px] text-accent mb-3 leading-snug">{error}</div>}
         <div className="grid grid-cols-5 gap-1.5">
           {(["stl", "obj", "glb", "json"] as ExportKind[]).map((k) => (
             <button key={k} className="btn mono uppercase" disabled={!result || busy} onClick={() => onExport(k)}>{k}</button>
