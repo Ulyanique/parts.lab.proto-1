@@ -62,7 +62,7 @@ for (const size of Object.keys(bearing.table!)) for (const seal of ["none", "zz"
     for (const geo of geometries) geo.dispose();
   }
 }
-console.log(`Проверено: ${count}; с отклонениями: ${failed}. Критерии: топология, контакт-пары, объём ±0,1%, длина нормалей ±0,01.`);
+console.log(`Проверено: ${count}; с отклонениями: ${failed}. Критерии: связность по вершинам, топология, контакт-пары, объём ±0,1%, длина нормалей ±0,01.`);
 console.log(`Макс. относительное отличие объёма: ${maxDifference}; ошибка длины нормали: ${maxNormalError}; время сборки кандидата: ${maxBuildMs.toFixed(1)} мс.`);
 console.log("Проверки приближённые, свободные параметры не перебраны, рабочее приложение использует прежнее ядро.");
 if (failed) process.exitCode = 1;

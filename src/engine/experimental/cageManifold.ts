@@ -1,6 +1,8 @@
 import * as THREE from "three";
 import type { Manifold, ManifoldToplevel } from "manifold-3d";
 import { buildTree, defaultParams, resolveScope } from "../build";
+import { validateCageParameters } from "../cageParameters";
+import { countMeshComponents } from "../meshConnectivity";
 import { repairGeometry } from "../topology";
 import type { PartDef } from "../types";
 import { creaseNormals } from "./creaseNormals";
@@ -8,6 +10,7 @@ import { creaseNormals } from "./creaseNormals";
 /** Экспериментальная сборка текущего дерева сепаратора; не меняет рабочее ядро. */
 export function buildExperimentalCage(wasm: ManifoldToplevel, def: PartDef, override: Record<string, string | number> = {}): THREE.BufferGeometry {
   const params = { ...defaultParams(def), ...override };
+  validateCageParameters(params);
   const { scope } = resolveScope(def, params);
   const tree = def.bodies?.[0]?.tree;
   const base = tree?.children?.[0], ring = base?.children?.[0], webs = base?.children?.[1], pockets = tree?.children?.[1];
@@ -54,7 +57,11 @@ export function buildExperimentalCage(wasm: ManifoldToplevel, def: PartDef, over
         // При пустом результате repairGeometry возвращает входной объект.
         // Его нельзя возвращать наружу: finally ниже освобождает shaded.
         if (repaired === shaded) throw new Error("Ремонт не создал непустую сетку");
-        return repaired;
+        try {
+          const components = countMeshComponents(repaired);
+          if (components !== 1) throw new Error(`Сепаратор: сетка распалась на ${components} компонентов (проверка по вершинам).`);
+          return repaired;
+        } catch (error) { repaired.dispose(); throw error; }
       } finally { shaded.dispose(); }
     } finally { geometry.dispose(); }
   } finally {

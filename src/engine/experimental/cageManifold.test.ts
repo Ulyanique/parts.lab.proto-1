@@ -52,6 +52,10 @@ describe("экспериментальное ядро сепаратора", () 
   it("не выдаёт сетку при недопустимом операнде с отрицательным радиусом профиля", () => {
     expect(() => buildExperimentalCage(wasm, registry.brg_cage, { dm: 5, Dw: 30, Z: 5 })).toThrow();
   });
+  it("отклоняет распавшуюся сетку даже при допустимом расстоянии между шариками", () => {
+    const dm = 40, Z = 24, Dw = dm * Math.sin(Math.PI / Z) * 0.999;
+    expect(() => buildExperimentalCage(wasm, registry.brg_cage, { dm, Dw, Z })).toThrow("сетка распалась на 25 компонентов");
+  }, 30_000);
   it("отклоняет неизвестную структуру дерева", () => {
     const def = structuredClone(registry.brg_cage);
     def.bodies![0].tree.children[0].children[1].start = "0";
