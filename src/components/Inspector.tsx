@@ -93,7 +93,7 @@ export default function Inspector({ def, params, setParam, onReset, result, stat
           }
         >
           <div className="space-y-3">
-            {def.params.map((p) => {
+            {def.params.filter((p) => !p.hidden).map((p) => {
               const v = params[p.id];
               return (
                 <label key={p.id} className="block">

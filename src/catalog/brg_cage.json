@@ -8,9 +8,10 @@
   "params": [
     { "id": "dm", "label": "Диаметр центров шариков dm", "type": "number", "unit": "мм", "default": 33.5, "min": 5, "max": 300, "step": 0.5 },
     { "id": "Dw", "label": "Диаметр шарика Dw", "type": "number", "unit": "мм", "default": 7.938, "min": 1.5, "max": 30, "step": 0.001 },
-    { "id": "Z", "label": "Число шариков Z", "type": "number", "default": 8, "min": 5, "max": 24, "step": 1 }
+    { "id": "Z", "label": "Число шариков Z", "type": "number", "default": 8, "min": 5, "max": 24, "step": 1 },
+    { "id": "heightLimit", "label": "Ограничение высоты сборки", "type": "number", "default": 1000, "min": 0, "max": 1000, "hidden": true }
   ],
-  "vars": { "arc": "PI*dm/Z", "wt": "max(0.25*Dw, arc-1.0*Dw)" },
+  "vars": { "arc": "PI*dm/Z", "wt": "max(0.25*Dw, arc-1.0*Dw)", "ztop": "max(0.47*Dw+0.01,min(0.58*Dw,heightLimit))" },
   "designation": "`Сепаратор Z=${Z}`",
   "dims": [{ "k": "Z", "name": "Число карманов", "v": "Z", "unit": "шт" }, { "k": "dm", "name": "Диаметр делительной окружности", "v": "dm" }],
   "bodies": [
@@ -23,9 +24,9 @@
           {
             "op": "union",
             "children": [
-              { "op": "revolve", "path": [["M", "dm/2-0.13*Dw", "0.47*Dw"], ["L", "dm/2+0.13*Dw", "0.47*Dw"], ["L", "dm/2+0.13*Dw", "0.58*Dw"], ["L", "dm/2-0.13*Dw", "0.58*Dw"], ["Z"]] },
+              { "op": "revolve", "path": [["M", "dm/2-0.13*Dw", "0.47*Dw"], ["L", "dm/2+0.13*Dw", "0.47*Dw"], ["L", "dm/2+0.13*Dw", "ztop"], ["L", "dm/2-0.13*Dw", "ztop"], ["Z"]] },
               { "op": "array", "count": "Z", "start": "180/Z",
-                "child": { "op": "box", "size": ["0.26*Dw", "wt", "0.88*Dw"], "t": ["dm/2", 0, "0.14*Dw"] } }
+                "child": { "op": "box", "size": ["0.26*Dw", "wt", "ztop+0.3*Dw"], "t": ["dm/2", 0, "(ztop-0.3*Dw)/2"] } }
             ]
           },
           { "op": "array", "count": "Z", "child": { "op": "sphere", "r": "0.54*Dw", "seg": 48, "lat": 24, "t": ["dm/2", 0, 0] } }

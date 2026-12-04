@@ -29,6 +29,11 @@ describe("validateCatalog", () => {
     expect(issues.some((i) => i.message.includes("не найден в каталоге"))).toBe(true);
   });
 
+  it("требует значение по умолчанию для внутреннего параметра", () => {
+    const def = { id: "x", category: "fasteners", title: "X", standards: [{ code: "ISO 1" }], params: [{ id: "h", label: "H", type: "number" as const, hidden: true }] };
+    expect(validateCatalog({ x: def }).some((i) => i.message.includes("скрытому параметру нужен default"))).toBe(true);
+  });
+
   it("находит цикл сборок", () => {
     const base = { category: "fasteners", title: "X", standards: [{ code: "ISO 1" }], params: [] };
     const a = { ...base, id: "a", assembly: [{ name: "A", part: "b" }] };
