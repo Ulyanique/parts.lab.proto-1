@@ -2,7 +2,6 @@ import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import type { BuildResult } from "../engine/types";
 import { getMaterial, makeEnvironment } from "./materials";
-import { assignMaterialUV } from "./materials/uv";
 
 interface Item {
   mesh: THREE.Mesh;
@@ -45,8 +44,8 @@ export class Stage {
     const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
     r.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     r.outputColorSpace = THREE.SRGBColorSpace;
-    r.toneMapping = THREE.ACESFilmicToneMapping;
-    r.toneMappingExposure = 1.05;
+    r.toneMapping = THREE.NeutralToneMapping;
+    r.toneMappingExposure = 1.0;
     r.shadowMap.enabled = true;
     r.shadowMap.type = THREE.PCFSoftShadowMap;
     r.localClippingEnabled = true;
@@ -72,13 +71,13 @@ export class Stage {
     this.holder.add(this.model);
     this.scene.add(this.holder);
 
-    this.key = new THREE.DirectionalLight(0xfff3e4, 2.4);
+    this.key = new THREE.DirectionalLight(0xfff4e6, 1.5);
     this.key.castShadow = true;
     this.key.shadow.mapSize.set(2048, 2048);
     this.key.shadow.radius = 5;
     this.key.shadow.blurSamples = 16;
     this.scene.add(this.key, this.key.target);
-    this.fill = new THREE.DirectionalLight(0xdbe8ff, 0.5);
+    this.fill = new THREE.DirectionalLight(0xe8f0ff, 0.5);
     this.scene.add(this.fill, this.fill.target);
 
     const gm = new THREE.ShadowMaterial({ opacity: 0.55 });
@@ -155,7 +154,6 @@ export class Stage {
     this.mats.clear();
     const prevR = this.radius;
     for (const b of res.bodies) {
-      assignMaterialUV(b.geo);
       const mat = getMaterial(b.material);
       this.mats.add(mat);
       const mesh = new THREE.Mesh(b.geo, mat);
