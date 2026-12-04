@@ -17,7 +17,10 @@
     "audit:assembly": "tsx scripts/audit-assembly.ts",
     "test:visual": "node scripts/visual-test.mjs",
     "probe:cage": "tsx scripts/probe-cage.ts",
-    "audit:bearing": "tsx scripts/audit-bearing.ts"
+    "audit:bearing": "tsx scripts/audit-bearing.ts",
+    "audit:cage:experimental": "tsx scripts/audit-cage-experimental.ts",
+    "build:cage:browser": "vite build --config experiments/cage-browser/vite.config.mjs",
+    "test:cage:browser": "node experiments/cage-browser/test.mjs"
   },
   "dependencies": {
     "react": "19.2.6",
