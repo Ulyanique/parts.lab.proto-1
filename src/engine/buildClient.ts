@@ -94,34 +94,54 @@ function run(job: Job) {
   const id = ++seq;
   active = { id, job };
   const req: BuildRequest = { id, partId: job.def.id, params: job.params };
-  w.postMessage(req);
+  try {
+    w.postMessage(req);
+  } catch (err) {
+    fallback(w, err);
+  }
+}
+
+/** Восстанавливаем активное задание, не трогая очередь: settle запустит её позже. */
+function fallback(failedWorker: Worker, reason: unknown) {
+  if (worker !== failedWorker) return;
+  console.warn("Web Worker сборки недоступен, переходим в основной поток:", reason);
+  workerBroken = true;
+  worker = null;
+  failedWorker.terminate();
+  const job = active?.job;
+  active = null;
+  if (job) runHere(job);
+  else if (queued) {
+    const next = queued;
+    queued = null;
+    runHere(next);
+  }
 }
 
 function ensureWorker(): Worker | null {
   if (worker || workerBroken) return worker;
   try {
-    worker = new BuildWorker();
-    worker.onmessage = (e: MessageEvent<BuildResponse>) => {
+    const current = new BuildWorker();
+    worker = current;
+    current.onmessage = (e: MessageEvent<BuildResponse>) => {
+      if (worker !== current || !active) return;
       const m = e.data;
-      if (!active || m.id !== active.id) return;
+      if (!m || typeof m !== "object" || typeof m.id !== "number") {
+        fallback(current, "Некорректный ответ Web Worker");
+        return;
+      }
+      if (m.id !== active.id) return;
       if ("error" in m) settle(undefined, new Error(m.error));
-      else settle({ result: deserializeResult(m.result), ms: m.ms });
-    };
-    worker.onerror = (e) => {
-      // воркер не запустился или упал: текущий и ожидающий запросы выполняем в основном потоке
-      console.warn("Web Worker сборки недоступен, переходим в основной поток:", e.message);
-      workerBroken = true;
-      worker?.terminate();
-      worker = null;
-      const a = active;
-      active = null;
-      if (a) runHere(a.job);
-      if (queued) {
-        const next = queued;
-        queued = null;
-        run(next);
+      else {
+        try {
+          settle({ result: deserializeResult(m.result), ms: m.ms });
+        } catch (err) {
+          settle(undefined, err instanceof Error ? err : new Error(String(err)));
+        }
       }
     };
+    current.onerror = (e) => fallback(current, e.message);
+    current.onmessageerror = () => fallback(current, "Не удалось прочитать ответ Web Worker");
   } catch (err) {
     console.warn("Web Worker сборки недоступен:", err);
     workerBroken = true;
