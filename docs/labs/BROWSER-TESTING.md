@@ -5,7 +5,7 @@
 правил). Последние два решают одну задачу; mat.lab.proto-1 использует экспорт `setupLambdaEnvironment`, proto-2 задаёт
 переменную сам. Общие правила для любого проекта — после вариантов.
 
-**Рабочая инструкция, проверено 2026-12-03:** Debian 12, Linux x86_64, Node 22.22.3, `@sparticuz/chromium` 158.0.0 (Chromium 158.0.8127.0), `playwright-core` 1.65.2 из lockfile parts.lab.proto-1. Эта комбинация прошла указанные ниже smoke-тесты, а не полную визуальную регрессию или проверку совместимости всех браузеров.
+**Рабочая инструкция, проверено 2026-12-03:** Debian 12, Linux x86_64, Node 22.22.3, `@sparticuz/chromium` 158.0.0 (Chromium 158.0.8127.0), `playwright-core` 1.65.2 из lockfile parts.lab.proto-1. Кроме smoke, в этой среде прошли четыре UI-эталона (без canvas), проверка видимости 3D и испытательное сравнение сепаратора; это не проверка совместимости всех браузеров, GPU или правильности геометрии. См. [отчёт запуска](../exchange/parts-proto-1-sparticuz-visual-run.md).
 
 ## Изолированная установка для parts.lab.proto-1
 
@@ -31,7 +31,16 @@ npm run test:worker:browser
 export VISUAL_BASE_URL=http://127.0.0.1:5184
 export VISUAL_DIR="$LABS_BROWSER_HOME/screenshots" # необязательно
 npm run test:visual
+npm run build
+npm run test:visual:diff
+npm run test:scene:metrics
+npm run test:visual:regression
+npm run test:scene:visibility
+npm run build:cage:integration
+npm run test:cage:visual
 ```
+
+`test:visual:regression` использует сохранённые UI-эталоны без canvas; версия браузера и окружение влияют на пиксели. `test:scene:visibility` — ограниченный smoke видимости 3D; `test:cage:visual` сравнивает варианты без порога принятия кандидата. `test:visual:diff` и `test:scene:metrics` — unit-тесты метрик, не браузерные проверки. Тесты не подтверждают правильность 3D-геометрии.
 
 `VISUAL_BASE_URL` здесь используется локальным Node-процессом теста, а не кодом в браузере пользователя. Остановите сервер после теста. Пути и переменные действуют только в этой оболочке; `/tmp` может очищаться. Чтобы убрать только созданные этой инструкцией временные файлы, после остановки тестов выполните `rm -rf -- "$LABS_BROWSER_HOME"` при условии, что переменная по-прежнему содержит выданный `mktemp` путь.
 
