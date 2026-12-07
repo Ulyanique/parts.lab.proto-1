@@ -8,13 +8,16 @@ import { buildExperimentalCage } from "../src/engine/experimental/cageManifold";
 import { volumeOf } from "../src/engine/mesh";
 import { analyzeTopology } from "../src/engine/topology";
 import type { PartDef } from "../src/engine/types";
+import { sourceNormalTrial } from "./cage-source-normal-trial";
 
 const def = JSON.parse(fs.readFileSync("src/catalog/brg_cage.json", "utf8")) as PartDef;
 const params = { ...defaultParams(def), ...(process.argv[2] ? JSON.parse(process.argv[2]) : {}) };
 const { dm, Dw, Z } = params as { dm: number; Dw: number; Z: number };
 const wasm = await Module(); wasm.setup();
 const current = buildPart(def, params, { [def.id]: def }).bodies[0].geo;
-const candidate = buildExperimentalCage(wasm, def, params);
+const mode = process.argv[3] ?? "crease";
+if (mode !== "crease" && mode !== "source") throw new Error("Допустимые режимы: crease, source");
+const candidate = mode === "crease" ? buildExperimentalCage(wasm, def, params) : sourceNormalTrial(wasm, def, params).geometry;
 const samples = 10000, radius = 0.54 * Dw;
 const centers = Array.from({ length: Z }, (_, i) => new THREE.Vector3(dm / 2 * Math.cos(2 * Math.PI * i / Z), dm / 2 * Math.sin(2 * Math.PI * i / Z), 0));
 const nearestCenter = (p: THREE.Vector3) => centers.reduce((a, b) => p.distanceToSquared(a) < p.distanceToSquared(b) ? a : b);

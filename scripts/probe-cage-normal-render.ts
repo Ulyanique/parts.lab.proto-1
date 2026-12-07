@@ -14,6 +14,7 @@ import { createServer } from "vite";
 import { buildPart, defaultParams } from "../src/engine/build";
 import { buildExperimentalCage } from "../src/engine/experimental/cageManifold";
 import type { PartDef } from "../src/engine/types";
+import { sourceNormalTrial } from "./cage-source-normal-trial";
 
 if (!process.env.BROWSER_PATH) throw new Error("Задайте BROWSER_PATH");
 const def = JSON.parse(fs.readFileSync("src/catalog/brg_cage.json", "utf8")) as PartDef;
@@ -37,8 +38,13 @@ for (let i = 0; i < pos.count; i += 3) {
 }
 const asData = (geo: THREE.BufferGeometry) => ({ position: Array.from(geo.getAttribute("position").array), normal: Array.from(geo.getAttribute("normal").array), index: geo.getIndex() ? Array.from(geo.getIndex()!.array) : null });
 const raw = candidate.toNonIndexed();
-assert.deepEqual(Array.from(raw.getAttribute("position").array), Array.from(analytic.getAttribute("position").array), "Изменена геометрия");
-const variants = { current: asData(current), candidate: asData(raw), analytic: asData(analytic) };
+const mode = process.argv[3] ?? "analytic";
+if (mode !== "analytic" && mode !== "source") throw new Error("Режим: analytic или source");
+const source = mode === "source" ? sourceNormalTrial(wasm, def, params).geometry : null;
+const sourceExpanded = source?.toNonIndexed();
+const alternative = sourceExpanded ?? analytic;
+assert.deepEqual(Array.from(raw.getAttribute("position").array), Array.from(alternative.getAttribute("position").array), "Изменена геометрия или порядок граней");
+const variants = { current: asData(current), candidate: asData(raw), [mode]: asData(alternative) };
 const out = await mkdtemp(path.join(os.tmpdir(), "parts-cage-normal-render-"));
 const server = await createServer({ configFile: false, server: { host: "127.0.0.1", port: 5185 }, optimizeDeps: { noDiscovery: true, include: [] }, logLevel: "error" });
 let browser;
@@ -78,9 +84,9 @@ try {
     const changed = pixelmatch(first.data, second.data, output.data, first.width, first.height, { threshold: 0.05 });
     return { changed, image: PNG.sync.write(output) };
   }
-  for (const [a, b] of [["candidate", "analytic"], ["current", "candidate"], ["current", "analytic"]]) {
+  for (const [a, b] of [["candidate", mode], ["current", "candidate"], ["current", mode]]) {
     const result = diff(a, b); await writeFile(path.join(out, `${a}-vs-${b}.png`), result.image);
     console.log(`${a} vs ${b}: ${result.changed} / 810000 pixels (threshold 0.05)`);
   }
-  console.log(`Selected pocket triangles: ${selected}; params: ${JSON.stringify(params)}; output: ${out}`);
-} finally { await browser?.close(); await server.close(); current.dispose(); candidate.dispose(); raw.dispose(); analytic.dispose(); }
+  console.log(`Mode: ${mode}; heuristic pocket triangles: ${selected}; params: ${JSON.stringify(params)}; output: ${out}`);
+} finally { await browser?.close(); await server.close(); current.dispose(); candidate.dispose(); raw.dispose(); analytic.dispose(); source?.dispose(); sourceExpanded?.dispose(); }

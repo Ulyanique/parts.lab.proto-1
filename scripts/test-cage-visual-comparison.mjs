@@ -10,8 +10,9 @@ import { PNG } from 'pngjs';
 import { edgeFraction } from './scene-visibility.mjs';
 
 if (!process.env.BROWSER_PATH) throw new Error('Задайте BROWSER_PATH и сначала выполните npm run build:cage:integration.');
-const app = pathToFileURL(path.resolve('dist/cage-integration/index.html')).href;
-await readFile(path.resolve('dist/cage-integration/index.html'));
+const appFile = path.resolve(process.env.CAGE_VISUAL_APP ?? 'dist/cage-integration/index.html');
+const app = pathToFileURL(appFile).href;
+await readFile(appFile);
 const output = await mkdtemp(path.join(os.tmpdir(), 'parts-cage-visual-'));
 const browser = await chromium.launch({ executablePath: process.env.BROWSER_PATH, headless: true, args: ['--no-sandbox', '--disable-dev-shm-usage', '--use-gl=angle', '--use-angle=swiftshader'] });
 const cases = [

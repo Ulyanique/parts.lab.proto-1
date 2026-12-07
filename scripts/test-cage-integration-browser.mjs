@@ -8,7 +8,8 @@ import { pathToFileURL } from 'node:url';
 
 if (!process.env.BROWSER_PATH) throw new Error('Задайте BROWSER_PATH и выполните npm run build:cage:integration');
 const output = await fs.mkdtemp(path.join(os.tmpdir(), 'parts-integration-'));
-const base = pathToFileURL(path.resolve('dist/cage-integration/index.html')).href;
+const appFile = path.resolve(process.env.CAGE_VISUAL_APP ?? 'dist/cage-integration/index.html');
+const base = pathToFileURL(appFile).href;
 const browser = await chromium.launch({ executablePath: process.env.BROWSER_PATH, headless: true, args: ['--no-sandbox', '--disable-dev-shm-usage', '--use-gl=angle', '--use-angle=swiftshader'] });
 try {
   const cases = [
@@ -104,7 +105,7 @@ try {
   // The experimental error must be visible and must not silently export the old geometry.
   {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
-    const html = await fs.readFile(path.resolve('dist/cage-integration/index.html'), 'utf8');
+    const html = await fs.readFile(appFile, 'utf8');
     await page.route('https://parts.test/', route => route.fulfill({ status: 200, contentType: 'text/html', headers: { 'Content-Security-Policy': "default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; worker-src 'none'" }, body: html }));
     await page.goto('https://parts.test/#brg_6000?size=6000&seal=2rs');
     const checkbox = page.getByRole('checkbox', { name: 'Экспериментальный сепаратор Manifold' });
@@ -126,7 +127,7 @@ try {
   // CSP permits a real blob Worker but forbids WASM compilation in it.
   {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
-    const html = await fs.readFile(path.resolve('dist/cage-integration/index.html'), 'utf8');
+    const html = await fs.readFile(appFile, 'utf8');
     await page.route('https://parts-worker-csp.test/', route => route.fulfill({ status: 200, contentType: 'text/html', headers: { 'Content-Security-Policy': "default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; worker-src blob:" }, body: html }));
     await page.addInitScript(() => {
       const NativeWorker = window.Worker;

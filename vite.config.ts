@@ -17,9 +17,9 @@ export default defineConfig(({ mode }) => ({
   resolve: {
     alias: [
       // Explicit test build only; ordinary builds resolve the disabled production stub.
-      { find: "@/engine/cageFeature", replacement: path.resolve(__dirname, mode === "cage-experiment" ? "src/engine/experimental/cageFeature.ts" : "src/engine/cageFeature.ts") },
+      { find: "@/engine/cageFeature", replacement: path.resolve(__dirname, mode === "cage-source-study" ? "scripts/cage-source-feature.ts" : mode === "cage-experiment" ? "src/engine/experimental/cageFeature.ts" : "src/engine/cageFeature.ts") },
       { find: "@", replacement: path.resolve(__dirname, "src") },
     ],
   },
-  build: mode === "cage-experiment" ? { outDir: "dist/cage-integration", emptyOutDir: true } : {},
+  build: mode === "cage-experiment" ? { outDir: "dist/cage-integration", emptyOutDir: true } : mode === "cage-source-study" ? { outDir: "dist/cage-source-study", emptyOutDir: true } : {},
 }));
