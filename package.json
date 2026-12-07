@@ -29,6 +29,8 @@
     "audit:cage:export": "tsx scripts/export-cage-audit.ts",
     "audit:cage:extremes": "tsx scripts/audit-cage-extremes.ts",
     "audit:cage:sampled": "tsx scripts/audit-cage-sampled.ts",
+    "audit:cage:shading": "tsx scripts/audit-cage-shading.ts",
+    "probe:cage:normals": "tsx scripts/probe-cage-normal-render.ts",
     "build:cage:browser": "vite build --config experiments/cage-browser/vite.config.mjs",
     "test:cage:browser": "node experiments/cage-browser/test.mjs",
     "test:worker:browser": "node scripts/test-worker-browser.mjs",

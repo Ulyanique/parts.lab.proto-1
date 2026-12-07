@@ -28,6 +28,18 @@ describe("экспериментальное ядро сепаратора", () 
     expect(analyzeTopology(repaired).open).toBe(0);
     box.dispose(); shaded.dispose(); repaired.dispose();
   });
+  it("при угле ниже порога усредняет нормали разных поверхностей", () => {
+    const angle = Math.PI / 9; // 20°: пересечение поверхностей может быть резким, несмотря на малый угол.
+    const mesh = new THREE.BufferGeometry();
+    mesh.setAttribute("position", new THREE.Float32BufferAttribute([0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -Math.cos(angle), -Math.sin(angle)], 3));
+    mesh.setIndex([0, 1, 2, 1, 0, 3]);
+    const shaded = creaseNormals(mesh, Math.PI / 6);
+    const normal = shaded.getAttribute("normal");
+    expect(normal.getY(0)).toBeCloseTo(-Math.sin(angle / 2), 6);
+    expect(normal.getZ(0)).toBeCloseTo(Math.cos(angle / 2), 6);
+    expect(normal.getZ(2)).toBeCloseTo(1, 6); // вершина только первой грани
+    mesh.dispose(); shaded.dispose();
+  });
   it.each<Record<string, string | number>>([
     {},
     { dm: 18, Dw: 4.763, Z: 7 },
