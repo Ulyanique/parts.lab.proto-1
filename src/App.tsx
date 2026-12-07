@@ -25,6 +25,7 @@ export default function App() {
 
   // результат последней завершённой сборки: key, модель, ошибка, время
   const [built, setBuilt] = useState<{ key: string; result: BuildResult | null; error: string | null; ms: number; quality: MeshIssue[] } | null>(null);
+  const [retry, setRetry] = useState(0);
   const lastPart = useRef<string>("");
   const [keepView, setKeepView] = useState(false);
   const [panel, setPanel] = useState<"catalog" | "inspector" | null>(null);
@@ -97,7 +98,7 @@ export default function App() {
       cancelled = true;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [key]);
+  }, [key, retry]);
 
   // адрес страницы отражает деталь и параметры
   useEffect(() => {
@@ -226,6 +227,7 @@ export default function App() {
           genMs={ms}
           onExport={doExport}
           onSnapshot={snapshot}
+          onRetry={() => { setBuilt(null); setRetry((n) => n + 1); }}
           cageExperiment={cageExperimentEnabled ? { available: supportsCageTest, enabled: testCageEnabled, onChange: setTestCageEnabled } : undefined}
         />
       </div>

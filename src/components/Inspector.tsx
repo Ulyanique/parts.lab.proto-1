@@ -54,10 +54,11 @@ interface Props {
   genMs: number;
   onExport: (k: ExportKind) => void;
   onSnapshot: () => void;
+  onRetry: () => void;
   cageExperiment?: { available: boolean; enabled: boolean; onChange: (enabled: boolean) => void };
 }
 
-export default function Inspector({ def, params, setParam, onReset, result, stats, quality, busy, error, genMs, onExport, onSnapshot, cageExperiment }: Props) {
+export default function Inspector({ def, params, setParam, onReset, result, stats, quality, busy, error, genMs, onExport, onSnapshot, onRetry, cageExperiment }: Props) {
   const [showAll, setShowAll] = useState(false);
   const fieldIdPrefix = useId();
   const matId = String(params.material ?? def.material ?? def.materials?.[0] ?? "");
@@ -226,7 +227,7 @@ export default function Inspector({ def, params, setParam, onReset, result, stat
             {busy ? <><span className="spinner" />генерация</> : result ? `${fmt(genMs, 0)} мс` : ""}
           </div>
         </div>
-        {error && <div role="alert" className="text-[11px] text-accent mb-3 leading-snug">{error}</div>}
+        {error && <div className="mb-3"><div role="alert" className="text-[11px] text-accent leading-snug">{error}</div><button className="btn mt-2" onClick={onRetry}>Повторить сборку</button></div>}
         <div className="grid grid-cols-5 gap-1.5">
           {(["stl", "obj", "glb", "json"] as ExportKind[]).map((k) => (
             <button key={k} className="btn mono uppercase" disabled={!result || busy} onClick={() => onExport(k)}>{k}</button>

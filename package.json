@@ -26,6 +26,7 @@
     "build:cage:browser": "vite build --config experiments/cage-browser/vite.config.mjs",
     "test:cage:browser": "node experiments/cage-browser/test.mjs",
     "test:worker:browser": "node scripts/test-worker-browser.mjs",
+    "test:worker:timeout": "node scripts/test-worker-timeout-browser.mjs",
     "test:assembly:export": "node scripts/test-assembly-export-browser.mjs",
     "build:candidate:assembly": "vite build --config experiments/cage-assembly/vite.config.mjs",
     "test:candidate:assembly": "node scripts/test-candidate-assembly-export.mjs",

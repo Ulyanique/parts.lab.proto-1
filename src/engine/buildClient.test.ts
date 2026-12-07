@@ -41,6 +41,49 @@ beforeEach(() => {
 afterEach(() => { vi.useRealTimers(); vi.restoreAllMocks(); });
 
 describe("клиент сборки", () => {
+  it("завершает зависший Worker по тайм-ауту без сборки в основном потоке и запускает очередь в новом Worker", async () => {
+    const { requestBuild, WORKER_TIMEOUT_MS } = await import("./buildClient");
+    const old = mocks.FakeWorker.instances[0];
+    const first = requestBuild(def("a"), {}, "a", "experimental");
+    const rejected = expect(first).rejects.toThrow("Превышено время сборки");
+    const queued = requestBuild(def("b"), {}, "b", "current");
+    await vi.advanceTimersByTimeAsync(WORKER_TIMEOUT_MS - 1);
+    expect(old.terminate).not.toHaveBeenCalled();
+    await vi.advanceTimersByTimeAsync(1);
+    await rejected;
+    expect(old.terminate).toHaveBeenCalledOnce();
+    expect(mocks.build).not.toHaveBeenCalled();
+    expect(mocks.prepare).not.toHaveBeenCalled();
+    const fresh = mocks.FakeWorker.instances[1];
+    expect(fresh.postMessage.mock.calls[0][0]).toMatchObject({ id: 2, partId: "b", cageMode: "current" });
+    old.onmessage?.({ data: { id: 2, ms: 1, quality: [], result: { def: { id: "stale" }, bodies: [] } } });
+    old.onerror?.({ message: "устаревшее событие" });
+    expect(fresh.terminate).not.toHaveBeenCalled();
+    fresh.onmessage?.({ data: { id: 2, ms: 1, quality: [], result: { def: { id: "b" }, bodies: [] } } });
+    expect((await queued).result.def.id).toBe("b");
+    const retry = requestBuild(def("a"), {}, "a", "experimental");
+    expect(fresh.postMessage.mock.calls[1][0]).toMatchObject({ id: 3, cageMode: "experimental" });
+    fresh.onmessage?.({ data: { id: 3, ms: 1, quality: [], result: { def: { id: "retry" }, bodies: [] } } });
+    expect((await retry).result.def.id).toBe("retry");
+    await vi.advanceTimersByTimeAsync(WORKER_TIMEOUT_MS * 2);
+    expect(fresh.terminate).not.toHaveBeenCalled();
+  });
+
+  it("после отказа Worker снимает таймер и не прерывает асинхронную подготовку fallback", async () => {
+    const { requestBuild, WORKER_TIMEOUT_MS } = await import("./buildClient");
+    let resume!: (v: { cageBuilder: () => null }) => void;
+    mocks.prepare.mockImplementationOnce(() => new Promise((resolve) => { resume = resolve; }));
+    const pending = requestBuild(def("a"), {}, "a", "experimental");
+    const worker = mocks.FakeWorker.instances[0];
+    worker.onerror?.({ message: "ошибка" });
+    await vi.advanceTimersByTimeAsync(1);
+    expect(mocks.prepare).toHaveBeenCalledOnce();
+    await vi.advanceTimersByTimeAsync(WORKER_TIMEOUT_MS * 2);
+    expect(worker.terminate).toHaveBeenCalledOnce();
+    resume({ cageBuilder: () => null });
+    expect((await pending).result.def.id).toBe("a");
+    expect(mocks.build).toHaveBeenCalledOnce();
+  });
   it("разделяет кэш и очередь по режиму, даже если ключ одинаковый", async () => {
     const { requestBuild } = await import("./buildClient");
     const worker = mocks.FakeWorker.instances[0];

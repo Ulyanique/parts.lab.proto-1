@@ -123,6 +123,43 @@ try {
     manifest.push({ name: 'wasm-csp-failure', worker: 'blocked', wasm: 'blocked', rollback: 'current' });
     await page.close();
   }
+  // CSP permits a real blob Worker but forbids WASM compilation in it.
+  {
+    const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    const html = await fs.readFile(path.resolve('dist/cage-integration/index.html'), 'utf8');
+    await page.route('https://parts-worker-csp.test/', route => route.fulfill({ status: 200, contentType: 'text/html', headers: { 'Content-Security-Policy': "default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; worker-src blob:" }, body: html }));
+    await page.addInitScript(() => {
+      const NativeWorker = window.Worker;
+      window.cspProbe = { created: 0, errors: 0, terminated: 0, requests: [] };
+      window.Worker = class extends NativeWorker {
+        constructor(url, options) { super(url, options); window.cspProbe.created++; this.addEventListener('error', () => window.cspProbe.errors++); }
+        postMessage(message, ...args) { window.cspProbe.requests.push(message.cageMode); return super.postMessage(message, ...args); }
+        terminate() { window.cspProbe.terminated++; return super.terminate(); }
+      };
+    });
+    await page.goto('https://parts-worker-csp.test/#brg_6000?size=6000&seal=2rs');
+    const checkbox = page.getByRole('checkbox', { name: 'Экспериментальный сепаратор Manifold' });
+    const json = page.getByRole('button', { name: 'json', exact: true });
+    await checkbox.waitFor({ state: 'visible', timeout: 90_000 });
+    await page.waitForFunction(() => [...document.querySelectorAll('button')].some(b => b.textContent === 'json' && !b.disabled), null, { timeout: 90_000 });
+    await checkbox.check();
+    const alert = page.getByRole('alert');
+    await alert.waitFor({ state: 'visible', timeout: 90_000 });
+    assert.match(await alert.textContent(), /aborted|wasm|WebAssembly/i);
+    assert.equal(await json.isDisabled(), true);
+    assert.deepEqual(await page.evaluate(() => window.cspProbe), { created: 1, errors: 0, terminated: 0, requests: ['current', 'experimental'] });
+    await page.getByRole('button', { name: 'Повторить сборку' }).click();
+    await alert.waitFor({ state: 'visible', timeout: 90_000 });
+    assert.match(await alert.textContent(), /aborted|wasm|WebAssembly/i);
+    assert.equal(await json.isDisabled(), true);
+    assert.deepEqual(await page.evaluate(() => window.cspProbe), { created: 1, errors: 0, terminated: 0, requests: ['current', 'experimental', 'experimental'] });
+    await checkbox.uncheck();
+    await page.waitForFunction(() => [...document.querySelectorAll('button')].some(b => b.textContent === 'json' && !b.disabled), null, { timeout: 90_000 });
+    assert.equal(await page.locator('#quality-warning').isVisible(), true);
+    console.log('OK CSP: Worker работает, WASM в нём заблокирован, ошибка видна, экспорт запрещён, явный откат работает.');
+    manifest.push({ name: 'worker-wasm-csp-failure', worker: 'working', wasm: 'blocked', rollback: 'current' });
+    await page.close();
+  }
   await fs.writeFile(path.join(output, 'manifest.json'), JSON.stringify(manifest, null, 2));
   console.log(`Экспорт испытательной сборки: ${output}`);
 } finally { await browser.close(); }

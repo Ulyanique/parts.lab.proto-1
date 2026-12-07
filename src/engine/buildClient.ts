@@ -42,12 +42,14 @@ type Job = {
 };
 
 const MAX_CACHE = 24;
+/** Wall-clock deadline for a Worker job, including initialization and diagnostics. */
+export const WORKER_TIMEOUT_MS = 60_000;
 const cache = new Map<string, BuildOutcome>();
 const inflight = new Map<string, Promise<BuildOutcome>>();
 let worker: Worker | null = null;
 let workerBroken = false;
 let seq = 0;
-let active: { id: number; job: Job } | null = null;
+let active: { id: number; job: Job; timer?: ReturnType<typeof setTimeout> } | null = null;
 let queued: Job | null = null;
 
 function remember(key: string, outcome: BuildOutcome) {
@@ -63,6 +65,7 @@ function remember(key: string, outcome: BuildOutcome) {
 function settle(outcome?: BuildOutcome, error?: Error) {
   const a = active;
   if (!a) return;
+  if (a.timer !== undefined) clearTimeout(a.timer);
   active = null;
   if (outcome) {
     remember(a.job.key, outcome);
@@ -100,6 +103,13 @@ function run(job: Job) {
   const id = ++seq;
   active = { id, job };
   const req: BuildRequest = { id, partId: job.def.id, params: job.params, cageMode: job.cageMode };
+  active.timer = setTimeout(() => {
+    if (worker !== w || active?.id !== id) return;
+    // A timeout could indicate a non-terminating build. Never repeat it on the UI thread.
+    worker = null;
+    w.terminate();
+    settle(undefined, new Error("Превышено время сборки в Web Worker. Попробуйте изменить параметры или повторить сборку."));
+  }, WORKER_TIMEOUT_MS);
   try {
     w.postMessage(req);
   } catch (err) {
@@ -115,6 +125,7 @@ function fallback(failedWorker: Worker, reason: unknown) {
   worker = null;
   failedWorker.terminate();
   const job = active?.job;
+  if (active?.timer !== undefined) clearTimeout(active.timer);
   active = null;
   if (job) runHere(job);
   else if (queued) {
