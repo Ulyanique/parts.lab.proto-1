@@ -6,6 +6,8 @@ import { registry } from "../../catalog";
 import { sourceNormalTrial } from "../../../scripts/cage-source-normal-trial";
 import { analyzeTopology } from "../topology";
 import { buildExperimentalCage } from "./cageManifold";
+import { inspectNormals, nearestOrientedTriangle } from "../../../scripts/repair-normal-diagnostics";
+import { traceWeldTriangle } from "../../../scripts/trace-repair-weld";
 
 let wasm: ManifoldToplevel;
 beforeAll(async () => { wasm = await Module(); wasm.setup(); });
@@ -42,7 +44,8 @@ describe("отдельное исследование нормалей опер�
     } finally { expanded.dispose(); original.dispose(); trial.geometry.dispose(); baseline.dispose(); }
   }, 30_000);
   it("фиксирует аномальные треугольники после ремонта, даже когда topology их не отвергает", () => {
-    const trial = sourceNormalTrial(wasm, registry.brg_cage, { dm: 39.8782, Dw: 4.60822, Z: 20 }, true);
+    let raw: THREE.BufferGeometry | undefined;
+    const trial = sourceNormalTrial(wasm, registry.brg_cage, { dm: 39.8782, Dw: 4.60822, Z: 20 }, true, mesh => { raw = mesh.clone(); });
     const g = trial.geometry.toNonIndexed();
     try {
       expect(trial.rawLowDot?.count).toBe(0);
@@ -55,7 +58,16 @@ describe("отдельное исследование нормалей опер�
         if (face.dot(mean) < -0.9) inverted++;
       }
       expect(inverted).toBeGreaterThan(0);
-    } finally { g.dispose(); trial.geometry.dispose(); }
+      expect(raw).toBeDefined();
+      const first = inspectNormals(g).low[0];
+      const matched = nearestOrientedTriangle(raw!, first.points);
+      expect(matched.faceDotMeanNormal).toBeGreaterThan(0.99);
+      const trace = traceWeldTriangle(raw!, matched.triangle);
+      // Сопоставление эвристическое, но для этого конкретного случая реплика weld
+      // предсказывает все выходные углы точно, с сохранением циклического порядка.
+      expect([0, 1, 2].some(r => first.points.every((p, k) => p.every((v, j) => v === trace[(k + r) % 3].collapsedRepresentative[j])))).toBe(true);
+      expect(trace.some(v => v.weldRepresentativeIndex !== v.collapsedRepresentativeIndex)).toBe(true);
+    } finally { raw?.dispose(); g.dispose(); trial.geometry.dispose(); }
   }, 30_000);
   it("отклоняет некорректные параметры", () => {
     expect(() => sourceNormalTrial(wasm, registry.brg_cage, { dm: 5, Dw: 30, Z: 5 })).toThrow();

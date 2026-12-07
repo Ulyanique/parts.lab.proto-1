@@ -43,6 +43,7 @@
     "probe:cage:source": "tsx scripts/probe-cage-source-normals.ts",
     "audit:cage:source:sampled": "tsx scripts/audit-cage-source-sampled.ts",
     "probe:cage:source:defects": "tsx scripts/probe-cage-source-defects.ts",
+    "probe:cage:repair:scale": "tsx scripts/probe-cage-repair-scale.ts",
     "test:cage:integration": "node scripts/test-cage-integration-browser.mjs",
     "test:cage:visual": "node scripts/test-cage-visual-comparison.mjs",
     "audit:cage:integration:catalog": "tsx scripts/audit-cage-integration-catalog.ts"
