@@ -14,6 +14,8 @@
     "sweep": "tsx scripts/sweep.ts",
     "crosscheck": "tsx scripts/crosscheck.ts",
     "verify": "npm run typecheck && npm run lint && npm test && npm run check && npm run build",
+    "labs:snapshot": "node scripts/check-labs-snapshot.mjs",
+    "test:labs:snapshot": "node --test scripts/check-labs-snapshot.test.mjs",
     "audit:assembly": "tsx scripts/audit-assembly.ts",
     "test:visual": "node scripts/visual-test.mjs",
     "probe:cage": "tsx scripts/probe-cage.ts",

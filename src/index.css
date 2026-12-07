@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* Снимок общих стандартов — документация, а не источник классов приложения. */
+@source not "../docs/labs/standards";
 
 @theme {
   --font-sans: "Inter", "Helvetica Neue", Arial, system-ui, sans-serif;

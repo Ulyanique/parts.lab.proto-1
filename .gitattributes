@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Preserve the upstream hash-pinned snapshot bytes on all platforms.
+docs/labs/standards/** -text
+# Upstream's pinned files deliberately retain their original final blank lines.
+docs/labs/standards/shared/FOUNDATION.md whitespace=-blank-at-eof
+docs/labs/standards/shared/INTEROPERABILITY.md whitespace=-blank-at-eof
