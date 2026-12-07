@@ -38,6 +38,7 @@
     "test:candidate:assembly": "node scripts/test-candidate-assembly-export.mjs",
     "build:cage:integration": "vite build --mode cage-experiment",
     "test:cage:integration": "node scripts/test-cage-integration-browser.mjs",
+    "test:cage:visual": "node scripts/test-cage-visual-comparison.mjs",
     "audit:cage:integration:catalog": "tsx scripts/audit-cage-integration-catalog.ts"
   },
   "dependencies": {

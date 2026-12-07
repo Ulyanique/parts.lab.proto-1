@@ -61,6 +61,7 @@ npm run build    # проверка типов + сборка в один фай
 | `npm run test:assembly:export` | браузерный экспорт production-сборок и fallback; требует production build и Chromium |
 | `npm run build:candidate:assembly` / `npm run test:candidate:assembly` | изолированный эксперимент с полной сборкой; независимый анализ экспортов и порядок команд — в [отчёте](docs/exchange/parts-proto-1-bearing-export-verification.md) |
 | `npm run build:cage:integration` / `npm run test:cage:integration` | отдельный испытательный build реального UI/Worker/fallback, не для производства; порядок команд и ограничения — в [отчёте интеграции](docs/exchange/parts-proto-1-cage-integration-trial.md) |
+| `npm run test:cage:visual` | сравнение текущего и испытательного сепаратора в реальном UI; требует экспериментальный build и Chromium, кадры в `/tmp` |
 | `npm run audit:cage:integration:catalog` | сравнение штатной и экспериментальной сборки каталога по параметрам по умолчанию |
 | `npm run test:visual` | браузерный smoke-тест AO, сечения, PNG и GLB; требуется запущенный сервер и Chromium |
 | `npm run test:visual:regression` / `npm run test:visual:diff` | UI pixel-diff с локальными эталонами / unit-тесты сравнения; первый требует build и Chromium |
@@ -145,6 +146,18 @@ BROWSER_PATH=/путь/к/chromium SCENE_VISUAL_DIR=/tmp/parts-scene npm run tes
 кадр с готовой моделью. Это грубый тест видимости, **не** эталон изображения и не
 проверка формы, качества сетки или правильности материалов. Метод и отрицательные
 контроли — в [отчёте](docs/exchange/parts-proto-1-scene-visibility.md).
+
+Для сравнения сепаратора только в отдельном испытательном билде:
+
+```bash
+npm run build:cage:integration
+BROWSER_PATH=/путь/к/chromium npm run test:cage:visual
+```
+
+Скрипт печатает каталог с кадрами, diff и манифестом. При сравнении найдены заметные
+локальные различия затенения у карманов; их происхождение ещё не установлено. Малая
+доля отличий на всём изображении не доказывает одинаковый внешний вид. Результаты,
+примеры и ограничения — в [отчёте](docs/exchange/parts-proto-1-cage-visual-comparison.md).
 
 `npm run verify` — общий вход для локальных проверок и предлагаемого CI; старый контракт
 `npm run check` сохранён, в том числе выбор детали и параметров. Проверка `check` строит
