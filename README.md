@@ -63,6 +63,7 @@ npm run build    # проверка типов + сборка в один фай
 | `npm run build:cage:integration` / `npm run test:cage:integration` | отдельный испытательный build реального UI/Worker/fallback, не для производства; порядок команд и ограничения — в [отчёте интеграции](docs/exchange/parts-proto-1-cage-integration-trial.md) |
 | `npm run audit:cage:integration:catalog` | сравнение штатной и экспериментальной сборки каталога по параметрам по умолчанию |
 | `npm run test:visual` | браузерный smoke-тест AO, сечения, PNG и GLB; требуется запущенный сервер и Chromium |
+| `npm run test:visual:regression` / `npm run test:visual:diff` | UI pixel-diff с локальными эталонами / unit-тесты сравнения; первый требует build и Chromium |
 | `npm run test:worker:browser` | production single-file: Worker, сбой запуска и fallback, проверка параметров и JSON; требуется Chromium |
 | `npm run test:worker:timeout` | зависший Worker, повторная попытка и очередь испытательного режима; нужны оба build и Chromium |
 
@@ -114,6 +115,22 @@ BROWSER_PATH=/путь/к/chromium VISUAL_DIR=/tmp/parts-visual npm run test:vis
 попиксельное сравнение с эталонами и не проверка сторонних CAD-программ или всех GPU.
 Для сервера на другом адресе задайте `VISUAL_BASE_URL`. Тест не входит в `verify` и
 требует совместимой версии браузера и системных библиотек.
+
+Отдельная проверка интерфейса по снимкам запускается после `npm run build`:
+
+```bash
+BROWSER_PATH=/путь/к/chromium npm run test:visual:regression
+```
+
+На Debian может потребоваться `LD_LIBRARY_PATH`; установка проверенной версии Chromium — в
+[инструкции LABS](docs/labs/BROWSER-TESTING.md). Команда сама поднимает локальный preview,
+сверяет четыре кадра с `tests/visual/baselines/` и при ошибке сохраняет actual/diff в
+`/tmp/parts-visual-diff` (переопределение: `VISUAL_DIFF_DIR`). Отсутствующий эталон и
+несовпадение метаданных — ошибка; тест не обновляет снимки автоматически. Обновление
+только явно: `npm run test:visual:regression -- --update` с тем же `BROWSER_PATH`, затем
+проверить каждый снимок и изменения в Git; в CI обновление запрещено. Детали и ограничения —
+[отчёт](docs/exchange/parts-proto-1-ui-visual-baseline.md). Это экспериментальный baseline
+интерфейса: `canvas` скрыт, поэтому он не проверяет геометрию, материалы и рендеринг 3D.
 
 `npm run verify` — общий вход для локальных проверок и предлагаемого CI; старый контракт
 `npm run check` сохранён, в том числе выбор детали и параметров. Проверка `check` строит

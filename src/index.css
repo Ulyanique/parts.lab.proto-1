@@ -1,6 +1,8 @@
 @import "tailwindcss";
 /* Снимок общих стандартов — документация, а не источник классов приложения. */
 @source not "../docs/labs/standards";
+/* Тестовые селекторы не должны превращаться в стили приложения. */
+@source not "../scripts/visual-regression.mjs";
 
 @theme {
   --font-sans: "Inter", "Helvetica Neue", Arial, system-ui, sans-serif;
