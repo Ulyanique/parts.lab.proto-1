@@ -64,6 +64,7 @@ npm run build    # проверка типов + сборка в один фай
 | `npm run audit:cage:integration:catalog` | сравнение штатной и экспериментальной сборки каталога по параметрам по умолчанию |
 | `npm run test:visual` | браузерный smoke-тест AO, сечения, PNG и GLB; требуется запущенный сервер и Chromium |
 | `npm run test:visual:regression` / `npm run test:visual:diff` | UI pixel-diff с локальными эталонами / unit-тесты сравнения; первый требует build и Chromium |
+| `npm run test:scene:visibility` / `npm run test:scene:metrics` | 3D smoke с пустым контролем / unit-тесты метрики; первый требует build и Chromium |
 | `npm run test:worker:browser` | production single-file: Worker, сбой запуска и fallback, проверка параметров и JSON; требуется Chromium |
 | `npm run test:worker:timeout` | зависший Worker, повторная попытка и очередь испытательного режима; нужны оба build и Chromium |
 
@@ -131,6 +132,19 @@ BROWSER_PATH=/путь/к/chromium npm run test:visual:regression
 проверить каждый снимок и изменения в Git; в CI обновление запрещено. Детали и ограничения —
 [отчёт](docs/exchange/parts-proto-1-ui-visual-baseline.md). Это экспериментальный baseline
 интерфейса: `canvas` скрыт, поэтому он не проверяет геометрию, материалы и рендеринг 3D.
+
+Для отдельного smoke реального 3D после `npm run build`:
+
+```bash
+BROWSER_PATH=/путь/к/chromium SCENE_VISUAL_DIR=/tmp/parts-scene npm run test:scene:visibility
+```
+
+На Debian может потребоваться `LD_LIBRARY_PATH` из инструкции выше; `SCENE_VISUAL_DIR`
+необязателен. Проверяются production-сепаратор и подшипник на двух размерах экрана;
+сначала на той же сцене измеряется пустой кадр с задержанным настоящим Worker, затем —
+кадр с готовой моделью. Это грубый тест видимости, **не** эталон изображения и не
+проверка формы, качества сетки или правильности материалов. Метод и отрицательные
+контроли — в [отчёте](docs/exchange/parts-proto-1-scene-visibility.md).
 
 `npm run verify` — общий вход для локальных проверок и предлагаемого CI; старый контракт
 `npm run check` сохранён, в том числе выбор детали и параметров. Проверка `check` строит

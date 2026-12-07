@@ -20,6 +20,8 @@
     "test:visual": "node scripts/visual-test.mjs",
     "test:visual:regression": "node scripts/visual-regression.mjs",
     "test:visual:diff": "node --test scripts/visual-diff.test.mjs",
+    "test:scene:visibility": "node scripts/test-scene-visibility.mjs",
+    "test:scene:metrics": "node --test scripts/scene-visibility.test.mjs",
     "probe:cage": "tsx scripts/probe-cage.ts",
     "audit:bearing": "tsx scripts/audit-bearing.ts",
     "audit:cage:experimental": "tsx scripts/audit-cage-experimental.ts",
