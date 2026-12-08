@@ -1,6 +1,7 @@
 /* Изолированная копия topology.ts для исследования. Никогда не импортировать в production.
  * Снимок оригинала SHA-256 0fc3f7c64c0be91b84e0f678c1dccc98e2830c3aa9df911a13ba94fbf1d43f5c. */
 import * as THREE from "three";
+import { faceChangeRejection, type GuardRejection } from "./cage-guard-criterion";
 
 /**
  * Топология треугольной сетки: сварка вершин по позиции и ремонт T-стыков.
@@ -69,9 +70,9 @@ interface Welded {
 const hash3 = (x: number, y: number, z: number) => Math.imul(x, 73856093) ^ Math.imul(y, 19349663) ^ Math.imul(z, 83492791);
 
 /** Сварка вершин по позиции (L∞ < eps), схлопывание коротких рёбер, отбраковка вырожденных треугольников и «двойников» */
-export interface GuardStats { proposed: number; accepted: number; rejectedFlip: number; rejectedUndefined: number; deletedTriangles: number }
+export interface GuardStats { proposed: number; accepted: number; rejectedFlip: number; rejectedUndefined: number; deletedTriangles: number; rejectedAngle?: number }
 
-function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats): Welded {
+function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFaceCos = 0): Welded {
   const pos = geo.getAttribute("position");
   const n = pos.count;
   const X = new Float64Array(n), Y = new Float64Array(n), Z = new Float64Array(n);
@@ -144,7 +145,7 @@ function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats): Welde
       if (dx * dx + dy * dy + dz * dz < short2) {
         if (guard && incident) {
           guard.proposed++;
-          let reject: "flip" | "undefined" | undefined, deleted = 0;
+          let reject: GuardRejection | null = null, deleted = 0;
           for (const t of incident[b]) {
             const before = [find(tris[t]), find(tris[t + 1]), find(tris[t + 2])];
             if (new Set(before).size < 3) continue;
@@ -152,11 +153,15 @@ function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats): Welde
             const after = before.map(v => v === b ? a : v);
             if (new Set(after).size < 3) { deleted++; continue; } // грань исчезнет, ориентацию сохранять нельзя
             const oldN = cross(before[0], before[1], before[2]), newN = cross(after[0], after[1], after[2]);
-            const oldL2 = oldN[0] ** 2 + oldN[1] ** 2 + oldN[2] ** 2, newL2 = newN[0] ** 2 + newN[1] ** 2 + newN[2] ** 2;
-            if (!oldL2 || !newL2 || !Number.isFinite(oldL2 + newL2)) { reject = "undefined"; break; }
-            if (oldN[0] * newN[0] + oldN[1] * newN[1] + oldN[2] * newN[2] <= 0) { reject = "flip"; break; }
+            reject = faceChangeRejection(oldN, newN, minFaceCos);
+            if (reject) break;
           }
-          if (reject) { if (reject === "flip") guard.rejectedFlip++; else guard.rejectedUndefined++; continue; }
+          if (reject) {
+            if (reject === "flip") guard.rejectedFlip++;
+            else if (reject === "undefined") guard.rejectedUndefined++;
+            else guard.rejectedAngle = (guard.rejectedAngle ?? 0) + 1;
+            continue;
+          }
           guard.accepted++; guard.deletedTriangles += deleted;
           for (const t of incident[b]) incident[a].add(t);
           incident[b].clear();
@@ -278,9 +283,10 @@ export function analyzeTopology(geo: THREE.BufferGeometry, eps = WELD_EPS): Topo
  * Сваривает вершины и устраняет T-стыки. Нормали углов исходных треугольников
  * сохраняются, в новых вершинах на рёбрах нормаль интерполируется по ребру.
  */
-export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?: GuardStats): THREE.BufferGeometry {
+export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?: GuardStats, minFaceCos = 0): THREE.BufferGeometry {
+  if (!Number.isFinite(minFaceCos) || minFaceCos < 0 || minFaceCos > 1 || (!guard && minFaceCos !== 0)) throw new Error("Недопустимый порог guard");
   const nor = geo.getAttribute("normal");
-  const { W, rep, tris, corners, X, Y, Z } = weld(geo, eps, guard);
+  const { W, rep, tris, corners, X, Y, Z } = weld(geo, eps, guard, minFaceCos);
   const T = tris.length / 3;
   if (!T) return geo;
 

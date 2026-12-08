@@ -40,6 +40,18 @@ describe("экспериментальная защита от переворо�
       expect(countMeshComponents(guarded)).toBe(1);
     } finally { if (guarded !== input) guarded.dispose(); if (clone !== input) clone.dispose(); if (baseline !== input) baseline.dispose(); input.dispose(); trial.geometry.dispose(); }
   }, 30_000);
+  it("строгий предел 30° на случае 12 оставляет грани, вырожденные по допуску анализа", () => {
+    let raw: THREE.BufferGeometry | undefined;
+    const trial = sourceNormalTrial(wasm, registry.brg_cage, { dm: 124.7073, Dw: 6.24058, Z: 11, heightLimit: 3.55067 }, false, g => { raw = g.clone(); });
+    const input = raw!, stats: GuardStats = { proposed: 0, accepted: 0, rejectedFlip: 0, rejectedUndefined: 0, rejectedAngle: 0, deletedTriangles: 0 };
+    const guarded = studyRepair(input, WELD_EPS, stats, Math.sqrt(3) / 2);
+    try {
+      expect(stats.rejectedAngle).toBeGreaterThan(0);
+      expect(inspectNormals(guarded).low).toHaveLength(0);
+      expect(analyzeTopology(guarded)).toMatchObject({ open: 0, multi: 0, degenerate: 4 });
+      expect(countMeshComponents(guarded)).toBe(1);
+    } finally { if (guarded !== input) guarded.dispose(); input.dispose(); trial.geometry.dispose(); }
+  }, 30_000);
   it("guard не допускает распавшуюся сетку при улучшении метрики нормалей", () => {
     const stats: GuardStats = { proposed: 0, accepted: 0, rejectedFlip: 0, rejectedUndefined: 0, deletedTriangles: 0 };
     expect(() => sourceNormalTrial(wasm, registry.brg_cage, { dm: 35.2163, Dw: 2.75128, Z: 18, heightLimit: 1.40864 }, false, undefined, g => studyRepair(g, WELD_EPS, stats))).toThrow(/распалась/);
