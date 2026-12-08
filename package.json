@@ -59,7 +59,10 @@
     "bench:cage:weld:guard": "tsx scripts/benchmark-cage-weld-guard.ts",
     "test:cage:integration": "node scripts/test-cage-integration-browser.mjs",
     "test:cage:visual": "node scripts/test-cage-visual-comparison.mjs",
-    "audit:cage:integration:catalog": "tsx scripts/audit-cage-integration-catalog.ts"
+    "audit:cage:integration:catalog": "tsx scripts/audit-cage-integration-catalog.ts",
+    "audit:cage:hybrid:trial": "tsx scripts/audit-cage-hybrid-trial.ts",
+    "audit:cage:hybrid:export": "tsx scripts/export-cage-hybrid-trial.ts",
+    "probe:cage:hybrid:render": "tsx scripts/probe-cage-hybrid-render.ts"
   },
   "dependencies": {
     "react": "19.2.6",

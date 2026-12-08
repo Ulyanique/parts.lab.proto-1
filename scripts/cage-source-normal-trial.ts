@@ -8,7 +8,7 @@ import { repairGeometry } from "../src/engine/topology";
 import type { PartDef } from "../src/engine/types";
 
 export type TrialResult = { geometry: THREE.BufferGeometry; runs: { kind: string; triangles: number; backside: boolean }[]; rawLowDot?: { count: number; maxArea: number } };
-export function sourceNormalTrial(wasm: ManifoldToplevel, def: PartDef, override: Record<string, string | number> = {}, inspectRaw = false, observeRaw?: (geometry: THREE.BufferGeometry, runs: TrialResult["runs"]) => void, repairMesh: (geometry: THREE.BufferGeometry) => THREE.BufferGeometry = repairGeometry, form: "crown" | "ring" = "crown"): TrialResult {
+export function sourceNormalTrial(wasm: ManifoldToplevel, def: PartDef, override: Record<string, string | number> = {}, inspectRaw = false, observeRaw?: (geometry: THREE.BufferGeometry, runs: TrialResult["runs"]) => void, repairMesh: (geometry: THREE.BufferGeometry) => THREE.BufferGeometry = repairGeometry, form: "crown" | "ring" | "hybrid" = "crown"): TrialResult {
   const params = { ...defaultParams(def), ...override }; validateCageParameters(params);
   const { scope } = resolveScope(def, params);
   const tree = def.bodies?.[0]?.tree, base = tree?.children?.[0], ring = base?.children?.[0], webs = base?.children?.[1], pockets = tree?.children?.[1];
@@ -42,11 +42,11 @@ export function sourceNormalTrial(wasm: ManifoldToplevel, def: PartDef, override
     release(a); release(b); return result;
   };
   try {
-    // Отдельный геометрический эксперимент: кольцо на высоту прежней заготовки.
-    // Те же формулы радиусов и карманов, но без перемычек; форма не эквивалентна.
-    const baseRing = form === "ring" ? { ...ring, path: [["M", "dm/2-0.13*Dw", "-0.3*Dw"], ["L", "dm/2+0.13*Dw", "-0.3*Dw"], ["L", "dm/2+0.13*Dw", "ztop"], ["L", "dm/2-0.13*Dw", "ztop"], ["Z"]] } : ring;
+    // Отдельный опыт: полновысотное кольцо, без перемычек или с прежними перемычками.
+    // Добавление перемычек не гарантирует связность после вычитания сфер.
+    const baseRing = form !== "crown" ? { ...ring, path: [["M", "dm/2-0.13*Dw", "-0.3*Dw"], ["L", "dm/2+0.13*Dw", "-0.3*Dw"], ["L", "dm/2+0.13*Dw", "ztop"], ["L", "dm/2-0.13*Dw", "ztop"], ["Z"]] } : ring;
     let result = convert(baseRing, 0, "ring");
-    if (form === "crown") for (let i = 0; i < z; i++) result = combine("union", result, convert(webs.child, Math.PI / z + 2 * Math.PI * i / z, "web"));
+    if (form !== "ring") for (let i = 0; i < z; i++) result = combine("union", result, convert(webs.child, Math.PI / z + 2 * Math.PI * i / z, "web"));
     for (let i = 0; i < z; i++) result = combine("difference", result, convert(pockets.child, 2 * Math.PI * i / z, "pocket"));
     // 0 — индекс первой дополнительной группы normal, не абсолютный индекс interleaved-буфера.
     const mesh = result.getMesh(0);

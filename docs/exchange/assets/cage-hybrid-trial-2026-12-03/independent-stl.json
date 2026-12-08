@@ -1,0 +1,205 @@
+{
+  "trimesh": "4.12.2",
+  "controls": "passed",
+  "results": [
+    {
+      "name": "default-raw",
+      "variant": "hybrid",
+      "vertices": 3520,
+      "faces": 7040,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 755.8312785722819,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 66442,
+      "fcl_examples": [],
+      "passes_selected_checks": true
+    },
+    {
+      "name": "default",
+      "variant": "hybrid",
+      "vertices": 3488,
+      "faces": 6976,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 755.831295168152,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 65813,
+      "fcl_examples": [],
+      "passes_selected_checks": true
+    },
+    {
+      "name": "8-raw",
+      "variant": "hybrid",
+      "vertices": 9249,
+      "faces": 18570,
+      "watertight": false,
+      "winding_consistent": true,
+      "positive_volume": false,
+      "volume": 19155.649873400045,
+      "surface_components": 37,
+      "bad_vertex_links": 108,
+      "zero_area_faces": 72,
+      "fcl_nonadjacent_pairs": 26,
+      "broadphase_pairs": 188564,
+      "fcl_examples": [
+        [
+          12435,
+          11749
+        ],
+        [
+          12445,
+          11760
+        ],
+        [
+          11758,
+          12445
+        ],
+        [
+          12475,
+          11840
+        ],
+        [
+          12518,
+          11883
+        ]
+      ],
+      "passes_selected_checks": false
+    },
+    {
+      "name": "8",
+      "variant": "hybrid",
+      "vertices": 9108,
+      "faces": 18216,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 19155.649901394238,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 184077,
+      "fcl_examples": [],
+      "passes_selected_checks": true
+    },
+    {
+      "name": "24-raw",
+      "variant": "hybrid",
+      "vertices": 6489,
+      "faces": 12906,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 108.62699430817663,
+      "surface_components": 18,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 138124,
+      "fcl_examples": [],
+      "passes_selected_checks": false
+    },
+    {
+      "name": "24",
+      "variant": "hybrid",
+      "vertices": 6465,
+      "faces": 12858,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 108.6269934770171,
+      "surface_components": 18,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 136832,
+      "fcl_examples": [],
+      "passes_selected_checks": false
+    },
+    {
+      "name": "40-raw",
+      "variant": "hybrid",
+      "vertices": 3466,
+      "faces": 6942,
+      "watertight": false,
+      "winding_consistent": true,
+      "positive_volume": false,
+      "volume": 27930.213059790785,
+      "surface_components": 6,
+      "bad_vertex_links": 15,
+      "zero_area_faces": 10,
+      "fcl_nonadjacent_pairs": 16,
+      "broadphase_pairs": 87428,
+      "fcl_examples": [
+        [
+          82,
+          2009
+        ],
+        [
+          2019,
+          2015
+        ],
+        [
+          2027,
+          2015
+        ],
+        [
+          2019,
+          2009
+        ],
+        [
+          2009,
+          87
+        ]
+      ],
+      "passes_selected_checks": false
+    },
+    {
+      "name": "40",
+      "variant": "hybrid",
+      "vertices": 3466,
+      "faces": 6932,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 27930.213059790814,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 13,
+      "broadphase_pairs": 87195,
+      "fcl_examples": [
+        [
+          2020,
+          2008
+        ],
+        [
+          2012,
+          2008
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          671,
+          1979
+        ]
+      ],
+      "passes_selected_checks": false
+    }
+  ]
+}
