@@ -1,0 +1,80 @@
+[
+  {
+    "name": "default",
+    "variant": "crown",
+    "params": {},
+    "filename": "default-crown.stl"
+  },
+  {
+    "name": "default",
+    "variant": "ring",
+    "params": {},
+    "filename": "default-ring.stl"
+  },
+  {
+    "name": "8",
+    "variant": "crown",
+    "params": {
+      "dm": 202.9013,
+      "Dw": 26.91468,
+      "Z": 23,
+      "heightLimit": 1000
+    },
+    "filename": "8-crown.stl"
+  },
+  {
+    "name": "8",
+    "variant": "ring",
+    "params": {
+      "dm": 202.9013,
+      "Dw": 26.91468,
+      "Z": 23,
+      "heightLimit": 1000
+    },
+    "filename": "8-ring.stl"
+  },
+  {
+    "name": "24",
+    "variant": "crown",
+    "params": {
+      "dm": 35.2163,
+      "Dw": 2.75128,
+      "Z": 18,
+      "heightLimit": 1.40864
+    },
+    "filename": "24-crown.stl"
+  },
+  {
+    "name": "24",
+    "variant": "ring",
+    "params": {
+      "dm": 35.2163,
+      "Dw": 2.75128,
+      "Z": 18,
+      "heightLimit": 1.40864
+    },
+    "filename": "24-ring.stl"
+  },
+  {
+    "name": "40",
+    "variant": "crown",
+    "params": {
+      "dm": 258.0513,
+      "Dw": 10.08268,
+      "Z": 8,
+      "heightLimit": 1000
+    },
+    "filename": "40-crown.stl"
+  },
+  {
+    "name": "40",
+    "variant": "ring",
+    "params": {
+      "dm": 258.0513,
+      "Dw": 10.08268,
+      "Z": 8,
+      "heightLimit": 1000
+    },
+    "filename": "40-ring.stl"
+  }
+]
