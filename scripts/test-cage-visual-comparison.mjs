@@ -18,6 +18,7 @@ const browser = await chromium.launch({ executablePath: process.env.BROWSER_PATH
 const cases = [
   { name: 'cage-default', hash: '#brg_cage' },
   { name: 'cage-small', hash: '#brg_cage?dm=5&Dw=1.5&Z=5', expected: { dm: 5, Dw: 1.5, Z: 5 } },
+  ...(process.env.CAGE_VISUAL_CASE_17 === '1' ? [{ name: 'cage-case-17', hash: '#brg_cage?dm=39.8782&Dw=4.60822&Z=20', expected: { dm: 39.8782, Dw: 4.60822, Z: 20 } }] : []),
   { name: 'bearing-open', hash: '#brg_6000?size=6000&seal=none', expected: { size: '6000', seal: 'none' } },
   { name: 'bearing-2rs', hash: '#brg_6000?size=6000&seal=2rs', expected: { size: '6000', seal: '2rs' } },
   { name: 'bearing-open-section', hash: '#brg_6000?size=6000&seal=none', expected: { size: '6000', seal: 'none' }, section: true },
