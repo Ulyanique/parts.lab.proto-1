@@ -8,7 +8,7 @@ import { repairGeometry } from "../src/engine/topology";
 import type { PartDef } from "../src/engine/types";
 
 export type TrialResult = { geometry: THREE.BufferGeometry; runs: { kind: string; triangles: number; backside: boolean }[]; rawLowDot?: { count: number; maxArea: number } };
-export function sourceNormalTrial(wasm: ManifoldToplevel, def: PartDef, override: Record<string, string | number> = {}, inspectRaw = false, observeRaw?: (geometry: THREE.BufferGeometry) => void, repairMesh: (geometry: THREE.BufferGeometry) => THREE.BufferGeometry = repairGeometry): TrialResult {
+export function sourceNormalTrial(wasm: ManifoldToplevel, def: PartDef, override: Record<string, string | number> = {}, inspectRaw = false, observeRaw?: (geometry: THREE.BufferGeometry, runs: TrialResult["runs"]) => void, repairMesh: (geometry: THREE.BufferGeometry) => THREE.BufferGeometry = repairGeometry): TrialResult {
   const params = { ...defaultParams(def), ...override }; validateCageParameters(params);
   const { scope } = resolveScope(def, params);
   const tree = def.bodies?.[0]?.tree, base = tree?.children?.[0], ring = base?.children?.[0], webs = base?.children?.[1], pockets = tree?.children?.[1];
@@ -80,7 +80,7 @@ export function sourceNormalTrial(wasm: ManifoldToplevel, def: PartDef, override
     }
     try {
       // Наблюдатель вызывается синхронно: геометрия принадлежит стенду и после вызова удаляется.
-      observeRaw?.(g);
+      observeRaw?.(g, runs);
       const fixed = repairMesh(g);
       if (fixed === g) throw new Error("Пустая сетка после ремонта");
       try {

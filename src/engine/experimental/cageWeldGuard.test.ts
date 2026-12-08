@@ -44,13 +44,35 @@ describe("экспериментальная защита от переворо�
     let raw: THREE.BufferGeometry | undefined;
     const trial = sourceNormalTrial(wasm, registry.brg_cage, { dm: 124.7073, Dw: 6.24058, Z: 11, heightLimit: 3.55067 }, false, g => { raw = g.clone(); });
     const input = raw!, stats: GuardStats = { proposed: 0, accepted: 0, rejectedFlip: 0, rejectedUndefined: 0, rejectedAngle: 0, deletedTriangles: 0 };
-    const guarded = studyRepair(input, WELD_EPS, stats, Math.sqrt(3) / 2);
+    const events: { reason: string; inputTriangle: number }[] = [];
+    const guarded = studyRepair(input, WELD_EPS, stats, Math.sqrt(3) / 2, e => events.push(e));
+    const quietStats: GuardStats = { proposed: 0, accepted: 0, rejectedFlip: 0, rejectedUndefined: 0, rejectedAngle: 0, deletedTriangles: 0 };
+    const quiet = studyRepair(input, WELD_EPS, quietStats, Math.sqrt(3) / 2);
     try {
       expect(stats.rejectedAngle).toBeGreaterThan(0);
+      expect(stats).toEqual(quietStats);
+      expect(events).toHaveLength(stats.rejectedAngle! + stats.rejectedFlip + stats.rejectedUndefined);
+      expect(events.every(e => e.inputTriangle >= 0 && e.inputTriangle < input.getAttribute("position").count / 3)).toBe(true);
+      for (const attr of ["position", "normal"]) expect(Array.from(guarded.getAttribute(attr).array)).toEqual(Array.from(quiet.getAttribute(attr).array));
+      expect(Array.from(guarded.getIndex()!.array)).toEqual(Array.from(quiet.getIndex()!.array));
       expect(inspectNormals(guarded).low).toHaveLength(0);
       expect(analyzeTopology(guarded)).toMatchObject({ open: 0, multi: 0, degenerate: 4 });
       expect(countMeshComponents(guarded)).toBe(1);
-    } finally { if (guarded !== input) guarded.dispose(); input.dispose(); trial.geometry.dispose(); }
+    } finally { if (guarded !== input) guarded.dispose(); if (quiet !== input) quiet.dispose(); input.dispose(); trial.geometry.dispose(); }
+  }, 30_000);
+  it("регенерированный случай 24 ×2 уже распался до ремонта, а строгий guard сохраняет грани", () => {
+    let raw: THREE.BufferGeometry | undefined;
+    const override = { dm: 35.2163 * 2, Dw: 2.75128 * 2, Z: 18, heightLimit: 1.40864 * 2 };
+    expect(() => sourceNormalTrial(wasm, registry.brg_cage, override, false, g => { raw = g.clone(); })).toThrow(/распалась/);
+    const input = raw!;
+    const stats: GuardStats = { proposed: 0, accepted: 0, rejectedFlip: 0, rejectedUndefined: 0, rejectedAngle: 0, deletedTriangles: 0 };
+    const strict = studyRepair(input, WELD_EPS, stats, 0.5);
+    try {
+      expect(countMeshComponents(input)).toBe(18);
+      expect(countMeshComponents(strict)).toBe(18);
+      expect(stats).toMatchObject({ proposed: 4, accepted: 0, rejectedAngle: 4 });
+      expect(analyzeTopology(strict)).toMatchObject({ degenerate: 4, twins: 2, open: 0, multi: 0 });
+    } finally { if (strict !== input) strict.dispose(); input.dispose(); }
   }, 30_000);
   it("guard не допускает распавшуюся сетку при улучшении метрики нормалей", () => {
     const stats: GuardStats = { proposed: 0, accepted: 0, rejectedFlip: 0, rejectedUndefined: 0, deletedTriangles: 0 };

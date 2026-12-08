@@ -71,8 +71,16 @@ const hash3 = (x: number, y: number, z: number) => Math.imul(x, 73856093) ^ Math
 
 /** Сварка вершин по позиции (L∞ < eps), схлопывание коротких рёбер, отбраковка вырожденных треугольников и «двойников» */
 export interface GuardStats { proposed: number; accepted: number; rejectedFlip: number; rejectedUndefined: number; deletedTriangles: number; rejectedAngle?: number }
+export interface GuardRejectionEvent {
+  reason: GuardRejection;
+  edge: [number[], number[]];
+  inputTriangle: number;
+  before: number[][];
+  after: number[][];
+}
+export type GuardObserver = (event: GuardRejectionEvent) => void;
 
-function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFaceCos = 0): Welded {
+function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver): Welded {
   const pos = geo.getAttribute("position");
   const n = pos.count;
   const X = new Float64Array(n), Y = new Float64Array(n), Z = new Float64Array(n);
@@ -154,7 +162,15 @@ function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFac
             if (new Set(after).size < 3) { deleted++; continue; } // грань исчезнет, ориентацию сохранять нельзя
             const oldN = cross(before[0], before[1], before[2]), newN = cross(after[0], after[1], after[2]);
             reject = faceChangeRejection(oldN, newN, minFaceCos);
-            if (reject) break;
+            if (reject) {
+              if (observer) {
+                const point = (v: number) => [X[rep[v]], Y[rep[v]], Z[rep[v]]];
+                // corners are input vertex references; the originating triangle is recovered
+                // only for non-indexed inputs (indexed geometries have shared vertex IDs).
+                observer({ reason: reject, edge: [point(a), point(b)], inputTriangle: idx ? -1 : Math.floor(corners[t] / 3), before: before.map(point), after: after.map(point) });
+              }
+              break;
+            }
           }
           if (reject) {
             if (reject === "flip") guard.rejectedFlip++;
@@ -283,10 +299,10 @@ export function analyzeTopology(geo: THREE.BufferGeometry, eps = WELD_EPS): Topo
  * Сваривает вершины и устраняет T-стыки. Нормали углов исходных треугольников
  * сохраняются, в новых вершинах на рёбрах нормаль интерполируется по ребру.
  */
-export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?: GuardStats, minFaceCos = 0): THREE.BufferGeometry {
-  if (!Number.isFinite(minFaceCos) || minFaceCos < 0 || minFaceCos > 1 || (!guard && minFaceCos !== 0)) throw new Error("Недопустимый порог guard");
+export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver): THREE.BufferGeometry {
+  if (!Number.isFinite(minFaceCos) || minFaceCos < 0 || minFaceCos > 1 || (!guard && (minFaceCos !== 0 || observer))) throw new Error("Недопустимый порог guard");
   const nor = geo.getAttribute("normal");
-  const { W, rep, tris, corners, X, Y, Z } = weld(geo, eps, guard, minFaceCos);
+  const { W, rep, tris, corners, X, Y, Z } = weld(geo, eps, guard, minFaceCos, observer);
   const T = tris.length / 3;
   if (!T) return geo;
 
