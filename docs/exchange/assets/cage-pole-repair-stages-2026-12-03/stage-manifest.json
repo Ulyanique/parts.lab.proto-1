@@ -1,0 +1,75 @@
+{
+  "params": {
+    "dm": 35.2163,
+    "Dw": 2.75128,
+    "Z": 18,
+    "heightLimit": 1.4856812
+  },
+  "stages": [
+    {
+      "stage": "raw",
+      "file": "raw.stl",
+      "triangles": 16602,
+      "sha256": "b43df39fe66398acc49a1c69f50e4400a7646fe5645d032f31a9c52754e622cd"
+    },
+    {
+      "stage": "initial-weld",
+      "file": "initial-weld.stl",
+      "triangles": 15311,
+      "sha256": "815c2b5d6209119e94c9b5cb7ac698d7b8b36ba11e8f8606ee8c3013b0551bd5"
+    },
+    {
+      "stage": "short-edge-collapse",
+      "file": "short-edge-collapse.stl",
+      "triangles": 15022,
+      "sha256": "4c2762fe7bc1bbbdf4d4df2ec3be36e3740cd0958b2d8c8c8b6b4867b390cf7c"
+    },
+    {
+      "stage": "remove-weld-twins",
+      "file": "remove-weld-twins.stl",
+      "triangles": 15022,
+      "sha256": "4c2762fe7bc1bbbdf4d4df2ec3be36e3740cd0958b2d8c8c8b6b4867b390cf7c"
+    },
+    {
+      "stage": "edge-split",
+      "file": "edge-split.stl",
+      "triangles": 15113,
+      "sha256": "4dcdda216b643934e365c73775cbbce12ccc230dc918dabdffc85ae6fb2194bd"
+    },
+    {
+      "stage": "fill-gaps-1",
+      "file": "fill-gaps-1.stl",
+      "triangles": 15116,
+      "sha256": "f85550ae4426bbd9b7b19a284638202a70ff321d8fa6bc50a3c0a6c2ce9ac10a"
+    },
+    {
+      "stage": "cleanup",
+      "file": "cleanup.stl",
+      "triangles": 15114,
+      "sha256": "0655ff8c27f54164506de9b3d16a9e7cb789e3b18de2494cf85d7496b341a1bf"
+    },
+    {
+      "stage": "fill-gaps-2",
+      "file": "fill-gaps-2.stl",
+      "triangles": 15114,
+      "sha256": "0655ff8c27f54164506de9b3d16a9e7cb789e3b18de2494cf85d7496b341a1bf"
+    },
+    {
+      "stage": "close-cracks",
+      "file": "close-cracks.stl",
+      "triangles": 15111,
+      "sha256": "b5fe26f236bdd37835b87662c983bd37061da7bea2b9349177cae1a662b29a56"
+    },
+    {
+      "stage": "final",
+      "file": "final.stl",
+      "triangles": 15111,
+      "sha256": "b5fe26f236bdd37835b87662c983bd37061da7bea2b9349177cae1a662b29a56"
+    }
+  ],
+  "initialWeldSourceMap": {
+    "file": "initial-weld-source-faces.json",
+    "sha256": "914cedf4dfc5ff29035e449b5e024bd38780cab584190df59f355f403ed7673c"
+  },
+  "limitations": "Float32 snapshots from study repair copy; not internal double precision or production change."
+}

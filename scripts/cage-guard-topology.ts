@@ -79,8 +79,10 @@ export interface GuardRejectionEvent {
   after: number[][];
 }
 export type GuardObserver = (event: GuardRejectionEvent) => void;
+// Отдельные Float32-снимки для изучения копии ремонта; observer вызывается синхронно.
+export type RepairStageObserver = (stage: string, geometry: THREE.BufferGeometry, sourceTriangles?: readonly number[]) => void;
 
-function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver): Welded {
+function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver, observeStage?: RepairStageObserver): Welded {
   const pos = geo.getAttribute("position");
   const n = pos.count;
   const X = new Float64Array(n), Y = new Float64Array(n), Z = new Float64Array(n);
@@ -123,6 +125,21 @@ function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFac
     tris.push(a, b, c);
     corners.push(i0, i1, i2);
   }
+
+  const snapshotWeld = (stage: string) => {
+    if (!observeStage) return;
+    const p = new Float32Array(rep.length * 3);
+    for (let i = 0; i < rep.length; i++) { const j = rep[i]; p[3*i] = X[j]; p[3*i+1] = Y[j]; p[3*i+2] = Z[j]; }
+    const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.BufferAttribute(p, 3)); g.setIndex(tris);
+    // Первые три стадии сохраняют порядок исходных треугольников неиндексированной сетки.
+    const sourceTriangles = idx ? undefined : Array.from({ length: corners.length / 3 }, (_, i) => {
+      const first = corners[3*i];
+      if (first % 3 || corners[3*i+1] !== first+1 || corners[3*i+2] !== first+2) throw new Error("Нарушен порядок исходных треугольников");
+      return first / 3;
+    });
+    try { observeStage(stage, g, sourceTriangles); } finally { g.dispose(); }
+  };
+  snapshotWeld("initial-weld");
 
   // Схлопывание слишком коротких рёбер. CSG иногда оставляет вершины в 1–3 eps
   // от угла треугольника: без схлопывания вокруг такого ребра сходятся четыре
@@ -207,6 +224,8 @@ function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFac
     for (const r of rep2) rep.push(r);
   }
 
+  snapshotWeld("short-edge-collapse");
+
   // «Двойники»: два треугольника на одних и тех же вершинах с разной ориентацией.
   // Они замыкаются сами на себя (нулевой объём) и делают рёбра не-манифолдными.
   const sorted = (t: number) => {
@@ -265,6 +284,7 @@ function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFac
     corners = c2;
   }
 
+  snapshotWeld("remove-weld-twins");
   return { W: rep.length, rep: Int32Array.from(rep), wid, tris: Int32Array.from(tris), corners: Int32Array.from(corners), X, Y, Z, degenerate, twins };
 }
 
@@ -299,10 +319,10 @@ export function analyzeTopology(geo: THREE.BufferGeometry, eps = WELD_EPS): Topo
  * Сваривает вершины и устраняет T-стыки. Нормали углов исходных треугольников
  * сохраняются, в новых вершинах на рёбрах нормаль интерполируется по ребру.
  */
-export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver): THREE.BufferGeometry {
+export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver, observeStage?: RepairStageObserver): THREE.BufferGeometry {
   if (!Number.isFinite(minFaceCos) || minFaceCos < 0 || minFaceCos > 1 || (!guard && (minFaceCos !== 0 || observer))) throw new Error("Недопустимый порог guard");
   const nor = geo.getAttribute("normal");
-  const { W, rep, tris, corners, X, Y, Z } = weld(geo, eps, guard, minFaceCos, observer);
+  const { W, rep, tris, corners, X, Y, Z } = weld(geo, eps, guard, minFaceCos, observer, observeStage);
   const T = tris.length / 3;
   if (!T) return geo;
 
@@ -463,6 +483,13 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?
     for (let i = 0; i < m; i++) outIdx.push(co, ring[i], ring[(i + 1) % m]);
   }
 
+  const snapshotOut = (stage: string) => {
+    if (!observeStage) return;
+    const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(outPos, 3)); g.setIndex(outIdx);
+    try { observeStage(stage, g); } finally { g.dispose(); }
+  };
+  snapshotOut("edge-split");
+
   /** Заделка тонких щелей: замкнутые контуры из открытых рёбер заполняются веером из центра. */
   const fillGaps = () => {
     const outTris = new Int32Array(outIdx.length);
@@ -512,6 +539,7 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?
       }
   };
   fillGaps();
+  snapshotOut("fill-gaps-1");
 
   // Финальная чистка. Веер из центра вокруг «складки» кольца (две точки на
   // ребре в 1–3 eps друг от друга) даёт совпадающие треугольники с
@@ -616,8 +644,10 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?
     }
     outIdx.length = w;
   }
+  snapshotOut("cleanup");
   // чистка могла оставить тонкие контуры (например, «складку» веера) — заделываем их
   fillGaps();
+  snapshotOut("fill-gaps-2");
 
   /**
    * Сшивка концов незамкнутых цепочек открытых рёбер. Две почти совпадающие
@@ -702,6 +732,7 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?
     }
   };
   closeCracks();
+  snapshotOut("close-cracks");
 
   const g = new THREE.BufferGeometry();
   g.setAttribute("position", new THREE.Float32BufferAttribute(outPos, 3));

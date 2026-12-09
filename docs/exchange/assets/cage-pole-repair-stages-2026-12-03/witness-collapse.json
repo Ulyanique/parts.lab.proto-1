@@ -1,0 +1,9 @@
+{
+  "verified_witness_pairs": 53,
+  "kinds": {
+    "point_contact": 45,
+    "noncoplanar_boundary_segment": 6,
+    "coplanar_area_overlap": 2
+  },
+  "limitations": "Checks witness membership/midpoint and coplanar area via a strictly interior vertex; not completeness, maximality or solid-volume intersection."
+}
