@@ -6,11 +6,13 @@ import { validateCageParameters } from "../src/engine/cageParameters";
 import { countMeshComponents } from "../src/engine/meshConnectivity";
 import { repairGeometry } from "../src/engine/topology";
 import type { PartDef } from "../src/engine/types";
+import { adjustWebHeight, type WebHeightProbe } from "./cage-web-height-probe";
 
 export type TrialResult = { geometry: THREE.BufferGeometry; runs: { kind: string; triangles: number; backside: boolean }[]; rawLowDot?: { count: number; maxArea: number } };
 type Origin = { kind: string; index?: number };
 type StageObserver = (stage: string, mesh: Mesh, origins: ReadonlyMap<number, Origin>) => void;
-export function sourceNormalTrial(wasm: ManifoldToplevel, def: PartDef, override: Record<string, string | number> = {}, inspectRaw = false, observeRaw?: (geometry: THREE.BufferGeometry, runs: TrialResult["runs"]) => void, repairMesh: (geometry: THREE.BufferGeometry) => THREE.BufferGeometry = repairGeometry, form: "crown" | "ring" | "hybrid" = "crown", observeStage?: StageObserver): TrialResult {
+export function sourceNormalTrial(wasm: ManifoldToplevel, def: PartDef, override: Record<string, string | number> = {}, inspectRaw = false, observeRaw?: (geometry: THREE.BufferGeometry, runs: TrialResult["runs"]) => void, repairMesh: (geometry: THREE.BufferGeometry) => THREE.BufferGeometry = repairGeometry, form: "crown" | "ring" | "hybrid" = "crown", observeStage?: StageObserver, webProbe: WebHeightProbe = "baseline"): TrialResult {
+  if (webProbe !== "baseline" && form !== "hybrid") throw new Error("Геометрический probe разрешён только для гибрида");
   const params = { ...defaultParams(def), ...override }; validateCageParameters(params);
   const { scope } = resolveScope(def, params);
   const tree = def.bodies?.[0]?.tree, base = tree?.children?.[0], ring = base?.children?.[0], webs = base?.children?.[1], pockets = tree?.children?.[1];
@@ -27,6 +29,7 @@ export function sourceNormalTrial(wasm: ManifoldToplevel, def: PartDef, override
     const g = buildTree(node, scope, false);
     try {
       if (angle) g.applyMatrix4(new THREE.Matrix4().makeRotationZ(angle));
+      if (kind === "web") adjustWebHeight(g, Number(scope.ztop), webProbe);
       const p = g.getAttribute("position"), n = g.getAttribute("normal");
       if (!p || !n || p.count !== n.count || !g.getIndex()) throw new Error("Операнд без нормалей или индекса");
       const properties = new Float32Array(p.count * 6);
