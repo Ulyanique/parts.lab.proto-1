@@ -1,0 +1,1688 @@
+{
+  "note": "Only nominal expression evaluation. The ideal cross-section comparison is a heuristic, not an intersection or fit check.",
+  "entries": [
+    {
+      "size": "6000",
+      "seal": "none",
+      "params": {
+        "dm": 18,
+        "Dw": 4.763,
+        "Z": 7,
+        "heightLimit": 1000
+      },
+      "zs": 3.1700000000000004,
+      "ztop": 2.7625399999999996,
+      "idealCrossSectionRiskLevel": 2.4963754974562624,
+      "aboveLimit": false,
+      "limitOverDw": 209.95171110644552,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6000",
+      "seal": "zz",
+      "params": {
+        "dm": 18,
+        "Dw": 4.763,
+        "Z": 7,
+        "heightLimit": 3.3100000000000005
+      },
+      "zs": 3.3300000000000005,
+      "ztop": 2.7625399999999996,
+      "idealCrossSectionRiskLevel": 2.4963754974562624,
+      "aboveLimit": false,
+      "limitOverDw": 0.6949401637623348,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.567460000000001
+    },
+    {
+      "size": "6000",
+      "seal": "2rs",
+      "params": {
+        "dm": 18,
+        "Dw": 4.763,
+        "Z": 7,
+        "heightLimit": 3.1500000000000004
+      },
+      "zs": 3.1700000000000004,
+      "ztop": 2.7625399999999996,
+      "idealCrossSectionRiskLevel": 2.4963754974562624,
+      "aboveLimit": false,
+      "limitOverDw": 0.6613478899853035,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.4074600000000008
+    },
+    {
+      "size": "6001",
+      "seal": "none",
+      "params": {
+        "dm": 20,
+        "Dw": 4.763,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "zs": 3.1700000000000004,
+      "ztop": 2.7625399999999996,
+      "idealCrossSectionRiskLevel": 2.4963754974562624,
+      "aboveLimit": false,
+      "limitOverDw": 209.95171110644552,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6001",
+      "seal": "zz",
+      "params": {
+        "dm": 20,
+        "Dw": 4.763,
+        "Z": 8,
+        "heightLimit": 3.3100000000000005
+      },
+      "zs": 3.3300000000000005,
+      "ztop": 2.7625399999999996,
+      "idealCrossSectionRiskLevel": 2.4963754974562624,
+      "aboveLimit": false,
+      "limitOverDw": 0.6949401637623348,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.567460000000001
+    },
+    {
+      "size": "6001",
+      "seal": "2rs",
+      "params": {
+        "dm": 20,
+        "Dw": 4.763,
+        "Z": 8,
+        "heightLimit": 3.1500000000000004
+      },
+      "zs": 3.1700000000000004,
+      "ztop": 2.7625399999999996,
+      "idealCrossSectionRiskLevel": 2.4963754974562624,
+      "aboveLimit": false,
+      "limitOverDw": 0.6613478899853035,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.4074600000000008
+    },
+    {
+      "size": "6002",
+      "seal": "none",
+      "params": {
+        "dm": 23.5,
+        "Dw": 5,
+        "Z": 9,
+        "heightLimit": 1000
+      },
+      "zs": 3.6100000000000003,
+      "ztop": 2.9,
+      "idealCrossSectionRiskLevel": 2.620591536275732,
+      "aboveLimit": false,
+      "limitOverDw": 200,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6002",
+      "seal": "zz",
+      "params": {
+        "dm": 23.5,
+        "Dw": 5,
+        "Z": 9,
+        "heightLimit": 3.7700000000000005
+      },
+      "zs": 3.7900000000000005,
+      "ztop": 2.9,
+      "idealCrossSectionRiskLevel": 2.620591536275732,
+      "aboveLimit": false,
+      "limitOverDw": 0.7540000000000001,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.8900000000000006
+    },
+    {
+      "size": "6002",
+      "seal": "2rs",
+      "params": {
+        "dm": 23.5,
+        "Dw": 5,
+        "Z": 9,
+        "heightLimit": 3.5900000000000003
+      },
+      "zs": 3.6100000000000003,
+      "ztop": 2.9,
+      "idealCrossSectionRiskLevel": 2.620591536275732,
+      "aboveLimit": false,
+      "limitOverDw": 0.7180000000000001,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.7100000000000004
+    },
+    {
+      "size": "6003",
+      "seal": "none",
+      "params": {
+        "dm": 26,
+        "Dw": 5.556,
+        "Z": 9,
+        "heightLimit": 1000
+      },
+      "zs": 4.050000000000001,
+      "ztop": 3.22248,
+      "idealCrossSectionRiskLevel": 2.9120013151095936,
+      "aboveLimit": false,
+      "limitOverDw": 179.98560115190784,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6003",
+      "seal": "zz",
+      "params": {
+        "dm": 26,
+        "Dw": 5.556,
+        "Z": 9,
+        "heightLimit": 4.23
+      },
+      "zs": 4.25,
+      "ztop": 3.22248,
+      "idealCrossSectionRiskLevel": 2.9120013151095936,
+      "aboveLimit": false,
+      "limitOverDw": 0.7613390928725703,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.02752
+    },
+    {
+      "size": "6003",
+      "seal": "2rs",
+      "params": {
+        "dm": 26,
+        "Dw": 5.556,
+        "Z": 9,
+        "heightLimit": 4.030000000000001
+      },
+      "zs": 4.050000000000001,
+      "ztop": 3.22248,
+      "idealCrossSectionRiskLevel": 2.9120013151095936,
+      "aboveLimit": false,
+      "limitOverDw": 0.7253419726421888,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.8275200000000007
+    },
+    {
+      "size": "6004",
+      "seal": "none",
+      "params": {
+        "dm": 31,
+        "Dw": 6.747,
+        "Z": 9,
+        "heightLimit": 1000
+      },
+      "zs": 4.65,
+      "ztop": 3.9132599999999997,
+      "idealCrossSectionRiskLevel": 3.536226219050473,
+      "aboveLimit": false,
+      "limitOverDw": 148.214021046391,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6004",
+      "seal": "zz",
+      "params": {
+        "dm": 31,
+        "Dw": 6.747,
+        "Z": 9,
+        "heightLimit": 4.850000000000001
+      },
+      "zs": 4.870000000000001,
+      "ztop": 3.9132599999999997,
+      "idealCrossSectionRiskLevel": 3.536226219050473,
+      "aboveLimit": false,
+      "limitOverDw": 0.7188380020749965,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.9567400000000013
+    },
+    {
+      "size": "6004",
+      "seal": "2rs",
+      "params": {
+        "dm": 31,
+        "Dw": 6.747,
+        "Z": 9,
+        "heightLimit": 4.630000000000001
+      },
+      "zs": 4.65,
+      "ztop": 3.9132599999999997,
+      "idealCrossSectionRiskLevel": 3.536226219050473,
+      "aboveLimit": false,
+      "limitOverDw": 0.6862309174447904,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.7367400000000006
+    },
+    {
+      "size": "6005",
+      "seal": "none",
+      "params": {
+        "dm": 36,
+        "Dw": 6.747,
+        "Z": 10,
+        "heightLimit": 1000
+      },
+      "zs": 4.65,
+      "ztop": 3.9132599999999997,
+      "idealCrossSectionRiskLevel": 3.536226219050473,
+      "aboveLimit": false,
+      "limitOverDw": 148.214021046391,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6005",
+      "seal": "zz",
+      "params": {
+        "dm": 36,
+        "Dw": 6.747,
+        "Z": 10,
+        "heightLimit": 4.850000000000001
+      },
+      "zs": 4.870000000000001,
+      "ztop": 3.9132599999999997,
+      "idealCrossSectionRiskLevel": 3.536226219050473,
+      "aboveLimit": false,
+      "limitOverDw": 0.7188380020749965,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.9567400000000013
+    },
+    {
+      "size": "6005",
+      "seal": "2rs",
+      "params": {
+        "dm": 36,
+        "Dw": 6.747,
+        "Z": 10,
+        "heightLimit": 4.630000000000001
+      },
+      "zs": 4.65,
+      "ztop": 3.9132599999999997,
+      "idealCrossSectionRiskLevel": 3.536226219050473,
+      "aboveLimit": false,
+      "limitOverDw": 0.6862309174447904,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.7367400000000006
+    },
+    {
+      "size": "6006",
+      "seal": "none",
+      "params": {
+        "dm": 42.5,
+        "Dw": 7.144,
+        "Z": 11,
+        "heightLimit": 1000
+      },
+      "zs": 5.15,
+      "ztop": 4.14352,
+      "idealCrossSectionRiskLevel": 3.744301187030766,
+      "aboveLimit": false,
+      "limitOverDw": 139.97760358342666,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6006",
+      "seal": "zz",
+      "params": {
+        "dm": 42.5,
+        "Dw": 7.144,
+        "Z": 11,
+        "heightLimit": 5.330000000000001
+      },
+      "zs": 5.3500000000000005,
+      "ztop": 4.14352,
+      "idealCrossSectionRiskLevel": 3.744301187030766,
+      "aboveLimit": false,
+      "limitOverDw": 0.7460806270996642,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.2064800000000009
+    },
+    {
+      "size": "6006",
+      "seal": "2rs",
+      "params": {
+        "dm": 42.5,
+        "Dw": 7.144,
+        "Z": 11,
+        "heightLimit": 5.130000000000001
+      },
+      "zs": 5.15,
+      "ztop": 4.14352,
+      "idealCrossSectionRiskLevel": 3.744301187030766,
+      "aboveLimit": false,
+      "limitOverDw": 0.7180851063829788,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.0064800000000007
+    },
+    {
+      "size": "6007",
+      "seal": "none",
+      "params": {
+        "dm": 48.5,
+        "Dw": 7.938,
+        "Z": 11,
+        "heightLimit": 1000
+      },
+      "zs": 5.65,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 125.97631645250694,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6007",
+      "seal": "zz",
+      "params": {
+        "dm": 48.5,
+        "Dw": 7.938,
+        "Z": 11,
+        "heightLimit": 5.830000000000001
+      },
+      "zs": 5.8500000000000005,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 0.7344419249181156,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.245960000000001
+    },
+    {
+      "size": "6007",
+      "seal": "2rs",
+      "params": {
+        "dm": 48.5,
+        "Dw": 7.938,
+        "Z": 11,
+        "heightLimit": 5.630000000000001
+      },
+      "zs": 5.65,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 0.7092466616276142,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.045960000000001
+    },
+    {
+      "size": "6008",
+      "seal": "none",
+      "params": {
+        "dm": 54,
+        "Dw": 8.731,
+        "Z": 12,
+        "heightLimit": 1000
+      },
+      "zs": 6.15,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 114.53441759248655,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6008",
+      "seal": "zz",
+      "params": {
+        "dm": 54,
+        "Dw": 8.731,
+        "Z": 12,
+        "heightLimit": 6.330000000000001
+      },
+      "zs": 6.3500000000000005,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 0.72500286336044,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.2860200000000006
+    },
+    {
+      "size": "6008",
+      "seal": "2rs",
+      "params": {
+        "dm": 54,
+        "Dw": 8.731,
+        "Z": 12,
+        "heightLimit": 6.130000000000001
+      },
+      "zs": 6.15,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 0.7020959798419426,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.0860200000000004
+    },
+    {
+      "size": "6009",
+      "seal": "none",
+      "params": {
+        "dm": 60,
+        "Dw": 8.731,
+        "Z": 13,
+        "heightLimit": 1000
+      },
+      "zs": 6.65,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 114.53441759248655,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6009",
+      "seal": "zz",
+      "params": {
+        "dm": 60,
+        "Dw": 8.731,
+        "Z": 13,
+        "heightLimit": 6.830000000000001
+      },
+      "zs": 6.8500000000000005,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 0.7822700721566832,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.7860200000000006
+    },
+    {
+      "size": "6009",
+      "seal": "2rs",
+      "params": {
+        "dm": 60,
+        "Dw": 8.731,
+        "Z": 13,
+        "heightLimit": 6.630000000000001
+      },
+      "zs": 6.65,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 0.7593631886381859,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.5860200000000004
+    },
+    {
+      "size": "6010",
+      "seal": "none",
+      "params": {
+        "dm": 65,
+        "Dw": 8.731,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "zs": 6.65,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 114.53441759248655,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6010",
+      "seal": "zz",
+      "params": {
+        "dm": 65,
+        "Dw": 8.731,
+        "Z": 14,
+        "heightLimit": 6.830000000000001
+      },
+      "zs": 6.8500000000000005,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 0.7822700721566832,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.7860200000000006
+    },
+    {
+      "size": "6010",
+      "seal": "2rs",
+      "params": {
+        "dm": 65,
+        "Dw": 8.731,
+        "Z": 14,
+        "heightLimit": 6.630000000000001
+      },
+      "zs": 6.65,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 0.7593631886381859,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.5860200000000004
+    },
+    {
+      "size": "6200",
+      "seal": "none",
+      "params": {
+        "dm": 20,
+        "Dw": 6,
+        "Z": 6,
+        "heightLimit": 1000
+      },
+      "zs": 3.31,
+      "ztop": 3.4799999999999995,
+      "idealCrossSectionRiskLevel": 3.1447098435308787,
+      "aboveLimit": false,
+      "limitOverDw": 166.66666666666666,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6200",
+      "seal": "zz",
+      "params": {
+        "dm": 20,
+        "Dw": 6,
+        "Z": 6,
+        "heightLimit": 3.47
+      },
+      "zs": 3.49,
+      "ztop": 3.47,
+      "idealCrossSectionRiskLevel": 3.1447098435308787,
+      "aboveLimit": false,
+      "limitOverDw": 0.5783333333333334,
+      "topOverDw": 0.5783333333333334,
+      "upperFaceMargin": 0.020000000000000018
+    },
+    {
+      "size": "6200",
+      "seal": "2rs",
+      "params": {
+        "dm": 20,
+        "Dw": 6,
+        "Z": 6,
+        "heightLimit": 3.29
+      },
+      "zs": 3.31,
+      "ztop": 3.29,
+      "idealCrossSectionRiskLevel": 3.1447098435308787,
+      "aboveLimit": false,
+      "limitOverDw": 0.5483333333333333,
+      "topOverDw": 0.5483333333333333,
+      "upperFaceMargin": 0.020000000000000018
+    },
+    {
+      "size": "6201",
+      "seal": "none",
+      "params": {
+        "dm": 22,
+        "Dw": 6,
+        "Z": 7,
+        "heightLimit": 1000
+      },
+      "zs": 3.7500000000000004,
+      "ztop": 3.4799999999999995,
+      "idealCrossSectionRiskLevel": 3.1447098435308787,
+      "aboveLimit": false,
+      "limitOverDw": 166.66666666666666,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6201",
+      "seal": "zz",
+      "params": {
+        "dm": 22,
+        "Dw": 6,
+        "Z": 7,
+        "heightLimit": 3.9300000000000006
+      },
+      "zs": 3.9500000000000006,
+      "ztop": 3.4799999999999995,
+      "idealCrossSectionRiskLevel": 3.1447098435308787,
+      "aboveLimit": false,
+      "limitOverDw": 0.6550000000000001,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.4700000000000011
+    },
+    {
+      "size": "6201",
+      "seal": "2rs",
+      "params": {
+        "dm": 22,
+        "Dw": 6,
+        "Z": 7,
+        "heightLimit": 3.7300000000000004
+      },
+      "zs": 3.7500000000000004,
+      "ztop": 3.4799999999999995,
+      "idealCrossSectionRiskLevel": 3.1447098435308787,
+      "aboveLimit": false,
+      "limitOverDw": 0.6216666666666667,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.2700000000000009
+    },
+    {
+      "size": "6202",
+      "seal": "none",
+      "params": {
+        "dm": 25,
+        "Dw": 6,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "zs": 4.19,
+      "ztop": 3.4799999999999995,
+      "idealCrossSectionRiskLevel": 3.1447098435308787,
+      "aboveLimit": false,
+      "limitOverDw": 166.66666666666666,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6202",
+      "seal": "zz",
+      "params": {
+        "dm": 25,
+        "Dw": 6,
+        "Z": 8,
+        "heightLimit": 4.390000000000001
+      },
+      "zs": 4.41,
+      "ztop": 3.4799999999999995,
+      "idealCrossSectionRiskLevel": 3.1447098435308787,
+      "aboveLimit": false,
+      "limitOverDw": 0.7316666666666668,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.9300000000000006
+    },
+    {
+      "size": "6202",
+      "seal": "2rs",
+      "params": {
+        "dm": 25,
+        "Dw": 6,
+        "Z": 8,
+        "heightLimit": 4.170000000000001
+      },
+      "zs": 4.19,
+      "ztop": 3.4799999999999995,
+      "idealCrossSectionRiskLevel": 3.1447098435308787,
+      "aboveLimit": false,
+      "limitOverDw": 0.6950000000000002,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.7100000000000009
+    },
+    {
+      "size": "6203",
+      "seal": "none",
+      "params": {
+        "dm": 28.5,
+        "Dw": 6.747,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "zs": 4.65,
+      "ztop": 3.9132599999999997,
+      "idealCrossSectionRiskLevel": 3.536226219050473,
+      "aboveLimit": false,
+      "limitOverDw": 148.214021046391,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6203",
+      "seal": "zz",
+      "params": {
+        "dm": 28.5,
+        "Dw": 6.747,
+        "Z": 8,
+        "heightLimit": 4.850000000000001
+      },
+      "zs": 4.870000000000001,
+      "ztop": 3.9132599999999997,
+      "idealCrossSectionRiskLevel": 3.536226219050473,
+      "aboveLimit": false,
+      "limitOverDw": 0.7188380020749965,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.9567400000000013
+    },
+    {
+      "size": "6203",
+      "seal": "2rs",
+      "params": {
+        "dm": 28.5,
+        "Dw": 6.747,
+        "Z": 8,
+        "heightLimit": 4.630000000000001
+      },
+      "zs": 4.65,
+      "ztop": 3.9132599999999997,
+      "idealCrossSectionRiskLevel": 3.536226219050473,
+      "aboveLimit": false,
+      "limitOverDw": 0.6862309174447904,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.7367400000000006
+    },
+    {
+      "size": "6204",
+      "seal": "none",
+      "params": {
+        "dm": 33.5,
+        "Dw": 7.938,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "zs": 5.25,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 125.97631645250694,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6204",
+      "seal": "zz",
+      "params": {
+        "dm": 33.5,
+        "Dw": 7.938,
+        "Z": 8,
+        "heightLimit": 5.430000000000001
+      },
+      "zs": 5.45,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 0.6840513983371127,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.8459600000000007
+    },
+    {
+      "size": "6204",
+      "seal": "2rs",
+      "params": {
+        "dm": 33.5,
+        "Dw": 7.938,
+        "Z": 8,
+        "heightLimit": 5.23
+      },
+      "zs": 5.25,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 0.6588561350466113,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.6459600000000005
+    },
+    {
+      "size": "6205",
+      "seal": "none",
+      "params": {
+        "dm": 38.5,
+        "Dw": 7.938,
+        "Z": 9,
+        "heightLimit": 1000
+      },
+      "zs": 5.75,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 125.97631645250694,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6205",
+      "seal": "zz",
+      "params": {
+        "dm": 38.5,
+        "Dw": 7.938,
+        "Z": 9,
+        "heightLimit": 5.930000000000001
+      },
+      "zs": 5.95,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 0.7470395565633662,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.3459600000000007
+    },
+    {
+      "size": "6205",
+      "seal": "2rs",
+      "params": {
+        "dm": 38.5,
+        "Dw": 7.938,
+        "Z": 9,
+        "heightLimit": 5.73
+      },
+      "zs": 5.75,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 0.7218442932728648,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.1459600000000005
+    },
+    {
+      "size": "6206",
+      "seal": "none",
+      "params": {
+        "dm": 46,
+        "Dw": 9.525,
+        "Z": 9,
+        "heightLimit": 1000
+      },
+      "zs": 6.25,
+      "ztop": 5.5245,
+      "idealCrossSectionRiskLevel": 4.99222687660527,
+      "aboveLimit": false,
+      "limitOverDw": 104.98687664041995,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6206",
+      "seal": "zz",
+      "params": {
+        "dm": 46,
+        "Dw": 9.525,
+        "Z": 9,
+        "heightLimit": 6.430000000000001
+      },
+      "zs": 6.45,
+      "ztop": 5.5245,
+      "idealCrossSectionRiskLevel": 4.99222687660527,
+      "aboveLimit": false,
+      "limitOverDw": 0.6750656167979003,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.9255000000000004
+    },
+    {
+      "size": "6206",
+      "seal": "2rs",
+      "params": {
+        "dm": 46,
+        "Dw": 9.525,
+        "Z": 9,
+        "heightLimit": 6.23
+      },
+      "zs": 6.25,
+      "ztop": 5.5245,
+      "idealCrossSectionRiskLevel": 4.99222687660527,
+      "aboveLimit": false,
+      "limitOverDw": 0.6540682414698163,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.7255000000000003
+    },
+    {
+      "size": "6207",
+      "seal": "none",
+      "params": {
+        "dm": 53.5,
+        "Dw": 11.113,
+        "Z": 9,
+        "heightLimit": 1000
+      },
+      "zs": 6.75,
+      "ztop": 6.445539999999999,
+      "idealCrossSectionRiskLevel": 5.824526748526441,
+      "aboveLimit": false,
+      "limitOverDw": 89.98470260055791,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6207",
+      "seal": "zz",
+      "params": {
+        "dm": 53.5,
+        "Dw": 11.113,
+        "Z": 9,
+        "heightLimit": 6.930000000000001
+      },
+      "zs": 6.95,
+      "ztop": 6.445539999999999,
+      "idealCrossSectionRiskLevel": 5.824526748526441,
+      "aboveLimit": false,
+      "limitOverDw": 0.6235939890218664,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.5044600000000008
+    },
+    {
+      "size": "6207",
+      "seal": "2rs",
+      "params": {
+        "dm": 53.5,
+        "Dw": 11.113,
+        "Z": 9,
+        "heightLimit": 6.73
+      },
+      "zs": 6.75,
+      "ztop": 6.445539999999999,
+      "idealCrossSectionRiskLevel": 5.824526748526441,
+      "aboveLimit": false,
+      "limitOverDw": 0.6055970485017548,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.3044600000000006
+    },
+    {
+      "size": "6208",
+      "seal": "none",
+      "params": {
+        "dm": 60,
+        "Dw": 11.906,
+        "Z": 9,
+        "heightLimit": 1000
+      },
+      "zs": 7.25,
+      "ztop": 6.90548,
+      "idealCrossSectionRiskLevel": 6.240152566179773,
+      "aboveLimit": false,
+      "limitOverDw": 83.99126490844952,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6208",
+      "seal": "zz",
+      "params": {
+        "dm": 60,
+        "Dw": 11.906,
+        "Z": 9,
+        "heightLimit": 7.430000000000001
+      },
+      "zs": 7.45,
+      "ztop": 6.90548,
+      "idealCrossSectionRiskLevel": 6.240152566179773,
+      "aboveLimit": false,
+      "limitOverDw": 0.62405509826978,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.5445200000000003
+    },
+    {
+      "size": "6208",
+      "seal": "2rs",
+      "params": {
+        "dm": 60,
+        "Dw": 11.906,
+        "Z": 9,
+        "heightLimit": 7.23
+      },
+      "zs": 7.25,
+      "ztop": 6.90548,
+      "idealCrossSectionRiskLevel": 6.240152566179773,
+      "aboveLimit": false,
+      "limitOverDw": 0.6072568452880901,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.34452000000000016
+    },
+    {
+      "size": "6209",
+      "seal": "none",
+      "params": {
+        "dm": 65,
+        "Dw": 11.906,
+        "Z": 10,
+        "heightLimit": 1000
+      },
+      "zs": 7.749999999999999,
+      "ztop": 6.90548,
+      "idealCrossSectionRiskLevel": 6.240152566179773,
+      "aboveLimit": false,
+      "limitOverDw": 83.99126490844952,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6209",
+      "seal": "zz",
+      "params": {
+        "dm": 65,
+        "Dw": 11.906,
+        "Z": 10,
+        "heightLimit": 7.93
+      },
+      "zs": 7.949999999999999,
+      "ztop": 6.90548,
+      "idealCrossSectionRiskLevel": 6.240152566179773,
+      "aboveLimit": false,
+      "limitOverDw": 0.6660507307240047,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.0445199999999994
+    },
+    {
+      "size": "6209",
+      "seal": "2rs",
+      "params": {
+        "dm": 65,
+        "Dw": 11.906,
+        "Z": 10,
+        "heightLimit": 7.7299999999999995
+      },
+      "zs": 7.749999999999999,
+      "ztop": 6.90548,
+      "idealCrossSectionRiskLevel": 6.240152566179773,
+      "aboveLimit": false,
+      "limitOverDw": 0.6492524777423148,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.8445199999999993
+    },
+    {
+      "size": "6210",
+      "seal": "none",
+      "params": {
+        "dm": 70,
+        "Dw": 11.906,
+        "Z": 11,
+        "heightLimit": 1000
+      },
+      "zs": 8.25,
+      "ztop": 6.90548,
+      "idealCrossSectionRiskLevel": 6.240152566179773,
+      "aboveLimit": false,
+      "limitOverDw": 83.99126490844952,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6210",
+      "seal": "zz",
+      "params": {
+        "dm": 70,
+        "Dw": 11.906,
+        "Z": 11,
+        "heightLimit": 8.43
+      },
+      "zs": 8.45,
+      "ztop": 6.90548,
+      "idealCrossSectionRiskLevel": 6.240152566179773,
+      "aboveLimit": false,
+      "limitOverDw": 0.7080463631782294,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.5445199999999994
+    },
+    {
+      "size": "6210",
+      "seal": "2rs",
+      "params": {
+        "dm": 70,
+        "Dw": 11.906,
+        "Z": 11,
+        "heightLimit": 8.23
+      },
+      "zs": 8.25,
+      "ztop": 6.90548,
+      "idealCrossSectionRiskLevel": 6.240152566179773,
+      "aboveLimit": false,
+      "limitOverDw": 0.6912481101965395,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.3445200000000002
+    },
+    {
+      "size": "6300",
+      "seal": "none",
+      "params": {
+        "dm": 22.5,
+        "Dw": 7.144,
+        "Z": 6,
+        "heightLimit": 1000
+      },
+      "zs": 3.79,
+      "ztop": 4.14352,
+      "idealCrossSectionRiskLevel": 3.744301187030766,
+      "aboveLimit": false,
+      "limitOverDw": 139.97760358342666,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6300",
+      "seal": "zz",
+      "params": {
+        "dm": 22.5,
+        "Dw": 7.144,
+        "Z": 6,
+        "heightLimit": 3.9899999999999998
+      },
+      "zs": 4.01,
+      "ztop": 3.9899999999999998,
+      "idealCrossSectionRiskLevel": 3.744301187030766,
+      "aboveLimit": false,
+      "limitOverDw": 0.5585106382978723,
+      "topOverDw": 0.5585106382978723,
+      "upperFaceMargin": 0.020000000000000018
+    },
+    {
+      "size": "6300",
+      "seal": "2rs",
+      "params": {
+        "dm": 22.5,
+        "Dw": 7.144,
+        "Z": 6,
+        "heightLimit": 3.77
+      },
+      "zs": 3.79,
+      "ztop": 3.77,
+      "idealCrossSectionRiskLevel": 3.744301187030766,
+      "aboveLimit": false,
+      "limitOverDw": 0.5277155655095185,
+      "topOverDw": 0.5277155655095185,
+      "upperFaceMargin": 0.020000000000000018
+    },
+    {
+      "size": "6301",
+      "seal": "none",
+      "params": {
+        "dm": 24.5,
+        "Dw": 7.144,
+        "Z": 6,
+        "heightLimit": 1000
+      },
+      "zs": 4.25,
+      "ztop": 4.14352,
+      "idealCrossSectionRiskLevel": 3.744301187030766,
+      "aboveLimit": false,
+      "limitOverDw": 139.97760358342666,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6301",
+      "seal": "zz",
+      "params": {
+        "dm": 24.5,
+        "Dw": 7.144,
+        "Z": 6,
+        "heightLimit": 4.450000000000001
+      },
+      "zs": 4.470000000000001,
+      "ztop": 4.14352,
+      "idealCrossSectionRiskLevel": 3.744301187030766,
+      "aboveLimit": false,
+      "limitOverDw": 0.6229003359462487,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.326480000000001
+    },
+    {
+      "size": "6301",
+      "seal": "2rs",
+      "params": {
+        "dm": 24.5,
+        "Dw": 7.144,
+        "Z": 6,
+        "heightLimit": 4.23
+      },
+      "zs": 4.25,
+      "ztop": 4.14352,
+      "idealCrossSectionRiskLevel": 3.744301187030766,
+      "aboveLimit": false,
+      "limitOverDw": 0.5921052631578948,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.10648000000000035
+    },
+    {
+      "size": "6302",
+      "seal": "none",
+      "params": {
+        "dm": 28.5,
+        "Dw": 7.938,
+        "Z": 7,
+        "heightLimit": 1000
+      },
+      "zs": 4.75,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 125.97631645250694,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6302",
+      "seal": "zz",
+      "params": {
+        "dm": 28.5,
+        "Dw": 7.938,
+        "Z": 7,
+        "heightLimit": 4.930000000000001
+      },
+      "zs": 4.95,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 0.6210632401108592,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.3459600000000007
+    },
+    {
+      "size": "6302",
+      "seal": "2rs",
+      "params": {
+        "dm": 28.5,
+        "Dw": 7.938,
+        "Z": 7,
+        "heightLimit": 4.73
+      },
+      "zs": 4.75,
+      "ztop": 4.6040399999999995,
+      "idealCrossSectionRiskLevel": 4.160451122991352,
+      "aboveLimit": false,
+      "limitOverDw": 0.5958679768203579,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.14596000000000053
+    },
+    {
+      "size": "6303",
+      "seal": "none",
+      "params": {
+        "dm": 32,
+        "Dw": 8.731,
+        "Z": 7,
+        "heightLimit": 1000
+      },
+      "zs": 5.25,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 114.53441759248655,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6303",
+      "seal": "zz",
+      "params": {
+        "dm": 32,
+        "Dw": 8.731,
+        "Z": 7,
+        "heightLimit": 5.430000000000001
+      },
+      "zs": 5.45,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 0.621921887527202,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.38602000000000025
+    },
+    {
+      "size": "6303",
+      "seal": "2rs",
+      "params": {
+        "dm": 32,
+        "Dw": 8.731,
+        "Z": 7,
+        "heightLimit": 5.23
+      },
+      "zs": 5.25,
+      "ztop": 5.06398,
+      "idealCrossSectionRiskLevel": 4.5760769406446835,
+      "aboveLimit": false,
+      "limitOverDw": 0.5990150040087047,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.18602000000000007
+    },
+    {
+      "size": "6304",
+      "seal": "none",
+      "params": {
+        "dm": 36,
+        "Dw": 9.525,
+        "Z": 7,
+        "heightLimit": 1000
+      },
+      "zs": 5.75,
+      "ztop": 5.5245,
+      "idealCrossSectionRiskLevel": 4.99222687660527,
+      "aboveLimit": false,
+      "limitOverDw": 104.98687664041995,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6304",
+      "seal": "zz",
+      "params": {
+        "dm": 36,
+        "Dw": 9.525,
+        "Z": 7,
+        "heightLimit": 5.930000000000001
+      },
+      "zs": 5.95,
+      "ztop": 5.5245,
+      "idealCrossSectionRiskLevel": 4.99222687660527,
+      "aboveLimit": false,
+      "limitOverDw": 0.6225721784776903,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.42550000000000043
+    },
+    {
+      "size": "6304",
+      "seal": "2rs",
+      "params": {
+        "dm": 36,
+        "Dw": 9.525,
+        "Z": 7,
+        "heightLimit": 5.73
+      },
+      "zs": 5.75,
+      "ztop": 5.5245,
+      "idealCrossSectionRiskLevel": 4.99222687660527,
+      "aboveLimit": false,
+      "limitOverDw": 0.6015748031496063,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.22550000000000026
+    },
+    {
+      "size": "6305",
+      "seal": "none",
+      "params": {
+        "dm": 43.5,
+        "Dw": 11.113,
+        "Z": 7,
+        "heightLimit": 1000
+      },
+      "zs": 6.65,
+      "ztop": 6.445539999999999,
+      "idealCrossSectionRiskLevel": 5.824526748526441,
+      "aboveLimit": false,
+      "limitOverDw": 89.98470260055791,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6305",
+      "seal": "zz",
+      "params": {
+        "dm": 43.5,
+        "Dw": 11.113,
+        "Z": 7,
+        "heightLimit": 6.830000000000001
+      },
+      "zs": 6.8500000000000005,
+      "ztop": 6.445539999999999,
+      "idealCrossSectionRiskLevel": 5.824526748526441,
+      "aboveLimit": false,
+      "limitOverDw": 0.6145955187618106,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.40446000000000115
+    },
+    {
+      "size": "6305",
+      "seal": "2rs",
+      "params": {
+        "dm": 43.5,
+        "Dw": 11.113,
+        "Z": 7,
+        "heightLimit": 6.630000000000001
+      },
+      "zs": 6.65,
+      "ztop": 6.445539999999999,
+      "idealCrossSectionRiskLevel": 5.824526748526441,
+      "aboveLimit": false,
+      "limitOverDw": 0.596598578241699,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.20446000000000097
+    },
+    {
+      "size": "6306",
+      "seal": "none",
+      "params": {
+        "dm": 51,
+        "Dw": 12.7,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "zs": 7.6499999999999995,
+      "ztop": 7.365999999999999,
+      "idealCrossSectionRiskLevel": 6.656302502140359,
+      "aboveLimit": false,
+      "limitOverDw": 78.74015748031496,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6306",
+      "seal": "zz",
+      "params": {
+        "dm": 51,
+        "Dw": 12.7,
+        "Z": 8,
+        "heightLimit": 7.83
+      },
+      "zs": 7.85,
+      "ztop": 7.365999999999999,
+      "idealCrossSectionRiskLevel": 6.656302502140359,
+      "aboveLimit": false,
+      "limitOverDw": 0.6165354330708662,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.4840000000000009
+    },
+    {
+      "size": "6306",
+      "seal": "2rs",
+      "params": {
+        "dm": 51,
+        "Dw": 12.7,
+        "Z": 8,
+        "heightLimit": 7.63
+      },
+      "zs": 7.6499999999999995,
+      "ztop": 7.365999999999999,
+      "idealCrossSectionRiskLevel": 6.656302502140359,
+      "aboveLimit": false,
+      "limitOverDw": 0.6007874015748031,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.2840000000000007
+    },
+    {
+      "size": "6307",
+      "seal": "none",
+      "params": {
+        "dm": 57.5,
+        "Dw": 13.494,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "zs": 8.65,
+      "ztop": 7.8265199999999995,
+      "idealCrossSectionRiskLevel": 7.072452438100946,
+      "aboveLimit": false,
+      "limitOverDw": 74.1070105231955,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6307",
+      "seal": "zz",
+      "params": {
+        "dm": 57.5,
+        "Dw": 13.494,
+        "Z": 8,
+        "heightLimit": 8.83
+      },
+      "zs": 8.85,
+      "ztop": 7.8265199999999995,
+      "idealCrossSectionRiskLevel": 7.072452438100946,
+      "aboveLimit": false,
+      "limitOverDw": 0.6543649029198162,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.0234800000000002
+    },
+    {
+      "size": "6307",
+      "seal": "2rs",
+      "params": {
+        "dm": 57.5,
+        "Dw": 13.494,
+        "Z": 8,
+        "heightLimit": 8.63
+      },
+      "zs": 8.65,
+      "ztop": 7.8265199999999995,
+      "idealCrossSectionRiskLevel": 7.072452438100946,
+      "aboveLimit": false,
+      "limitOverDw": 0.6395435008151772,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 0.8234800000000009
+    },
+    {
+      "size": "6308",
+      "seal": "none",
+      "params": {
+        "dm": 65,
+        "Dw": 14.288,
+        "Z": 9,
+        "heightLimit": 1000
+      },
+      "zs": 9.65,
+      "ztop": 8.28704,
+      "idealCrossSectionRiskLevel": 7.488602374061532,
+      "aboveLimit": false,
+      "limitOverDw": 69.98880179171333,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6308",
+      "seal": "zz",
+      "params": {
+        "dm": 65,
+        "Dw": 14.288,
+        "Z": 9,
+        "heightLimit": 9.83
+      },
+      "zs": 9.85,
+      "ztop": 8.28704,
+      "idealCrossSectionRiskLevel": 7.488602374061532,
+      "aboveLimit": false,
+      "limitOverDw": 0.687989921612542,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.5629600000000003
+    },
+    {
+      "size": "6308",
+      "seal": "2rs",
+      "params": {
+        "dm": 65,
+        "Dw": 14.288,
+        "Z": 9,
+        "heightLimit": 9.63
+      },
+      "zs": 9.65,
+      "ztop": 8.28704,
+      "idealCrossSectionRiskLevel": 7.488602374061532,
+      "aboveLimit": false,
+      "limitOverDw": 0.6739921612541994,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.362960000000001
+    },
+    {
+      "size": "6309",
+      "seal": "none",
+      "params": {
+        "dm": 72.5,
+        "Dw": 15.875,
+        "Z": 9,
+        "heightLimit": 1000
+      },
+      "zs": 10.65,
+      "ztop": 9.2075,
+      "idealCrossSectionRiskLevel": 8.320378127675449,
+      "aboveLimit": false,
+      "limitOverDw": 62.99212598425197,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6309",
+      "seal": "zz",
+      "params": {
+        "dm": 72.5,
+        "Dw": 15.875,
+        "Z": 9,
+        "heightLimit": 10.83
+      },
+      "zs": 10.85,
+      "ztop": 9.2075,
+      "idealCrossSectionRiskLevel": 8.320378127675449,
+      "aboveLimit": false,
+      "limitOverDw": 0.6822047244094488,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.6425
+    },
+    {
+      "size": "6309",
+      "seal": "2rs",
+      "params": {
+        "dm": 72.5,
+        "Dw": 15.875,
+        "Z": 9,
+        "heightLimit": 10.63
+      },
+      "zs": 10.65,
+      "ztop": 9.2075,
+      "idealCrossSectionRiskLevel": 8.320378127675449,
+      "aboveLimit": false,
+      "limitOverDw": 0.6696062992125985,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.4425000000000008
+    },
+    {
+      "size": "6310",
+      "seal": "none",
+      "params": {
+        "dm": 80,
+        "Dw": 17.463,
+        "Z": 9,
+        "heightLimit": 1000
+      },
+      "zs": 11.65,
+      "ztop": 10.12854,
+      "idealCrossSectionRiskLevel": 9.152677999596623,
+      "aboveLimit": false,
+      "limitOverDw": 57.263929450838916,
+      "topOverDw": 0.58,
+      "upperFaceMargin": null
+    },
+    {
+      "size": "6310",
+      "seal": "zz",
+      "params": {
+        "dm": 80,
+        "Dw": 17.463,
+        "Z": 9,
+        "heightLimit": 11.83
+      },
+      "zs": 11.85,
+      "ztop": 10.12854,
+      "idealCrossSectionRiskLevel": 9.152677999596623,
+      "aboveLimit": false,
+      "limitOverDw": 0.6774322854034244,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.7214600000000004
+    },
+    {
+      "size": "6310",
+      "seal": "2rs",
+      "params": {
+        "dm": 80,
+        "Dw": 17.463,
+        "Z": 9,
+        "heightLimit": 11.63
+      },
+      "zs": 11.65,
+      "ztop": 10.12854,
+      "idealCrossSectionRiskLevel": 9.152677999596623,
+      "aboveLimit": false,
+      "limitOverDw": 0.6659794995132566,
+      "topOverDw": 0.58,
+      "upperFaceMargin": 1.5214600000000011
+    }
+  ]
+}
