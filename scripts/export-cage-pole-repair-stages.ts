@@ -29,11 +29,12 @@ try {
   t.geometry.dispose(); if (!raw) throw new Error("Нет сырой сетки");
   try {
     save("raw", raw);
-    const baseline = productionRepair(raw), plain = studyRepair(raw), observed = studyRepair(raw, WELD_EPS, undefined, 0, undefined, (s, g, sourceTriangles) => {
+    const baseline = productionRepair(raw), plain = studyRepair(raw), observed = studyRepair(raw, WELD_EPS, undefined, 0, undefined, (s, g, sourceTriangles, parentTriangles) => {
       save(s, g);
-      if (s === "initial-weld") {
-        if (!sourceTriangles || sourceTriangles.length !== (g.getIndex()?.count ?? 0)/3) throw new Error("Нет карты исходных треугольников");
-        fs.writeFileSync(path.join(out, "initial-weld-source-faces.json"), JSON.stringify(sourceTriangles), { flag: "wx" });
+      const map = s === "edge-split" ? parentTriangles : sourceTriangles;
+      if (["initial-weld", "short-edge-collapse", "remove-weld-twins", "edge-split"].includes(s)) {
+        if (!map || map.length !== (g.getIndex()?.count ?? 0)/3) throw new Error("Нет карты исходных треугольников");
+        fs.writeFileSync(path.join(out, `${s}-${s === "edge-split" ? "parent" : "source"}-faces.json`), JSON.stringify(map), { flag: "wx" });
       }
     });
     try {
@@ -44,6 +45,7 @@ try {
     } finally { for (const g of [baseline, plain, observed]) if (g !== raw) g.dispose(); }
   } finally { raw.dispose(); }
   const sourceMap = fs.readFileSync(path.join(out, "initial-weld-source-faces.json"));
-  fs.writeFileSync(path.join(out, "manifest.json"), JSON.stringify({ params: p, stages, initialWeldSourceMap: { file: "initial-weld-source-faces.json", sha256: createHash("sha256").update(sourceMap).digest("hex") }, limitations: "Float32 snapshots from study repair copy; not internal double precision or production change." }, null, 2));
+  const ancestryMaps = ["short-edge-collapse-source-faces.json", "remove-weld-twins-source-faces.json", "edge-split-parent-faces.json"].map(file => ({ file, sha256: createHash("sha256").update(fs.readFileSync(path.join(out, file))).digest("hex") }));
+  fs.writeFileSync(path.join(out, "manifest.json"), JSON.stringify({ params: p, stages, initialWeldSourceMap: { file: "initial-weld-source-faces.json", sha256: createHash("sha256").update(sourceMap).digest("hex") }, ancestryMaps, limitations: "Float32 snapshots from study repair copy; not internal double precision or production change." }, null, 2));
   console.log(out);
 } finally { material.dispose(); }

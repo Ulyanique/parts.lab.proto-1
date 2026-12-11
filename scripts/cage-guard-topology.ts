@@ -80,7 +80,7 @@ export interface GuardRejectionEvent {
 }
 export type GuardObserver = (event: GuardRejectionEvent) => void;
 // Отдельные Float32-снимки для изучения копии ремонта; observer вызывается синхронно.
-export type RepairStageObserver = (stage: string, geometry: THREE.BufferGeometry, sourceTriangles?: readonly number[]) => void;
+export type RepairStageObserver = (stage: string, geometry: THREE.BufferGeometry, sourceTriangles?: readonly number[], parentTriangles?: readonly number[]) => void;
 
 function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver, observeStage?: RepairStageObserver): Welded {
   const pos = geo.getAttribute("position");
@@ -432,61 +432,69 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?
     return o;
   };
 
+  // Параллельная карта только для исследовательского наблюдателя: каждая
+  // выданная грань ссылается на треугольник после удаления двойников.
+  const splitParents: number[] | undefined = observeStage ? [] : undefined;
   for (let t = 0; t < T; t++) {
-    const v = [tris[3 * t], tris[3 * t + 1], tris[3 * t + 2]];
-    const splits: { v: number; t: number }[][] = [[], [], []];
-    let any = false;
-    for (let k = 0; k < 3; k++) {
-      const a = v[k], b = v[(k + 1) % 3];
-      if (edges.has(b * W + a)) continue; // ребро общее с соседом — делить не нужно
-      const s = onEdge(a, b);
-      if (s.length) { splits[k] = s; any = true; }
-    }
-    if (!any) {
-      outIdx.push(emit(v[0], corners[3 * t]), emit(v[1], corners[3 * t + 1]), emit(v[2], corners[3 * t + 2]));
-      continue;
-    }
-    const nSplit = (splits[0].length ? 1 : 0) + (splits[1].length ? 1 : 0) + (splits[2].length ? 1 : 0);
-    if (nSplit === 1) {
-      // Точки только на одном ребре: веер из противоположного угла — минимум
-      // треугольников. Годится, если на диагоналях нет других вершин.
-      const k = splits.findIndex((s) => s.length);
-      const c = v[(k + 2) % 3];
-      if (splits[k].every((s) => onEdge(c, s.v).length === 0)) {
-        const co = emit(c, corners[3 * t + ((k + 2) % 3)]);
-        const seq: number[] = [emit(v[k], corners[3 * t + k])];
-        for (const q of splits[k]) seq.push(emitSplit(t, k, q));
-        seq.push(emit(v[(k + 1) % 3], corners[3 * t + ((k + 1) % 3)]));
-        for (let i = 0; i + 1 < seq.length; i++) outIdx.push(co, seq[i], seq[i + 1]);
+    const before = outIdx.length;
+    try {
+      const v = [tris[3 * t], tris[3 * t + 1], tris[3 * t + 2]];
+      const splits: { v: number; t: number }[][] = [[], [], []];
+      let any = false;
+      for (let k = 0; k < 3; k++) {
+        const a = v[k], b = v[(k + 1) % 3];
+        if (edges.has(b * W + a)) continue; // ребро общее с соседом — делить не нужно
+        const s = onEdge(a, b);
+        if (s.length) { splits[k] = s; any = true; }
+      }
+      if (!any) {
+        outIdx.push(emit(v[0], corners[3 * t]), emit(v[1], corners[3 * t + 1]), emit(v[2], corners[3 * t + 2]));
         continue;
       }
-    }
-    // Иначе — веер из центра многоугольника: новые рёбра ведут только к новой
-    // вершине, поэтому не могут совпасть с существующими рёбрами сетки.
-    const ring: number[] = [];
-    let cx = 0, cy = 0, cz = 0, cnx = 0, cny = 0, cnz = 0;
-    for (let k = 0; k < 3; k++) {
-      const ja = rep[v[k]];
-      const ia = corners[3 * t + k];
-      ring.push(emit(v[k], ia));
-      cx += X[ja]; cy += Y[ja]; cz += Z[ja];
-      if (nor) { cnx += nor.getX(ia); cny += nor.getY(ia); cnz += nor.getZ(ia); }
-      for (const q of splits[k]) {
-        const o = emitSplit(t, k, q);
-        ring.push(o);
-        cx += outPos[3 * o]; cy += outPos[3 * o + 1]; cz += outPos[3 * o + 2];
-        cnx += outNor[3 * o]; cny += outNor[3 * o + 1]; cnz += outNor[3 * o + 2];
+      const nSplit = (splits[0].length ? 1 : 0) + (splits[1].length ? 1 : 0) + (splits[2].length ? 1 : 0);
+      if (nSplit === 1) {
+        // Точки только на одном ребре: веер из противоположного угла — минимум
+        // треугольников. Годится, если на диагоналях нет других вершин.
+        const k = splits.findIndex((s) => s.length);
+        const c = v[(k + 2) % 3];
+        if (splits[k].every((s) => onEdge(c, s.v).length === 0)) {
+          const co = emit(c, corners[3 * t + ((k + 2) % 3)]);
+          const seq: number[] = [emit(v[k], corners[3 * t + k])];
+          for (const q of splits[k]) seq.push(emitSplit(t, k, q));
+          seq.push(emit(v[(k + 1) % 3], corners[3 * t + ((k + 1) % 3)]));
+          for (let i = 0; i + 1 < seq.length; i++) outIdx.push(co, seq[i], seq[i + 1]);
+          continue;
+        }
       }
+      // Иначе — веер из центра многоугольника: новые рёбра ведут только к новой
+      // вершине, поэтому не могут совпасть с существующими рёбрами сетки.
+      const ring: number[] = [];
+      let cx = 0, cy = 0, cz = 0, cnx = 0, cny = 0, cnz = 0;
+      for (let k = 0; k < 3; k++) {
+        const ja = rep[v[k]];
+        const ia = corners[3 * t + k];
+        ring.push(emit(v[k], ia));
+        cx += X[ja]; cy += Y[ja]; cz += Z[ja];
+        if (nor) { cnx += nor.getX(ia); cny += nor.getY(ia); cnz += nor.getZ(ia); }
+        for (const q of splits[k]) {
+          const o = emitSplit(t, k, q);
+          ring.push(o);
+          cx += outPos[3 * o]; cy += outPos[3 * o + 1]; cz += outPos[3 * o + 2];
+          cnx += outNor[3 * o]; cny += outNor[3 * o + 1]; cnz += outNor[3 * o + 2];
+        }
+      }
+      const m = ring.length;
+      const co = emitCenter(cx / m, cy / m, cz / m, cnx, cny, cnz);
+      for (let i = 0; i < m; i++) outIdx.push(co, ring[i], ring[(i + 1) % m]);
+    } finally {
+      if (splitParents) for (let i = before; i < outIdx.length; i += 3) splitParents.push(t);
     }
-    const m = ring.length;
-    const co = emitCenter(cx / m, cy / m, cz / m, cnx, cny, cnz);
-    for (let i = 0; i < m; i++) outIdx.push(co, ring[i], ring[(i + 1) % m]);
   }
 
   const snapshotOut = (stage: string) => {
     if (!observeStage) return;
     const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(outPos, 3)); g.setIndex(outIdx);
-    try { observeStage(stage, g); } finally { g.dispose(); }
+    try { observeStage(stage, g, undefined, stage === "edge-split" ? splitParents?.slice() : undefined); } finally { g.dispose(); }
   };
   snapshotOut("edge-split");
 
