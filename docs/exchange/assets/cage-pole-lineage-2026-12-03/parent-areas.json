@@ -1,0 +1,39 @@
+{
+  "verified_pairs": 2,
+  "pairs": [
+    {
+      "child_faces": [
+        3050,
+        3059
+      ],
+      "parent_faces": [
+        2979,
+        2988
+      ],
+      "parent_shared_vertices": 0
+    },
+    {
+      "child_faces": [
+        3145,
+        3149
+      ],
+      "parent_faces": [
+        3074,
+        3077
+      ],
+      "parent_shared_vertices": 2
+    }
+  ],
+  "initial_shared_edge_check": {
+    "child_faces": [
+      3145,
+      3149
+    ],
+    "initial_parent_faces": [
+      3190,
+      3193
+    ],
+    "proved": "coplanar nondegenerate triangles lie strictly on opposite sides of their common edge"
+  },
+  "limitations": "Strict-interior-vertex proof for these parents only, not a universal overlap test or a solid-volume test."
+}

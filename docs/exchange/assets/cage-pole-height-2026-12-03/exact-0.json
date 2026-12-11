@@ -1,0 +1,21 @@
+{
+  "candidate_pairs": 73572,
+  "classification_counts": {
+    "disjoint": 73572
+  },
+  "exact_contact_pairs": 0,
+  "exact_only": 0,
+  "faces": 16602,
+  "fcl_only": 0,
+  "fcl_pair_count": 0,
+  "limitations": "Closed triangles, exact Float32 STL coordinates and exact AABB; excludes pairs sharing a vertex; no volumetric conclusion, tolerance or full-manifold certificate.",
+  "pairs": [],
+  "raw_comparison": {
+    "identical_coordinate_faces_present_in_raw": 0,
+    "involved_distinct_faces": 0,
+    "missing_repaired_face_ids": [],
+    "note": "Identical coordinate triples occur in raw STL; orientation, original face identity and internal CSG precision are not inferred.",
+    "raw_stl_sha256": "e5633a88144c97bc3f6c71deb45534cbf5e08aa66eb4a19964e19023fa490f6e"
+  },
+  "stl_sha256": "5786c508f09130a7f111cd4137c7967d21c28ee2755a7c5263d12ef084203a67"
+}

@@ -33,4 +33,10 @@ describe("адрес страницы", () => {
     expect(s.partId).toBe("iso4017");
     expect(s.store.iso4017).toEqual({ size: "M8", length: 40 });
   });
+  it("внутренние параметры не раскрываются в URL и не считываются из него", () => {
+    const def = registry.brg_cage;
+    expect(buildHash(def, { ...defaultParams(def), heightLimit: 1 })).toBe("#brg_cage");
+    expect(readUrl("#brg_cage?heightLimit=1&Z=10", registry, "iso4017").store.brg_cage).toEqual({ Z: 10 });
+  });
+
 });

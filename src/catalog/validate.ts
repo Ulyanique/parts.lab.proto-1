@@ -90,6 +90,8 @@ function checkPart(def: PartDef, reg: Registry): string[] {
       if (ids.has(p.id)) out.push(`params.${p.id}: дубликат`);
       ids.add(p.id);
       if (!p.label) out.push(`params.${p.id}: не задан label`);
+      if (p.hidden !== undefined && typeof p.hidden !== "boolean") out.push(`params.${p.id}: hidden должен быть boolean`);
+      if (p.hidden && p.default === undefined) out.push(`params.${p.id}: скрытому параметру нужен default`);
       if (!PARAM_TYPES.has(p.type)) out.push(`params.${p.id}: неизвестный тип «${p.type}»`);
       if (p.type === "table" && !def.table) out.push(`params.${p.id}: тип table, но у детали нет table`);
       if ((p.type === "choice" || p.type === "select") && (!p.options || !p.options.length)) out.push(`params.${p.id}: нужны options`);

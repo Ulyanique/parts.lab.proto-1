@@ -1,0 +1,119 @@
+{
+  "limitations": "Deleted exact zero-area triangles; remaining surfaces only, no claims about removed contacts, solid volumes or unquantized internal representation.",
+  "face_mapping": "Remaining records preserve source order. Output face k is the kth source index not listed as removed.",
+  "stages": [
+    {
+      "stage": "raw",
+      "filename": "raw-nondegenerate.stl",
+      "source_sha256": "b43df39fe66398acc49a1c69f50e4400a7646fe5645d032f31a9c52754e622cd",
+      "filtered_sha256": "538f88950296f2be2a3365b109ac2d66e1cf41301739282ca8e3b1b837e8d7bd",
+      "source_faces": 16602,
+      "filtered_faces": 16586,
+      "removed_zero_area_face_indices": [
+        852,
+        873,
+        1880,
+        1895,
+        2620,
+        2635,
+        3642,
+        3664,
+        7051,
+        7211,
+        9197,
+        9308,
+        13138,
+        13299,
+        14986,
+        15098
+      ]
+    },
+    {
+      "stage": "initial-weld",
+      "filename": "initial-weld-nondegenerate.stl",
+      "source_sha256": "815c2b5d6209119e94c9b5cb7ac698d7b8b36ba11e8f8606ee8c3013b0551bd5",
+      "filtered_sha256": "815c2b5d6209119e94c9b5cb7ac698d7b8b36ba11e8f8606ee8c3013b0551bd5",
+      "source_faces": 15311,
+      "filtered_faces": 15311,
+      "removed_zero_area_face_indices": []
+    },
+    {
+      "stage": "short-edge-collapse",
+      "filename": "short-edge-collapse-nondegenerate.stl",
+      "source_sha256": "4c2762fe7bc1bbbdf4d4df2ec3be36e3740cd0958b2d8c8c8b6b4867b390cf7c",
+      "filtered_sha256": "4c2762fe7bc1bbbdf4d4df2ec3be36e3740cd0958b2d8c8c8b6b4867b390cf7c",
+      "source_faces": 15022,
+      "filtered_faces": 15022,
+      "removed_zero_area_face_indices": []
+    },
+    {
+      "stage": "remove-weld-twins",
+      "filename": "remove-weld-twins-nondegenerate.stl",
+      "source_sha256": "4c2762fe7bc1bbbdf4d4df2ec3be36e3740cd0958b2d8c8c8b6b4867b390cf7c",
+      "filtered_sha256": "4c2762fe7bc1bbbdf4d4df2ec3be36e3740cd0958b2d8c8c8b6b4867b390cf7c",
+      "source_faces": 15022,
+      "filtered_faces": 15022,
+      "removed_zero_area_face_indices": []
+    },
+    {
+      "stage": "edge-split",
+      "filename": "edge-split-nondegenerate.stl",
+      "source_sha256": "4dcdda216b643934e365c73775cbbce12ccc230dc918dabdffc85ae6fb2194bd",
+      "filtered_sha256": "bd0fa44bc4a83bd791d7b92162c6d2d3ba8dead3e56327536c28f4cd8d70e6e2",
+      "source_faces": 15113,
+      "filtered_faces": 15111,
+      "removed_zero_area_face_indices": [
+        420,
+        421
+      ]
+    },
+    {
+      "stage": "fill-gaps-1",
+      "filename": "fill-gaps-1-nondegenerate.stl",
+      "source_sha256": "f85550ae4426bbd9b7b19a284638202a70ff321d8fa6bc50a3c0a6c2ce9ac10a",
+      "filtered_sha256": "0655ff8c27f54164506de9b3d16a9e7cb789e3b18de2494cf85d7496b341a1bf",
+      "source_faces": 15116,
+      "filtered_faces": 15114,
+      "removed_zero_area_face_indices": [
+        420,
+        421
+      ]
+    },
+    {
+      "stage": "cleanup",
+      "filename": "cleanup-nondegenerate.stl",
+      "source_sha256": "0655ff8c27f54164506de9b3d16a9e7cb789e3b18de2494cf85d7496b341a1bf",
+      "filtered_sha256": "0655ff8c27f54164506de9b3d16a9e7cb789e3b18de2494cf85d7496b341a1bf",
+      "source_faces": 15114,
+      "filtered_faces": 15114,
+      "removed_zero_area_face_indices": []
+    },
+    {
+      "stage": "fill-gaps-2",
+      "filename": "fill-gaps-2-nondegenerate.stl",
+      "source_sha256": "0655ff8c27f54164506de9b3d16a9e7cb789e3b18de2494cf85d7496b341a1bf",
+      "filtered_sha256": "0655ff8c27f54164506de9b3d16a9e7cb789e3b18de2494cf85d7496b341a1bf",
+      "source_faces": 15114,
+      "filtered_faces": 15114,
+      "removed_zero_area_face_indices": []
+    },
+    {
+      "stage": "close-cracks",
+      "filename": "close-cracks-nondegenerate.stl",
+      "source_sha256": "b5fe26f236bdd37835b87662c983bd37061da7bea2b9349177cae1a662b29a56",
+      "filtered_sha256": "b5fe26f236bdd37835b87662c983bd37061da7bea2b9349177cae1a662b29a56",
+      "source_faces": 15111,
+      "filtered_faces": 15111,
+      "removed_zero_area_face_indices": []
+    },
+    {
+      "stage": "final",
+      "filename": "final-nondegenerate.stl",
+      "source_sha256": "b5fe26f236bdd37835b87662c983bd37061da7bea2b9349177cae1a662b29a56",
+      "filtered_sha256": "b5fe26f236bdd37835b87662c983bd37061da7bea2b9349177cae1a662b29a56",
+      "source_faces": 15111,
+      "filtered_faces": 15111,
+      "removed_zero_area_face_indices": []
+    }
+  ]
+}

@@ -25,7 +25,7 @@ export default function Sidebar({ current, onSelect }: { current: string; onSele
           <span className="mono text-[10px] text-faint">v{pkg.version}</span>
         </div>
         <p className="mt-1 text-[11px] text-dim leading-snug">Параметрический генератор · ISO / DIN / ГОСТ</p>
-        <input className="field mt-4" placeholder="Поиск: 4017, DIN 912, подшипник…" value={q} onChange={(e) => setQ(e.target.value)} />
+        <input className="field mt-4" aria-label="Поиск в каталоге" placeholder="Поиск: 4017, DIN 912, подшипник…" value={q} onChange={(e) => setQ(e.target.value)} />
       </div>
       <nav className="flex-1 overflow-y-auto py-2">
         {groups.map((g) => (

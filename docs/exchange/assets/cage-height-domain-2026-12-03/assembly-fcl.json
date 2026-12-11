@@ -1,0 +1,157 @@
+{
+  "controls": "overlap and separation detected; containment intentionally not detected",
+  "results": [
+    {
+      "name": "6300-2rs-original",
+      "form": "hybrid",
+      "surface_contacts": [],
+      "surface_distances": [
+        {
+          "body": "Кольцо внутреннее",
+          "surface_distance_mm": 0.3570075697159722
+        },
+        {
+          "body": "Кольцо наружное",
+          "surface_distance_mm": 0.13548393373370898
+        },
+        {
+          "body": "Шарик 1",
+          "surface_distance_mm": 0.26929323204473793
+        },
+        {
+          "body": "Шарик 2",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 3",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 4",
+          "surface_distance_mm": 0.26929323204473793
+        },
+        {
+          "body": "Шарик 5",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 6",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Уплотнение верхнее",
+          "surface_distance_mm": 0.019999980926513672
+        },
+        {
+          "body": "Уплотнение нижнее",
+          "surface_distance_mm": 1.6468000411987305
+        }
+      ],
+      "in_project_contacts": []
+    },
+    {
+      "name": "6300-2rs-0.53",
+      "form": "hybrid",
+      "surface_contacts": [],
+      "surface_distances": [
+        {
+          "body": "Кольцо внутреннее",
+          "surface_distance_mm": 0.3570075697159722
+        },
+        {
+          "body": "Кольцо наружное",
+          "surface_distance_mm": 0.13548393373370893
+        },
+        {
+          "body": "Шарик 1",
+          "surface_distance_mm": 0.26929323204473793
+        },
+        {
+          "body": "Шарик 2",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 3",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 4",
+          "surface_distance_mm": 0.26929323204473793
+        },
+        {
+          "body": "Шарик 5",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 6",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Уплотнение верхнее",
+          "surface_distance_mm": 0.003679990768432617
+        },
+        {
+          "body": "Уплотнение нижнее",
+          "surface_distance_mm": 1.646799802780151
+        }
+      ],
+      "in_project_contacts": []
+    },
+    {
+      "name": "6300-2rs-0.54",
+      "form": "hybrid",
+      "surface_contacts": [
+        "Уплотнение верхнее"
+      ],
+      "surface_distances": [
+        {
+          "body": "Кольцо внутреннее",
+          "surface_distance_mm": 0.3570075697159722
+        },
+        {
+          "body": "Кольцо наружное",
+          "surface_distance_mm": 0.13548393373370893
+        },
+        {
+          "body": "Шарик 1",
+          "surface_distance_mm": 0.26929323204473793
+        },
+        {
+          "body": "Шарик 2",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 3",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 4",
+          "surface_distance_mm": 0.26929323204473793
+        },
+        {
+          "body": "Шарик 5",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 6",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Уплотнение верхнее",
+          "surface_distance_mm": 0.0
+        },
+        {
+          "body": "Уплотнение нижнее",
+          "surface_distance_mm": 1.6468000411987305
+        }
+      ],
+      "in_project_contacts": [
+        {
+          "first": "Сепаратор",
+          "second": "Уплотнение верхнее",
+          "kind": "surface"
+        }
+      ]
+    }
+  ]
+}

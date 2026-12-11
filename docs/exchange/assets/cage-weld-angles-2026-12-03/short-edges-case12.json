@@ -1,0 +1,191 @@
+{
+  "params": {
+    "dm": 124.7073,
+    "Dw": 6.24058,
+    "Z": 11,
+    "heightLimit": 3.55067
+  },
+  "results": [
+    {
+      "degrees": 90,
+      "stats": {
+        "proposed": 5,
+        "accepted": 4,
+        "rejectedFlip": 1,
+        "rejectedUndefined": 0,
+        "rejectedAngle": 0,
+        "deletedTriangles": 8
+      },
+      "metrics": {
+        "triangles": 5058,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960679669973954,
+        "topo": {
+          "verts": 2529,
+          "tris": 5058,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 3015.0777924998724
+      },
+      "shortEdgeThreshold": 0.0001,
+      "faces": []
+    },
+    {
+      "degrees": 60,
+      "stats": {
+        "proposed": 5,
+        "accepted": 3,
+        "rejectedFlip": 1,
+        "rejectedUndefined": 0,
+        "rejectedAngle": 1,
+        "deletedTriangles": 6
+      },
+      "metrics": {
+        "triangles": 5060,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960679669973954,
+        "topo": {
+          "verts": 2530,
+          "tris": 5060,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 3015.0777983651737
+      },
+      "shortEdgeThreshold": 0.0001,
+      "faces": []
+    },
+    {
+      "degrees": 30,
+      "stats": {
+        "proposed": 6,
+        "accepted": 1,
+        "rejectedFlip": 3,
+        "rejectedUndefined": 0,
+        "rejectedAngle": 2,
+        "deletedTriangles": 2
+      },
+      "metrics": {
+        "triangles": 5064,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960679669973954,
+        "topo": {
+          "verts": 2530,
+          "tris": 5060,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 4,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 3015.0778015354167
+      },
+      "shortEdgeThreshold": 0.0001,
+      "faces": [
+        {
+          "triangle": 3924,
+          "edges": [
+            0.3401557090187158,
+            0.00008123078791185923,
+            0.34009062017618424
+          ],
+          "area": 0.000008264858964645177,
+          "points": [
+            [
+              -42.350826263427734,
+              -46.831199645996094,
+              2.987053871154785
+            ],
+            [
+              -42.12028503417969,
+              -47.04705810546875,
+              3.113393783569336
+            ],
+            [
+              -42.120357513427734,
+              -47.047054290771484,
+              3.1133573055267334
+            ]
+          ]
+        },
+        {
+          "triangle": 3928,
+          "edges": [
+            0.000064849853515625,
+            0.00010629538806337718,
+            0.00008123078791185923
+          ],
+          "area": 2.630996398503228e-9,
+          "points": [
+            [
+              -42.12028503417969,
+              -47.04705810546875,
+              3.113393783569336
+            ],
+            [
+              -42.12028503417969,
+              -47.047122955322266,
+              3.113393783569336
+            ],
+            [
+              -42.120357513427734,
+              -47.047054290771484,
+              3.1133573055267334
+            ]
+          ]
+        },
+        {
+          "triangle": 3929,
+          "edges": [
+            0.2361969464419479,
+            0.236153902949186,
+            0.000064849853515625
+          ],
+          "area": 0.000005727876334267795,
+          "points": [
+            [
+              -42.12028503417969,
+              -47.04705810546875,
+              3.113393783569336
+            ],
+            [
+              -41.95294952392578,
+              -47.20384979248047,
+              3.169999361038208
+            ],
+            [
+              -42.12028503417969,
+              -47.047122955322266,
+              3.113393783569336
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

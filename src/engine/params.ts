@@ -2,6 +2,12 @@ import { ev } from "./expr";
 import { resolveScope } from "./build";
 import type { ParamDef, PartDef } from "./types";
 
+/** Параметры для внешних форматов, без внутренних параметров компонента. */
+export function publicParams(def: PartDef, params: Record<string, string | number>): Record<string, string | number> {
+  const hidden = new Set(def.params.filter((p) => p.hidden).map((p) => p.id));
+  return Object.fromEntries(Object.entries(params).filter(([key]) => !hidden.has(key)));
+}
+
 export const optValue = (o: any) => (typeof o === "object" && o !== null ? o.v : o);
 export const optLabel = (o: any) => (typeof o === "object" && o !== null ? o.label ?? String(o.v) : String(o));
 

@@ -1,0 +1,7 @@
+{
+  "verified_witness_pairs": 912,
+  "kinds": {
+    "point_contact": 912
+  },
+  "limitations": "Checks witness membership/midpoint and coplanar area via a strictly interior vertex; not completeness, maximality or solid-volume intersection."
+}

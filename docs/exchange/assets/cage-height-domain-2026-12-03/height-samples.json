@@ -1,0 +1,4343 @@
+{
+  "note": "Hybrid research model only; finite height samples, connectivity not mechanical suitability.",
+  "rows": [
+    {
+      "i": 0,
+      "h": "original",
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 9.87207
+      },
+      "ztop": 9.87207,
+      "ztopOverDw": 0.49059541421772407,
+      "metric": {
+        "triangles": 4030,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997522528129416,
+        "topo": {
+          "verts": 2027,
+          "tris": 4030,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 6,
+        "signedVolume": 57832.09804100843
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 0,
+      "h": 0,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 0
+      },
+      "ztop": 9.4676361,
+      "ztopOverDw": 0.47049695293309074,
+      "metric": {
+        "triangles": 3946,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997522528129416,
+        "topo": {
+          "verts": 1985,
+          "tris": 3946,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 6,
+        "signedVolume": 56241.890326724824
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 0,
+      "h": 0.5,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 10.061315
+      },
+      "ztop": 10.061315,
+      "ztopOverDw": 0.5,
+      "metric": {
+        "triangles": 4304,
+        "lowDot": 8,
+        "negativeDot": 0,
+        "minDot": 3.830004627948301e-7,
+        "topo": {
+          "verts": 2164,
+          "tris": 4304,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 6,
+        "signedVolume": 58583.80061912692
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 0,
+      "h": 0.52,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 10.4637676
+      },
+      "ztop": 10.4637676,
+      "ztopOverDw": 0.52,
+      "metric": {
+        "triangles": 4890,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997522528129416,
+        "topo": {
+          "verts": 2457,
+          "tris": 4890,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 6,
+        "signedVolume": 60204.815514687965
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 0,
+      "h": 0.523,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 10.52413549
+      },
+      "ztop": 10.52413549,
+      "ztopOverDw": 0.523,
+      "metric": {
+        "triangles": 5650,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997522528129416,
+        "topo": {
+          "verts": 2837,
+          "tris": 5650,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 6,
+        "signedVolume": 60451.07406582094
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 0,
+      "h": 0.524,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 10.54425812
+      },
+      "ztop": 10.54425812,
+      "ztopOverDw": 0.524,
+      "metric": {
+        "triangles": 5890,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997522528129416,
+        "topo": {
+          "verts": 2933,
+          "tris": 5890,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 60533.47799147221
+      }
+    },
+    {
+      "i": 0,
+      "h": 0.525,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 10.564380750000002
+      },
+      "ztop": 10.564380750000002,
+      "ztopOverDw": 0.525,
+      "metric": {
+        "triangles": 5890,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997522528129416,
+        "topo": {
+          "verts": 2933,
+          "tris": 5890,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 60616.07670783263
+      }
+    },
+    {
+      "i": 0,
+      "h": 0.526,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 10.584503380000001
+      },
+      "ztop": 10.584503380000001,
+      "ztopOverDw": 0.526,
+      "metric": {
+        "triangles": 5890,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997522528129416,
+        "topo": {
+          "verts": 2933,
+          "tris": 5890,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 60698.86431450431
+      }
+    },
+    {
+      "i": 0,
+      "h": 0.53,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 10.6649939
+      },
+      "ztop": 10.6649939,
+      "ztopOverDw": 0.53,
+      "metric": {
+        "triangles": 5992,
+        "lowDot": 4,
+        "negativeDot": 0,
+        "minDot": 0,
+        "topo": {
+          "verts": 2984,
+          "tris": 5992,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 61031.75397310329
+      }
+    },
+    {
+      "i": 0,
+      "h": 0.54,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 10.8662202
+      },
+      "ztop": 10.8662202,
+      "ztopOverDw": 0.54,
+      "metric": {
+        "triangles": 5302,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997522528129416,
+        "topo": {
+          "verts": 2651,
+          "tris": 5302,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 61874.70972191315
+      }
+    },
+    {
+      "i": 0,
+      "h": 0.56,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 11.268672800000001
+      },
+      "ztop": 11.268672800000001,
+      "ztopOverDw": 0.56,
+      "metric": {
+        "triangles": 5302,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997522528129416,
+        "topo": {
+          "verts": 2651,
+          "tris": 5302,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 63574.69744951169
+      }
+    },
+    {
+      "i": 0,
+      "h": 0.58,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 11.6711254
+      },
+      "ztop": 11.6711254,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 5302,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997522528129416,
+        "topo": {
+          "verts": 2651,
+          "tris": 5302,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 65274.68522317601
+      }
+    },
+    {
+      "i": 0,
+      "h": 1000,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 1000
+      },
+      "ztop": 11.6711254,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 5302,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997522528129416,
+        "topo": {
+          "verts": 2651,
+          "tris": 5302,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 65274.68522317601
+      }
+    },
+    {
+      "i": 6,
+      "h": "original",
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 4.48892
+      },
+      "ztop": 4.545800799999999,
+      "ztopOverDw": 0.4710362007079323,
+      "metric": {
+        "triangles": 11292,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 5684,
+          "tris": 11292,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 19,
+        "signedVolume": 4520.340585338464
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 6,
+      "h": 0,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 0
+      },
+      "ztop": 4.545800799999999,
+      "ztopOverDw": 0.4710362007079323,
+      "metric": {
+        "triangles": 11292,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 5684,
+          "tris": 11292,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 19,
+        "signedVolume": 4520.340585338464
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 6,
+      "h": 0.5,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 4.82532
+      },
+      "ztop": 4.82532,
+      "ztopOverDw": 0.5,
+      "metric": {
+        "triangles": 12966,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 6521,
+          "tris": 12966,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 19,
+        "signedVolume": 4754.8277860549115
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 6,
+      "h": 0.52,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 5.0183328
+      },
+      "ztop": 5.0183328,
+      "ztopOverDw": 0.52,
+      "metric": {
+        "triangles": 14504,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 7290,
+          "tris": 14504,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 19,
+        "signedVolume": 4928.328827954938
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 6,
+      "h": 0.523,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 5.0472847199999995
+      },
+      "ztop": 5.0472847199999995,
+      "ztopOverDw": 0.523,
+      "metric": {
+        "triangles": 16926,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 8483,
+          "tris": 16926,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 9,
+        "signedVolume": 4955.440466601861
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 6,
+      "h": 0.524,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 5.05693536
+      },
+      "ztop": 5.05693536,
+      "ztopOverDw": 0.524,
+      "metric": {
+        "triangles": 17566,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 8769,
+          "tris": 17566,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 4964.589366213918
+      }
+    },
+    {
+      "i": 6,
+      "h": 0.525,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 5.066586
+      },
+      "ztop": 5.066586,
+      "ztopOverDw": 0.525,
+      "metric": {
+        "triangles": 17684,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 8804,
+          "tris": 17684,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 4973.805097320258
+      }
+    },
+    {
+      "i": 6,
+      "h": 0.526,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 5.076236639999999
+      },
+      "ztop": 5.076236639999999,
+      "ztopOverDw": 0.526,
+      "metric": {
+        "triangles": 17684,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 8804,
+          "tris": 17684,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 4983.086800726026
+      }
+    },
+    {
+      "i": 6,
+      "h": 0.53,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 5.1148392
+      },
+      "ztop": 5.1148392,
+      "ztopOverDw": 0.53,
+      "metric": {
+        "triangles": 17622,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 8773,
+          "tris": 17622,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 5020.818802803605
+      }
+    },
+    {
+      "i": 6,
+      "h": 0.54,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 5.2113456
+      },
+      "ztop": 5.2113456,
+      "ztopOverDw": 0.54,
+      "metric": {
+        "triangles": 15822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 7911,
+          "tris": 15822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 5118.902037611947
+      }
+    },
+    {
+      "i": 6,
+      "h": 0.56,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 5.4043584000000005
+      },
+      "ztop": 5.4043584000000005,
+      "ztopOverDw": 0.56,
+      "metric": {
+        "triangles": 15704,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 7852,
+          "tris": 15704,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 5319.984016852893
+      }
+    },
+    {
+      "i": 6,
+      "h": 0.58,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 5.5973711999999995
+      },
+      "ztop": 5.5973711999999995,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 15704,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 7852,
+          "tris": 15704,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 5521.06607616388
+      }
+    },
+    {
+      "i": 6,
+      "h": 1000,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 1000
+      },
+      "ztop": 5.5973711999999995,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 15704,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996673374846546,
+        "topo": {
+          "verts": 7852,
+          "tris": 15704,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 5521.06607616388
+      }
+    },
+    {
+      "i": 8,
+      "h": "original",
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 1000
+      },
+      "ztop": 15.6105144,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 18216,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 9108,
+          "tris": 18216,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 19155.64990139469
+      }
+    },
+    {
+      "i": 8,
+      "h": 0,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 0
+      },
+      "ztop": 12.6598996,
+      "ztopOverDw": 0.47037154445083496,
+      "metric": {
+        "triangles": 13122,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 6607,
+          "tris": 13122,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 23,
+        "signedVolume": 8507.08146771725
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 8,
+      "h": 0.5,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 13.45734
+      },
+      "ztop": 13.45734,
+      "ztopOverDw": 0.5,
+      "metric": {
+        "triangles": 14846,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 7469,
+          "tris": 14846,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 23,
+        "signedVolume": 10539.870868139205
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 8,
+      "h": 0.52,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 13.995633600000001
+      },
+      "ztop": 13.995633600000001,
+      "ztopOverDw": 0.52,
+      "metric": {
+        "triangles": 16706,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 8399,
+          "tris": 16706,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 23,
+        "signedVolume": 12219.538207325935
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 8,
+      "h": 0.523,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 14.07637764
+      },
+      "ztop": 14.07637764,
+      "ztopOverDw": 0.523,
+      "metric": {
+        "triangles": 19668,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 9880,
+          "tris": 19668,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 23,
+        "signedVolume": 12500.008091093587
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 8,
+      "h": 0.524,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 14.103292320000001
+      },
+      "ztop": 14.103292320000001,
+      "ztopOverDw": 0.524,
+      "metric": {
+        "triangles": 20514,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 10211,
+          "tris": 20514,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 12596.416353173949
+      }
+    },
+    {
+      "i": 8,
+      "h": 0.525,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 14.130207
+      },
+      "ztop": 14.130207,
+      "ztopOverDw": 0.525,
+      "metric": {
+        "triangles": 20514,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9842210987412798,
+        "topo": {
+          "verts": 10211,
+          "tris": 20514,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 12694.601385557238
+      }
+    },
+    {
+      "i": 8,
+      "h": 0.526,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 14.157121680000001
+      },
+      "ztop": 14.157121680000001,
+      "ztopOverDw": 0.526,
+      "metric": {
+        "triangles": 20514,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 10211,
+          "tris": 20514,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 12794.519043493676
+      }
+    },
+    {
+      "i": 8,
+      "h": 0.53,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 14.264780400000001
+      },
+      "ztop": 14.264780400000001,
+      "ztopOverDw": 0.53,
+      "metric": {
+        "triangles": 20514,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 10211,
+          "tris": 20514,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 13210.095738931452
+      }
+    },
+    {
+      "i": 8,
+      "h": 0.54,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 14.5339272
+      },
+      "ztop": 14.5339272,
+      "ztopOverDw": 0.54,
+      "metric": {
+        "triangles": 18600,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 9300,
+          "tris": 18600,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 14347.568997324342
+      }
+    },
+    {
+      "i": 8,
+      "h": 0.56,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 15.072220800000002
+      },
+      "ztop": 15.072220800000002,
+      "ztopOverDw": 0.56,
+      "metric": {
+        "triangles": 18600,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 9300,
+          "tris": 18600,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 16751.60987854561
+      }
+    },
+    {
+      "i": 8,
+      "h": 0.58,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 15.6105144
+      },
+      "ztop": 15.6105144,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 18216,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 9108,
+          "tris": 18216,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 19155.64990139469
+      }
+    },
+    {
+      "i": 8,
+      "h": 1000,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 1000
+      },
+      "ztop": 15.6105144,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 18216,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967524961447275,
+        "topo": {
+          "verts": 9108,
+          "tris": 18216,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 19155.64990139469
+      }
+    },
+    {
+      "i": 18,
+      "h": "original",
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.18018
+      },
+      "ztop": 9.18018,
+      "ztopOverDw": 0.4990003881038031,
+      "metric": {
+        "triangles": 11678,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 5873,
+          "tris": 11678,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 17,
+        "signedVolume": 17282.181261489666
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 18,
+      "h": 0,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 0
+      },
+      "ztop": 8.6566558,
+      "ztopOverDw": 0.4705435627494273,
+      "metric": {
+        "triangles": 10300,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 5184,
+          "tris": 10300,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 17,
+        "signedVolume": 16288.911062623274
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 18,
+      "h": 0.5,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.19857
+      },
+      "ztop": 9.19857,
+      "ztopOverDw": 0.5,
+      "metric": {
+        "triangles": 11770,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 5919,
+          "tris": 11770,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 17,
+        "signedVolume": 17318.857722513385
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 18,
+      "h": 0.52,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.5665128
+      },
+      "ztop": 9.5665128,
+      "ztopOverDw": 0.52,
+      "metric": {
+        "triangles": 13122,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 6595,
+          "tris": 13122,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 17,
+        "signedVolume": 18090.53453609774
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 18,
+      "h": 0.523,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.62170422
+      },
+      "ztop": 9.62170422,
+      "ztopOverDw": 0.523,
+      "metric": {
+        "triangles": 15300,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 7684,
+          "tris": 15300,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 17,
+        "signedVolume": 18213.01769003012
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 18,
+      "h": 0.524,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.640101360000001
+      },
+      "ztop": 9.640101360000001,
+      "ztopOverDw": 0.524,
+      "metric": {
+        "triangles": 15890,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 7923,
+          "tris": 15890,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 18254.53566118336
+      }
+    },
+    {
+      "i": 18,
+      "h": 0.525,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.6584985
+      },
+      "ztop": 9.6584985,
+      "ztopOverDw": 0.525,
+      "metric": {
+        "triangles": 15922,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 7927,
+          "tris": 15922,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 18296.471923776397
+      }
+    },
+    {
+      "i": 18,
+      "h": 0.526,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.67689564
+      },
+      "ztop": 9.67689564,
+      "ztopOverDw": 0.526,
+      "metric": {
+        "triangles": 15956,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 7944,
+          "tris": 15956,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 18338.816970366202
+      }
+    },
+    {
+      "i": 18,
+      "h": 0.53,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.7504842
+      },
+      "ztop": 9.7504842,
+      "ztopOverDw": 0.53,
+      "metric": {
+        "triangles": 15922,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 7927,
+          "tris": 15922,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 18511.950721627443
+      }
+    },
+    {
+      "i": 18,
+      "h": 0.54,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.934455600000001
+      },
+      "ztop": 9.934455600000001,
+      "ztopOverDw": 0.54,
+      "metric": {
+        "triangles": 14256,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 7128,
+          "tris": 14256,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 18968.043043063353
+      }
+    },
+    {
+      "i": 18,
+      "h": 0.56,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 10.302398400000001
+      },
+      "ztop": 10.302398400000001,
+      "ztopOverDw": 0.56,
+      "metric": {
+        "triangles": 14256,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 7128,
+          "tris": 14256,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 19910.700525389257
+      }
+    },
+    {
+      "i": 18,
+      "h": 0.58,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 10.6703412
+      },
+      "ztop": 10.6703412,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 14256,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 7128,
+          "tris": 14256,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 20853.357963968698
+      }
+    },
+    {
+      "i": 18,
+      "h": 1000,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 1000
+      },
+      "ztop": 10.6703412,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 14256,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964012914737915,
+        "topo": {
+          "verts": 7128,
+          "tris": 14256,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 20853.357963968698
+      }
+    },
+    {
+      "i": 21,
+      "h": "original",
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.21234
+      },
+      "ztop": 2.3120976,
+      "ztopOverDw": 0.47204161630679775,
+      "metric": {
+        "triangles": 5694,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960353955867971,
+        "topo": {
+          "verts": 2865,
+          "tris": 5694,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 9,
+        "signedVolume": 79.28283367268658
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 21,
+      "h": 0,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 0
+      },
+      "ztop": 2.3120976,
+      "ztopOverDw": 0.47204161630679775,
+      "metric": {
+        "triangles": 5694,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960353955867971,
+        "topo": {
+          "verts": 2865,
+          "tris": 5694,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 9,
+        "signedVolume": 79.28283367268658
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 21,
+      "h": 0.5,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.44904
+      },
+      "ztop": 2.44904,
+      "ztopOverDw": 0.5,
+      "metric": {
+        "triangles": 6438,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960353955867971,
+        "topo": {
+          "verts": 3237,
+          "tris": 6438,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 9,
+        "signedVolume": 86.04801435127757
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 21,
+      "h": 0.52,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.5470016
+      },
+      "ztop": 2.5470016,
+      "ztopOverDw": 0.52,
+      "metric": {
+        "triangles": 7300,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960353955867971,
+        "topo": {
+          "verts": 3668,
+          "tris": 7300,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 9,
+        "signedVolume": 91.59350455988107
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 21,
+      "h": 0.523,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.56169584
+      },
+      "ztop": 2.56169584,
+      "ztopOverDw": 0.523,
+      "metric": {
+        "triangles": 8490,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960353955867971,
+        "topo": {
+          "verts": 4263,
+          "tris": 8490,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 9,
+        "signedVolume": 92.4925904364554
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 21,
+      "h": 0.524,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.5665939200000003
+      },
+      "ztop": 2.5665939200000003,
+      "ztopOverDw": 0.524,
+      "metric": {
+        "triangles": 8826,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960353955867971,
+        "topo": {
+          "verts": 4395,
+          "tris": 8826,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 92.79916300645678
+      }
+    },
+    {
+      "i": 21,
+      "h": 0.525,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.571492
+      },
+      "ztop": 2.571492,
+      "ztopOverDw": 0.525,
+      "metric": {
+        "triangles": 8826,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960353955867971,
+        "topo": {
+          "verts": 4395,
+          "tris": 8826,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 93.1099435771239
+      }
+    },
+    {
+      "i": 21,
+      "h": 0.526,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.5763900800000004
+      },
+      "ztop": 2.5763900800000004,
+      "ztopOverDw": 0.526,
+      "metric": {
+        "triangles": 8826,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960353955867971,
+        "topo": {
+          "verts": 4395,
+          "tris": 8826,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 93.42481045122523
+      }
+    },
+    {
+      "i": 21,
+      "h": 0.53,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.5959824
+      },
+      "ztop": 2.5959824,
+      "ztopOverDw": 0.53,
+      "metric": {
+        "triangles": 8826,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960353955867971,
+        "topo": {
+          "verts": 4395,
+          "tris": 8826,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 94.72179143650389
+      }
+    },
+    {
+      "i": 21,
+      "h": 0.54,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.6449632000000003
+      },
+      "ztop": 2.6449632000000003,
+      "ztopOverDw": 0.54,
+      "metric": {
+        "triangles": 7944,
+        "lowDot": 4,
+        "negativeDot": 0,
+        "minDot": 0,
+        "topo": {
+          "verts": 3972,
+          "tris": 7944,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 98.19663112396351
+      }
+    },
+    {
+      "i": 21,
+      "h": 0.56,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.7429248000000004
+      },
+      "ztop": 2.7429248000000004,
+      "ztopOverDw": 0.56,
+      "metric": {
+        "triangles": 8014,
+        "lowDot": 6,
+        "negativeDot": 0,
+        "minDot": 0.27735006985712946,
+        "topo": {
+          "verts": 4007,
+          "tris": 8014,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 105.45074491390874
+      }
+    },
+    {
+      "i": 21,
+      "h": 0.58,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.8408864
+      },
+      "ztop": 2.8408864,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 7944,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960353955867971,
+        "topo": {
+          "verts": 3972,
+          "tris": 7944,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 112.70486690432188
+      }
+    },
+    {
+      "i": 21,
+      "h": 1000,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 1000
+      },
+      "ztop": 2.8408864,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 7944,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960353955867971,
+        "topo": {
+          "verts": 3972,
+          "tris": 7944,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 112.70486690432188
+      }
+    },
+    {
+      "i": 24,
+      "h": "original",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.40864
+      },
+      "ztop": 1.40864,
+      "ztopOverDw": 0.5119944171440202,
+      "metric": {
+        "triangles": 12858,
+        "lowDot": 2,
+        "negativeDot": 2,
+        "minDot": -0.9503166826595772,
+        "topo": {
+          "verts": 6465,
+          "tris": 12858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 18,
+        "signedVolume": 108.62699347701857
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 24,
+      "h": 0,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 0
+      },
+      "ztop": 1.3031016,
+      "ztopOverDw": 0.4736346718618243,
+      "metric": {
+        "triangles": 10694,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 5383,
+          "tris": 10694,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 18,
+        "signedVolume": 101.58005212857746
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 24,
+      "h": 0.5,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.37564
+      },
+      "ztop": 1.37564,
+      "ztopOverDw": 0.5,
+      "metric": {
+        "triangles": 12218,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 6145,
+          "tris": 12218,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 18,
+        "signedVolume": 106.34475870009767
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 24,
+      "h": 0.52,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4306656
+      },
+      "ztop": 1.4306656,
+      "ztopOverDw": 0.52,
+      "metric": {
+        "triangles": 13702,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 6887,
+          "tris": 13702,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 18,
+        "signedVolume": 110.20255929243238
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 24,
+      "h": 0.523,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.43891944
+      },
+      "ztop": 1.43891944,
+      "ztopOverDw": 0.523,
+      "metric": {
+        "triangles": 15986,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 8005,
+          "tris": 15986,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 6,
+        "signedVolume": 110.80507979460843
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 24,
+      "h": 0.524,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.44167072
+      },
+      "ztop": 1.44167072,
+      "ztopOverDw": 0.524,
+      "metric": {
+        "triangles": 16514,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 8245,
+          "tris": 16514,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 111.00837188754336
+      }
+    },
+    {
+      "i": 24,
+      "h": 0.525,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.444422
+      },
+      "ztop": 1.444422,
+      "ztopOverDw": 0.525,
+      "metric": {
+        "triangles": 16648,
+        "lowDot": 2,
+        "negativeDot": 0,
+        "minDot": 0,
+        "topo": {
+          "verts": 8288,
+          "tris": 16648,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 111.21312580801441
+      }
+    },
+    {
+      "i": 24,
+      "h": 0.526,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4471732800000001
+      },
+      "ztop": 1.4471732800000001,
+      "ztopOverDw": 0.526,
+      "metric": {
+        "triangles": 16648,
+        "lowDot": 2,
+        "negativeDot": 0,
+        "minDot": 0,
+        "topo": {
+          "verts": 8288,
+          "tris": 16648,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 111.41932816813015
+      }
+    },
+    {
+      "i": 24,
+      "h": 0.53,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4581784
+      },
+      "ztop": 1.4581784,
+      "ztopOverDw": 0.53,
+      "metric": {
+        "triangles": 16586,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 8257,
+          "tris": 16586,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 112.25745277045453
+      }
+    },
+    {
+      "i": 24,
+      "h": 0.54,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856912
+      },
+      "ztop": 1.4856912,
+      "ztopOverDw": 0.54,
+      "metric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      }
+    },
+    {
+      "i": 24,
+      "h": 0.56,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.5407168000000002
+      },
+      "ztop": 1.5407168000000002,
+      "ztopOverDw": 0.56,
+      "metric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 118.89836714005682
+      }
+    },
+    {
+      "i": 24,
+      "h": 0.58,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.5957423999999998
+      },
+      "ztop": 1.5957423999999998,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 14884,
+        "lowDot": 2,
+        "negativeDot": 0,
+        "minDot": 0,
+        "topo": {
+          "verts": 7442,
+          "tris": 14884,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 123.36161534705916
+      }
+    },
+    {
+      "i": 24,
+      "h": 1000,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1000
+      },
+      "ztop": 1.5957423999999998,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 14884,
+        "lowDot": 2,
+        "negativeDot": 0,
+        "minDot": 0,
+        "topo": {
+          "verts": 7442,
+          "tris": 14884,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 123.36161534705916
+      }
+    },
+    {
+      "i": 27,
+      "h": "original",
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.56208
+      },
+      "ztop": 1.56208,
+      "ztopOverDw": 0.47909216377856156,
+      "metric": {
+        "triangles": 5282,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 2657,
+          "tris": 5282,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 8,
+        "signedVolume": 1785.048167416812
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 27,
+      "h": 0,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 0
+      },
+      "ztop": 1.542435,
+      "ztopOverDw": 0.47306701426161635,
+      "metric": {
+        "triangles": 5258,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 2645,
+          "tris": 5258,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 8,
+        "signedVolume": 1771.044721751105
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 27,
+      "h": 0.5,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.63025
+      },
+      "ztop": 1.63025,
+      "ztopOverDw": 0.5,
+      "metric": {
+        "triangles": 5712,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 2872,
+          "tris": 5712,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 8,
+        "signedVolume": 1833.72862123437
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 27,
+      "h": 0.52,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.69546
+      },
+      "ztop": 1.69546,
+      "ztopOverDw": 0.52,
+      "metric": {
+        "triangles": 6538,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 3285,
+          "tris": 6538,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 8,
+        "signedVolume": 1880.4584111083734
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 27,
+      "h": 0.523,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.7052415
+      },
+      "ztop": 1.7052415,
+      "ztopOverDw": 0.523,
+      "metric": {
+        "triangles": 7434,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 3733,
+          "tris": 7434,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 8,
+        "signedVolume": 1887.4855534297099
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 27,
+      "h": 0.524,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.708502
+      },
+      "ztop": 1.708502,
+      "ztopOverDw": 0.524,
+      "metric": {
+        "triangles": 7824,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 3896,
+          "tris": 7824,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 1889.8297315931538
+      }
+    },
+    {
+      "i": 27,
+      "h": 0.525,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.7117625
+      },
+      "ztop": 1.7117625,
+      "ztopOverDw": 0.525,
+      "metric": {
+        "triangles": 7850,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 3909,
+          "tris": 7850,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 1892.1750362892435
+      }
+    },
+    {
+      "i": 27,
+      "h": 0.526,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.715023
+      },
+      "ztop": 1.715023,
+      "ztopOverDw": 0.526,
+      "metric": {
+        "triangles": 7824,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 3896,
+          "tris": 7824,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 1894.5213418225958
+      }
+    },
+    {
+      "i": 27,
+      "h": 0.53,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.728065
+      },
+      "ztop": 1.728065,
+      "ztopOverDw": 0.53,
+      "metric": {
+        "triangles": 7824,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 3896,
+          "tris": 7824,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 1903.916540960174
+      }
+    },
+    {
+      "i": 27,
+      "h": 0.54,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.7606700000000002
+      },
+      "ztop": 1.7606700000000002,
+      "ztopOverDw": 0.54,
+      "metric": {
+        "triangles": 6970,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 3485,
+          "tris": 6970,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 1927.4655367148075
+      }
+    },
+    {
+      "i": 27,
+      "h": 0.56,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.8258800000000002
+      },
+      "ztop": 1.8258800000000002,
+      "ztopOverDw": 0.56,
+      "metric": {
+        "triangles": 7040,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 3520,
+          "tris": 7040,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 1974.6433073989776
+      }
+    },
+    {
+      "i": 27,
+      "h": 0.58,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.89109
+      },
+      "ztop": 1.89109,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 7066,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 3533,
+          "tris": 7066,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 2021.821146021781
+      }
+    },
+    {
+      "i": 27,
+      "h": 1000,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "ztop": 1.89109,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 7066,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996607730008305,
+        "topo": {
+          "verts": 3533,
+          "tris": 7066,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 2021.821146021781
+      }
+    },
+    {
+      "i": 30,
+      "h": "original",
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.79495
+      },
+      "ztop": 2.79495,
+      "ztopOverDw": 0.5059978564859404,
+      "metric": {
+        "triangles": 7206,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960660016068185,
+        "topo": {
+          "verts": 3623,
+          "tris": 7206,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 10,
+        "signedVolume": 7727.822704172786
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 30,
+      "h": 0,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 0
+      },
+      "ztop": 2.6061107999999997,
+      "ztopOverDw": 0.47181040038814975,
+      "metric": {
+        "triangles": 6348,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960660016068185,
+        "topo": {
+          "verts": 3194,
+          "tris": 6348,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 10,
+        "signedVolume": 7392.597574443708
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 30,
+      "h": 0.5,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.76182
+      },
+      "ztop": 2.76182,
+      "ztopOverDw": 0.5,
+      "metric": {
+        "triangles": 7120,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960660016068185,
+        "topo": {
+          "verts": 3580,
+          "tris": 7120,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 10,
+        "signedVolume": 7668.831988300786
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 30,
+      "h": 0.52,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.8722928000000003
+      },
+      "ztop": 2.8722928000000003,
+      "ztopOverDw": 0.52,
+      "metric": {
+        "triangles": 7980,
+        "lowDot": 2,
+        "negativeDot": 0,
+        "minDot": 0,
+        "topo": {
+          "verts": 4010,
+          "tris": 7980,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 10,
+        "signedVolume": 7865.945958686046
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 30,
+      "h": 0.523,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.8888637200000002
+      },
+      "ztop": 2.8888637200000002,
+      "ztopOverDw": 0.523,
+      "metric": {
+        "triangles": 9184,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960660016068185,
+        "topo": {
+          "verts": 4596,
+          "tris": 9184,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 2,
+        "signedVolume": 7895.621893906607
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 30,
+      "h": 0.524,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.89438736
+      },
+      "ztop": 2.89438736,
+      "ztopOverDw": 0.524,
+      "metric": {
+        "triangles": 9336,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960660016068185,
+        "topo": {
+          "verts": 4664,
+          "tris": 9336,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 7905.524431068247
+      }
+    },
+    {
+      "i": 30,
+      "h": 0.525,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.8999110000000003
+      },
+      "ztop": 2.8999110000000003,
+      "ztopOverDw": 0.525,
+      "metric": {
+        "triangles": 9460,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960660016068185,
+        "topo": {
+          "verts": 4726,
+          "tris": 9460,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 7915.433591041789
+      }
+    },
+    {
+      "i": 30,
+      "h": 0.526,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.90543464
+      },
+      "ztop": 2.90543464,
+      "ztopOverDw": 0.526,
+      "metric": {
+        "triangles": 9576,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960660016068185,
+        "topo": {
+          "verts": 4768,
+          "tris": 9576,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 7925.3489846232205
+      }
+    },
+    {
+      "i": 30,
+      "h": 0.53,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.9275292000000004
+      },
+      "ztop": 2.9275292000000004,
+      "ztopOverDw": 0.53,
+      "metric": {
+        "triangles": 9400,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960660016068185,
+        "topo": {
+          "verts": 4680,
+          "tris": 9400,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 7965.070038378996
+      }
+    },
+    {
+      "i": 30,
+      "h": 0.54,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.9827656000000005
+      },
+      "ztop": 2.9827656000000005,
+      "ztopOverDw": 0.54,
+      "metric": {
+        "triangles": 8494,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960660016068185,
+        "topo": {
+          "verts": 4247,
+          "tris": 8494,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 8064.742740705011
+      }
+    },
+    {
+      "i": 30,
+      "h": 0.56,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 3.0932384000000006
+      },
+      "ztop": 3.0932384000000006,
+      "ztopOverDw": 0.56,
+      "metric": {
+        "triangles": 8596,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960660016068185,
+        "topo": {
+          "verts": 4298,
+          "tris": 8596,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 8264.572666231614
+      }
+    },
+    {
+      "i": 30,
+      "h": 0.58,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 3.2037112
+      },
+      "ztop": 3.2037112,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 8596,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9954410540651684,
+        "topo": {
+          "verts": 4298,
+          "tris": 8596,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 8464.40315087071
+      }
+    },
+    {
+      "i": 30,
+      "h": 1000,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 1000
+      },
+      "ztop": 3.2037112,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 8596,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9954410540651684,
+        "topo": {
+          "verts": 4298,
+          "tris": 8596,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 8464.40315087071
+      }
+    },
+    {
+      "i": 36,
+      "h": "original",
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.77368
+      },
+      "ztop": 2.77368,
+      "ztopOverDw": 0.5101517941059083,
+      "metric": {
+        "triangles": 14314,
+        "lowDot": 2,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 7197,
+          "tris": 14314,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 20,
+        "signedVolume": 130.45840628587803
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 36,
+      "h": 0,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 0
+      },
+      "ztop": 2.5653758999999994,
+      "ztopOverDw": 0.4718392597347419,
+      "metric": {
+        "triangles": 12022,
+        "lowDot": 2,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 6051,
+          "tris": 12022,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 20,
+        "signedVolume": 108.0979761866398
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 36,
+      "h": 0.5,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.718485
+      },
+      "ztop": 2.718485,
+      "ztopOverDw": 0.5,
+      "metric": {
+        "triangles": 13766,
+        "lowDot": 2,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 6923,
+          "tris": 13766,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 20,
+        "signedVolume": 123.93578445926543
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 36,
+      "h": 0.52,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.8272244
+      },
+      "ztop": 2.8272244,
+      "ztopOverDw": 0.52,
+      "metric": {
+        "triangles": 15406,
+        "lowDot": 2,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 7743,
+          "tris": 15406,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 20,
+        "signedVolume": 137.33555285805826
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 36,
+      "h": 0.523,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.84353531
+      },
+      "ztop": 2.84353531,
+      "ztopOverDw": 0.523,
+      "metric": {
+        "triangles": 18152,
+        "lowDot": 4,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 9116,
+          "tris": 18152,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 20,
+        "signedVolume": 139.54994164409922
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 36,
+      "h": 0.524,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.84897228
+      },
+      "ztop": 2.84897228,
+      "ztopOverDw": 0.524,
+      "metric": {
+        "triangles": 18888,
+        "lowDot": 4,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 9404,
+          "tris": 18888,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 140.3089795772551
+      }
+    },
+    {
+      "i": 36,
+      "h": 0.525,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.85440925
+      },
+      "ztop": 2.85440925,
+      "ztopOverDw": 0.525,
+      "metric": {
+        "triangles": 18710,
+        "lowDot": 2,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 9315,
+          "tris": 18710,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 141.08075853745734
+      }
+    },
+    {
+      "i": 36,
+      "h": 0.526,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.85984622
+      },
+      "ztop": 2.85984622,
+      "ztopOverDw": 0.526,
+      "metric": {
+        "triangles": 18710,
+        "lowDot": 2,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 9315,
+          "tris": 18710,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 141.86496023561685
+      }
+    },
+    {
+      "i": 36,
+      "h": 0.53,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.8815941
+      },
+      "ztop": 2.8815941,
+      "ztopOverDw": 0.53,
+      "metric": {
+        "triangles": 18888,
+        "lowDot": 4,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 9404,
+          "tris": 18888,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 145.11585875050403
+      }
+    },
+    {
+      "i": 36,
+      "h": 0.54,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.9359638
+      },
+      "ztop": 2.9359638,
+      "ztopOverDw": 0.54,
+      "metric": {
+        "triangles": 16750,
+        "lowDot": 2,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 8375,
+          "tris": 16750,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 153.9492794522152
+      }
+    },
+    {
+      "i": 36,
+      "h": 0.56,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 3.0447032000000003
+      },
+      "ztop": 3.0447032000000003,
+      "ztopOverDw": 0.56,
+      "metric": {
+        "triangles": 16750,
+        "lowDot": 2,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 8375,
+          "tris": 16750,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 172.54148919623216
+      }
+    },
+    {
+      "i": 36,
+      "h": 0.58,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 3.1534425999999995
+      },
+      "ztop": 3.1534425999999995,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 16750,
+        "lowDot": 2,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 8375,
+          "tris": 16750,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 191.13369864641837
+      }
+    },
+    {
+      "i": 36,
+      "h": 1000,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 1000
+      },
+      "ztop": 3.1534425999999995,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 16750,
+        "lowDot": 2,
+        "negativeDot": 2,
+        "minDot": -1,
+        "topo": {
+          "verts": 8375,
+          "tris": 16750,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 191.13369864641837
+      }
+    },
+    {
+      "i": 40,
+      "h": "original",
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "ztop": 5.8479544,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      }
+    },
+    {
+      "i": 40,
+      "h": 0,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 0
+      },
+      "ztop": 4.748859599999999,
+      "ztopOverDw": 0.47099179979925965,
+      "metric": {
+        "triangles": 5232,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966096081034166,
+        "topo": {
+          "verts": 2632,
+          "tris": 5232,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 8,
+        "signedVolume": 24318.178823376304
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 40,
+      "h": 0.5,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 5.04134
+      },
+      "ztop": 5.04134,
+      "ztopOverDw": 0.5,
+      "metric": {
+        "triangles": 5904,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966096081034166,
+        "topo": {
+          "verts": 2968,
+          "tris": 5904,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 8,
+        "signedVolume": 25264.223537700796
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 40,
+      "h": 0.52,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 5.2429936
+      },
+      "ztop": 5.2429936,
+      "ztopOverDw": 0.52,
+      "metric": {
+        "triangles": 6496,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966096081034166,
+        "topo": {
+          "verts": 3264,
+          "tris": 6496,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 8,
+        "signedVolume": 25922.0486420256
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 40,
+      "h": 0.523,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 5.27324164
+      },
+      "ztop": 5.27324164,
+      "ztopOverDw": 0.523,
+      "metric": {
+        "triangles": 7312,
+        "lowDot": 48,
+        "negativeDot": 0,
+        "minDot": 8.606567690383159e-8,
+        "topo": {
+          "verts": 3672,
+          "tris": 7312,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 8,
+        "signedVolume": 26021.243954883677
+      },
+      "error": "Сетка распалась на компоненты"
+    },
+    {
+      "i": 40,
+      "h": 0.524,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 5.28332432
+      },
+      "ztop": 5.28332432,
+      "ztopOverDw": 0.524,
+      "metric": {
+        "triangles": 7812,
+        "lowDot": 5,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3890,
+          "tris": 7812,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 26054.361367781712
+      }
+    },
+    {
+      "i": 40,
+      "h": 0.525,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 5.293407
+      },
+      "ztop": 5.293407,
+      "ztopOverDw": 0.525,
+      "metric": {
+        "triangles": 7824,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966096081034166,
+        "topo": {
+          "verts": 3896,
+          "tris": 7824,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 26087.512247193514
+      }
+    },
+    {
+      "i": 40,
+      "h": 0.526,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 5.30348968
+      },
+      "ztop": 5.30348968,
+      "ztopOverDw": 0.526,
+      "metric": {
+        "triangles": 7812,
+        "lowDot": 5,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3890,
+          "tris": 7812,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 26120.695189766317
+      }
+    },
+    {
+      "i": 40,
+      "h": 0.53,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 5.3438204
+      },
+      "ztop": 5.3438204,
+      "ztopOverDw": 0.53,
+      "metric": {
+        "triangles": 7812,
+        "lowDot": 5,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3890,
+          "tris": 7812,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 26253.71706918275
+      }
+    },
+    {
+      "i": 40,
+      "h": 0.54,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 5.4446472
+      },
+      "ztop": 5.4446472,
+      "ztopOverDw": 0.54,
+      "metric": {
+        "triangles": 7040,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966096081034166,
+        "topo": {
+          "verts": 3520,
+          "tris": 7040,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 26588.071696914372
+      }
+    },
+    {
+      "i": 40,
+      "h": 0.56,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 5.646300800000001
+      },
+      "ztop": 5.646300800000001,
+      "ztopOverDw": 0.56,
+      "metric": {
+        "triangles": 7040,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966096081034166,
+        "topo": {
+          "verts": 3520,
+          "tris": 7040,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27259.141928418692
+      }
+    },
+    {
+      "i": 40,
+      "h": 0.58,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 5.8479544
+      },
+      "ztop": 5.8479544,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      }
+    },
+    {
+      "i": 40,
+      "h": 1000,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "ztop": 5.8479544,
+      "ztopOverDw": 0.58,
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      }
+    }
+  ]
+}

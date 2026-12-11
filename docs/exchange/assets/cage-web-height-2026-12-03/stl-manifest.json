@@ -1,0 +1,82 @@
+[
+  {
+    "name": "-1",
+    "variant": "baseline",
+    "filename": "-1-baseline.stl"
+  },
+  {
+    "name": "-1",
+    "variant": "top-aligned",
+    "filename": "-1-top-aligned.stl"
+  },
+  {
+    "name": "-1",
+    "variant": "bottom-up",
+    "filename": "-1-bottom-up.stl"
+  },
+  {
+    "name": "-1",
+    "variant": "bottom-down",
+    "filename": "-1-bottom-down.stl"
+  },
+  {
+    "name": "8",
+    "variant": "baseline",
+    "filename": "8-baseline.stl"
+  },
+  {
+    "name": "8",
+    "variant": "top-aligned",
+    "filename": "8-top-aligned.stl"
+  },
+  {
+    "name": "8",
+    "variant": "bottom-up",
+    "filename": "8-bottom-up.stl"
+  },
+  {
+    "name": "8",
+    "variant": "bottom-down",
+    "filename": "8-bottom-down.stl"
+  },
+  {
+    "name": "24",
+    "variant": "baseline",
+    "filename": "24-baseline.stl"
+  },
+  {
+    "name": "24",
+    "variant": "top-aligned",
+    "filename": "24-top-aligned.stl"
+  },
+  {
+    "name": "24",
+    "variant": "bottom-up",
+    "filename": "24-bottom-up.stl"
+  },
+  {
+    "name": "24",
+    "variant": "bottom-down",
+    "filename": "24-bottom-down.stl"
+  },
+  {
+    "name": "40",
+    "variant": "baseline",
+    "filename": "40-baseline.stl"
+  },
+  {
+    "name": "40",
+    "variant": "top-aligned",
+    "filename": "40-top-aligned.stl"
+  },
+  {
+    "name": "40",
+    "variant": "bottom-up",
+    "filename": "40-bottom-up.stl"
+  },
+  {
+    "name": "40",
+    "variant": "bottom-down",
+    "filename": "40-bottom-down.stl"
+  }
+]

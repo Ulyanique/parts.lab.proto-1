@@ -1,4 +1,8 @@
 @import "tailwindcss";
+/* Снимок общих стандартов — документация, а не источник классов приложения. */
+@source not "../docs/labs/standards";
+/* Тестовые селекторы не должны превращаться в стили приложения. */
+@source not "../scripts/visual-regression.mjs";
 
 @theme {
   --font-sans: "Inter", "Helvetica Neue", Arial, system-ui, sans-serif;
@@ -49,3 +53,43 @@ input[type=range]::-moz-range-thumb { width: 10px; height: 14px; background: var
 .viewport-bg { background: radial-gradient(ellipse 80% 70% at 50% 38%, #3b3e42 0%, #25272a 48%, #151618 100%); }
 @keyframes spin { to { transform: rotate(360deg); } }
 .spinner { width: 12px; height: 12px; border: 1.5px solid var(--color-line2); border-top-color: var(--color-ink); border-radius: 50%; animation: spin .7s linear infinite; }
+
+/* Desktop keeps both panels visible; on narrower screens they become drawers. */
+.app-shell { display: flex; width: 100%; height: 100%; height: 100dvh; overflow: hidden; }
+.side-panel { display: flex; flex: none; min-height: 0; }
+.mobile-panel-controls, .panel-close, .panel-backdrop { display: none; }
+.model-hint { bottom: 80px; }
+.model-toolbar { width: max-content; max-width: calc(100% - 24px); flex-wrap: wrap; justify-content: center; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+@media (max-width: 1279px) {
+  .side-panel { display: none; position: fixed; z-index: 30; top: 0; bottom: 0; width: min(332px, 90vw); flex-direction: column; background: var(--color-panel); }
+  .side-panel.panel-open { display: flex; }
+  .side-panel aside { width: 100%; flex: 1; min-height: 0; }
+  .catalog-panel { left: 0; padding-left: env(safe-area-inset-left); }
+  .inspector-panel { right: 0; padding-right: env(safe-area-inset-right); }
+  .panel-close { display: block; flex: none; margin: max(8px, env(safe-area-inset-top)) 12px 4px; min-height: 44px; }
+  .panel-backdrop { display: block; position: fixed; z-index: 20; inset: 0; border: 0; background: #0009; }
+  .mobile-panel-controls { display: flex; position: absolute; z-index: 10; left: max(12px, env(safe-area-inset-left)); right: max(12px, env(safe-area-inset-right)); top: max(12px, env(safe-area-inset-top)); justify-content: space-between; pointer-events: none; }
+  .mobile-panel-controls button { min-height: 44px; pointer-events: auto; background: #101112e8; color: var(--color-ink); }
+  .model-title { top: calc(max(12px, env(safe-area-inset-top)) + 56px); left: max(16px, env(safe-area-inset-left)); right: 16px; }
+  .model-title > div:last-child { font-size: 16px; }
+  .model-busy { top: calc(max(12px, env(safe-area-inset-top)) + 100px); }
+  .model-toolbar { width: max-content; max-width: calc(100% - 24px); max-height: 40%; overflow: auto; flex-wrap: wrap; justify-content: center; bottom: max(12px, env(safe-area-inset-bottom)); }
+  .model-hint { display: none; }
+}
+@media (pointer: coarse) {
+  .btn { min-height: 44px; min-width: 44px; }
+  .field { min-height: 44px; font-size: 16px; }
+  .side-panel nav button { min-height: 44px; }
+  .side-panel button { min-height: 44px; min-width: 44px; }
+  input[type=range] { height: 44px; background: transparent; }
+  input[type=range]::-webkit-slider-runnable-track { height: 2px; background: var(--color-line2); }
+  input[type=range]::-webkit-slider-thumb { margin-top: -7px; }
+  input[type=range]::-moz-range-track { height: 2px; background: var(--color-line2); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+.model-quality { display: inline-block; margin-top: 8px; pointer-events: auto; color: #ffac81; background: #101112e8; border-color: #885036; }
