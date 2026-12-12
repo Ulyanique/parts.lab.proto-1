@@ -1,0 +1,14 @@
+{
+  "candidate_pairs": 31630,
+  "classification_counts": {
+    "disjoint": 31630
+  },
+  "exact_contact_pairs": 0,
+  "exact_only": 0,
+  "faces": 14858,
+  "fcl_only": 0,
+  "fcl_pair_count": 0,
+  "limitations": "Closed triangles, exact Float32 STL coordinates and exact AABB; excludes pairs sharing a vertex; no volumetric conclusion, tolerance or full-manifold certificate.",
+  "pairs": [],
+  "stl_sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+}

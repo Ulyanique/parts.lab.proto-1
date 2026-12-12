@@ -81,8 +81,10 @@ export interface GuardRejectionEvent {
 export type GuardObserver = (event: GuardRejectionEvent) => void;
 // Отдельные Float32-снимки для изучения копии ремонта; observer вызывается синхронно.
 export type RepairStageObserver = (stage: string, geometry: THREE.BufferGeometry, sourceTriangles?: readonly number[], parentTriangles?: readonly number[]) => void;
+/** Только для эксперимента: доли штатных расстояний; остальные допуски не меняются. */
+export interface RepairToleranceStudy { shortEdgeScale?: number; splitSearchScale?: number }
 
-function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver, observeStage?: RepairStageObserver): Welded {
+function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver, observeStage?: RepairStageObserver, shortEdgeScale = 1): Welded {
   const pos = geo.getAttribute("position");
   const n = pos.count;
   const X = new Float64Array(n), Y = new Float64Array(n), Z = new Float64Array(n);
@@ -159,7 +161,7 @@ function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFac
     const vx = X[ic] - X[ia], vy = Y[ic] - Y[ia], vz = Z[ic] - Z[ia];
     return [uy * vz - uz * vy, uz * vx - ux * vz, ux * vy - uy * vx];
   };
-  const short2 = 4 * eps * eps;
+  const short2 = 4 * eps * eps * shortEdgeScale * shortEdgeScale;
   let collapsed = false;
   for (let i = 0; i < tris.length; i += 3)
     for (let k = 0; k < 3; k++) {
@@ -319,10 +321,13 @@ export function analyzeTopology(geo: THREE.BufferGeometry, eps = WELD_EPS): Topo
  * Сваривает вершины и устраняет T-стыки. Нормали углов исходных треугольников
  * сохраняются, в новых вершинах на рёбрах нормаль интерполируется по ребру.
  */
-export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver, observeStage?: RepairStageObserver): THREE.BufferGeometry {
+export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver, observeStage?: RepairStageObserver, study?: RepairToleranceStudy): THREE.BufferGeometry {
   if (!Number.isFinite(minFaceCos) || minFaceCos < 0 || minFaceCos > 1 || (!guard && (minFaceCos !== 0 || observer))) throw new Error("Недопустимый порог guard");
+  const shortEdgeScale = study?.shortEdgeScale ?? 1, splitSearchScale = study?.splitSearchScale ?? 1;
+  if (![shortEdgeScale, splitSearchScale].every(x => Number.isFinite(x) && x >= 0 && x <= 1)) throw new Error("Недопустимый исследовательский масштаб допуска");
+  const splitSearchEps = ON_EDGE_EPS * splitSearchScale;
   const nor = geo.getAttribute("normal");
-  const { W, rep, tris, corners, X, Y, Z } = weld(geo, eps, guard, minFaceCos, observer, observeStage);
+  const { W, rep, tris, corners, X, Y, Z } = weld(geo, eps, guard, minFaceCos, observer, observeStage, shortEdgeScale);
   const T = tris.length / 3;
   if (!T) return geo;
 
@@ -378,7 +383,7 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?
               const t = ((X[j] - ax) * dx + (Y[j] - ay) * dy + (Z[j] - az) * dz) / L2;
               if (t <= 0 || t >= 1) continue;
               const qx = ax + t * dx - X[j], qy = ay + t * dy - Y[j], qz = az + t * dz - Z[j];
-              if (qx * qx + qy * qy + qz * qz < ON_EDGE_EPS * ON_EDGE_EPS) out.push({ v, t });
+              if (qx * qx + qy * qy + qz * qz < splitSearchEps * splitSearchEps) out.push({ v, t });
             }
           }
     }

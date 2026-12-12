@@ -1,0 +1,22 @@
+{
+  "verified_witness_pairs": 19,
+  "kinds": {
+    "coplanar_area_overlap": 4,
+    "noncoplanar_boundary_segment": 4,
+    "point_contact": 11
+  },
+  "area_fallbacks": [
+    {
+      "faces": [
+        588,
+        15316
+      ],
+      "strict_interior_point_rational": [
+        "-590644191654264353071143137323420566384253379/35695121885022489268274081398735143312556032",
+        "-429917096821138026188934040989114737700660643/71390243770044978536548162797470286625112064",
+        "12462797/8388608"
+      ]
+    }
+  ],
+  "limitations": "Witness membership and strictly interior area point prove reported contacts, not completeness, maximal intersection or solid penetration."
+}

@@ -17,7 +17,11 @@ describe("снимки копии ремонта", () => {
     const t = sourceNormalTrial(wasm, registry.brg_cage, params, false, g => { raw = g.clone(); }, undefined, "hybrid"); t.geometry.dispose();
     expect(raw).toBeDefined(); const input = raw!, stages: string[] = [];
     let preSplit: THREE.BufferGeometry | undefined;
-    const a = original(input), b = copy(input), c = copy(input, WELD_EPS, undefined, 0, undefined, (stage, g, sources, parents) => {
+    const a = original(input), b = copy(input), baselineStudy = copy(input, WELD_EPS, undefined, 0, undefined, undefined, { shortEdgeScale: 1, splitSearchScale: 1 });
+    expect(sameGeometryBuffers(a, baselineStudy)).toBe(true); baselineStudy.dispose();
+    expect(() => copy(input, WELD_EPS, undefined, 0, undefined, undefined, { shortEdgeScale: -0.1 })).toThrow();
+    expect(() => copy(input, WELD_EPS, undefined, 0, undefined, undefined, { splitSearchScale: Number.NaN })).toThrow();
+    const c = copy(input, WELD_EPS, undefined, 0, undefined, (stage, g, sources, parents) => {
       stages.push(stage);
       if (sources) {
         expect(sources.length).toBe(g.getIndex()!.count / 3);
@@ -52,6 +56,17 @@ describe("снимки копии ремонта", () => {
     try {
       expect(stages).toEqual(["initial-weld", "short-edge-collapse", "remove-weld-twins", "edge-split", "fill-gaps-1", "cleanup", "fill-gaps-2", "close-cracks"]);
       expect(sameGeometryBuffers(a, b)).toBe(true); expect(sameGeometryBuffers(a, c)).toBe(true);
+      const snapshots = new Map<string, number[]>();
+      const z = copy(input, WELD_EPS, undefined, 0, undefined, (stage, g) => {
+        if (!["initial-weld", "short-edge-collapse", "remove-weld-twins", "edge-split"].includes(stage)) return;
+        const p = g.getAttribute("position"), idx = g.getIndex()!, expanded: number[] = [];
+        for (let i = 0; i < idx.count; i++) { const v = idx.getX(i); expanded.push(p.getX(v), p.getY(v), p.getZ(v)); }
+        snapshots.set(stage, expanded);
+      }, { shortEdgeScale: 0, splitSearchScale: 0 });
+      try {
+        expect(snapshots.get("initial-weld")).toEqual(snapshots.get("short-edge-collapse"));
+        expect(snapshots.get("remove-weld-twins")).toEqual(snapshots.get("edge-split"));
+      } finally { if (z !== input) z.dispose(); }
     } finally { for (const g of [a,b,c]) if (g !== input) g.dispose(); preSplit?.dispose(); input.dispose(); }
   }, 30_000);
 });

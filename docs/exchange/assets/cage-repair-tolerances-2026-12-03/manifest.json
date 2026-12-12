@@ -1,0 +1,218 @@
+[
+  {
+    "name": "pole-negative",
+    "variant": "short-0-split-0",
+    "filename": "pole-negative-short-0-split-0.stl",
+    "sha256": "62ce36d3dae2529a1cf024d9f5bb19ad0ab3467c365a169c3d4f4ba43c5a874f"
+  },
+  {
+    "name": "pole-negative",
+    "variant": "short-0-split-0.5",
+    "filename": "pole-negative-short-0-split-0.5.stl",
+    "sha256": "06e68888f3722f815186e60e9886eec2f46e9f497109156831af2c24e53ae966"
+  },
+  {
+    "name": "pole-negative",
+    "variant": "short-0-split-1",
+    "filename": "pole-negative-short-0-split-1.stl",
+    "sha256": "bd547d983dac7e13375ea6d0f71c1bd96d4df0a7d0bf562785817fda7f7b1ca3"
+  },
+  {
+    "name": "pole-negative",
+    "variant": "short-0.5-split-0",
+    "filename": "pole-negative-short-0.5-split-0.stl",
+    "sha256": "62ce36d3dae2529a1cf024d9f5bb19ad0ab3467c365a169c3d4f4ba43c5a874f"
+  },
+  {
+    "name": "pole-negative",
+    "variant": "short-0.5-split-0.5",
+    "filename": "pole-negative-short-0.5-split-0.5.stl",
+    "sha256": "06e68888f3722f815186e60e9886eec2f46e9f497109156831af2c24e53ae966"
+  },
+  {
+    "name": "pole-negative",
+    "variant": "short-0.5-split-1",
+    "filename": "pole-negative-short-0.5-split-1.stl",
+    "sha256": "bd547d983dac7e13375ea6d0f71c1bd96d4df0a7d0bf562785817fda7f7b1ca3"
+  },
+  {
+    "name": "pole-negative",
+    "variant": "short-1-split-0",
+    "filename": "pole-negative-short-1-split-0.stl",
+    "sha256": "32ef5fa551a9fa262aab61bb3d3ceeb2e2451c30d1631a817052b7b845e02bc3"
+  },
+  {
+    "name": "pole-negative",
+    "variant": "short-1-split-0.5",
+    "filename": "pole-negative-short-1-split-0.5.stl",
+    "sha256": "3a3a403f353cefc32d3e519fad0b62415f082868c7d1c1a1641dc2315ccb501b"
+  },
+  {
+    "name": "pole-negative",
+    "variant": "short-1-split-1",
+    "filename": "pole-negative-short-1-split-1.stl",
+    "sha256": "b5fe26f236bdd37835b87662c983bd37061da7bea2b9349177cae1a662b29a56"
+  },
+  {
+    "name": "pole-neighbor",
+    "variant": "short-0-split-0",
+    "filename": "pole-neighbor-short-0-split-0.stl",
+    "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+  },
+  {
+    "name": "pole-neighbor",
+    "variant": "short-0-split-0.5",
+    "filename": "pole-neighbor-short-0-split-0.5.stl",
+    "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+  },
+  {
+    "name": "pole-neighbor",
+    "variant": "short-0-split-1",
+    "filename": "pole-neighbor-short-0-split-1.stl",
+    "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+  },
+  {
+    "name": "pole-neighbor",
+    "variant": "short-0.5-split-0",
+    "filename": "pole-neighbor-short-0.5-split-0.stl",
+    "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+  },
+  {
+    "name": "pole-neighbor",
+    "variant": "short-0.5-split-0.5",
+    "filename": "pole-neighbor-short-0.5-split-0.5.stl",
+    "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+  },
+  {
+    "name": "pole-neighbor",
+    "variant": "short-0.5-split-1",
+    "filename": "pole-neighbor-short-0.5-split-1.stl",
+    "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+  },
+  {
+    "name": "pole-neighbor",
+    "variant": "short-1-split-0",
+    "filename": "pole-neighbor-short-1-split-0.stl",
+    "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+  },
+  {
+    "name": "pole-neighbor",
+    "variant": "short-1-split-0.5",
+    "filename": "pole-neighbor-short-1-split-0.5.stl",
+    "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+  },
+  {
+    "name": "pole-neighbor",
+    "variant": "short-1-split-1",
+    "filename": "pole-neighbor-short-1-split-1.stl",
+    "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+  },
+  {
+    "name": "pole-zero",
+    "variant": "short-0-split-0",
+    "filename": "pole-zero-short-0-split-0.stl",
+    "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9"
+  },
+  {
+    "name": "pole-zero",
+    "variant": "short-0-split-0.5",
+    "filename": "pole-zero-short-0-split-0.5.stl",
+    "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9"
+  },
+  {
+    "name": "pole-zero",
+    "variant": "short-0-split-1",
+    "filename": "pole-zero-short-0-split-1.stl",
+    "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9"
+  },
+  {
+    "name": "pole-zero",
+    "variant": "short-0.5-split-0",
+    "filename": "pole-zero-short-0.5-split-0.stl",
+    "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9"
+  },
+  {
+    "name": "pole-zero",
+    "variant": "short-0.5-split-0.5",
+    "filename": "pole-zero-short-0.5-split-0.5.stl",
+    "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9"
+  },
+  {
+    "name": "pole-zero",
+    "variant": "short-0.5-split-1",
+    "filename": "pole-zero-short-0.5-split-1.stl",
+    "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9"
+  },
+  {
+    "name": "pole-zero",
+    "variant": "short-1-split-0",
+    "filename": "pole-zero-short-1-split-0.stl",
+    "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9"
+  },
+  {
+    "name": "pole-zero",
+    "variant": "short-1-split-0.5",
+    "filename": "pole-zero-short-1-split-0.5.stl",
+    "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9"
+  },
+  {
+    "name": "pole-zero",
+    "variant": "short-1-split-1",
+    "filename": "pole-zero-short-1-split-1.stl",
+    "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9"
+  },
+  {
+    "name": "case-40",
+    "variant": "short-0-split-0",
+    "filename": "case-40-short-0-split-0.stl",
+    "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac"
+  },
+  {
+    "name": "case-40",
+    "variant": "short-0-split-0.5",
+    "filename": "case-40-short-0-split-0.5.stl",
+    "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac"
+  },
+  {
+    "name": "case-40",
+    "variant": "short-0-split-1",
+    "filename": "case-40-short-0-split-1.stl",
+    "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac"
+  },
+  {
+    "name": "case-40",
+    "variant": "short-0.5-split-0",
+    "filename": "case-40-short-0.5-split-0.stl",
+    "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac"
+  },
+  {
+    "name": "case-40",
+    "variant": "short-0.5-split-0.5",
+    "filename": "case-40-short-0.5-split-0.5.stl",
+    "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac"
+  },
+  {
+    "name": "case-40",
+    "variant": "short-0.5-split-1",
+    "filename": "case-40-short-0.5-split-1.stl",
+    "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac"
+  },
+  {
+    "name": "case-40",
+    "variant": "short-1-split-0",
+    "filename": "case-40-short-1-split-0.stl",
+    "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac"
+  },
+  {
+    "name": "case-40",
+    "variant": "short-1-split-0.5",
+    "filename": "case-40-short-1-split-0.5.stl",
+    "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac"
+  },
+  {
+    "name": "case-40",
+    "variant": "short-1-split-1",
+    "filename": "case-40-short-1-split-1.stl",
+    "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac"
+  }
+]
