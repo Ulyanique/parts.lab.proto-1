@@ -1,0 +1,2241 @@
+{
+  "scope": "hybrid study only; same raw Boolean per case; no production modification",
+  "weldEpsMm": 0.00005,
+  "originalShortEdgeMm": 0.0001,
+  "originalSplitSearchMm": 0.0002,
+  "note": "Only short-edge collapsing and onEdge search thresholds are scaled. Welding, cleanup, flap, zip and fill tolerances remain at their original values; zero disables each selected operation, not all later repair.",
+  "results": [
+    {
+      "id": "pole-negative",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856812
+      },
+      "rawHash": "b43df39fe66398acc49a1c69f50e4400a7646fe5645d032f31a9c52754e622cd",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": false,
+      "sha256": "62ce36d3dae2529a1cf024d9f5bb19ad0ab3467c365a169c3d4f4ba43c5a874f",
+      "metric": {
+        "triangles": 15432,
+        "lowDot": 48,
+        "negativeDot": 10,
+        "minDot": -1,
+        "topo": {
+          "verts": 7527,
+          "tris": 15114,
+          "open": 4,
+          "multi": 6,
+          "degenerate": 302,
+          "twins": 8
+        },
+        "exact": {
+          "openDirectedEdges": 7,
+          "multiDirectedEdges": 6,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43427923057129
+      },
+      "baselineMetric": {
+        "triangles": 15111,
+        "lowDot": 14,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7517,
+          "tris": 15111,
+          "open": 8,
+          "multi": 14,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 8,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43418506006266
+      },
+      "surfaceDeviation": {
+        "max": 0.00004080958302520939,
+        "rms": 6.563928814373152e-7,
+        "samples": 8192,
+        "exactBuffers": false
+      }
+    },
+    {
+      "id": "pole-negative",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856812
+      },
+      "rawHash": "b43df39fe66398acc49a1c69f50e4400a7646fe5645d032f31a9c52754e622cd",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": false,
+      "sha256": "06e68888f3722f815186e60e9886eec2f46e9f497109156831af2c24e53ae966",
+      "metric": {
+        "triangles": 15465,
+        "lowDot": 26,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7551,
+          "tris": 15147,
+          "open": 0,
+          "multi": 6,
+          "degenerate": 292,
+          "twins": 13
+        },
+        "exact": {
+          "openDirectedEdges": 4,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43423923677307
+      },
+      "baselineMetric": {
+        "triangles": 15111,
+        "lowDot": 14,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7517,
+          "tris": 15111,
+          "open": 8,
+          "multi": 14,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 8,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43418506006266
+      },
+      "surfaceDeviation": {
+        "max": 0.00007056099208278935,
+        "rms": 0.0000011249025069336563,
+        "samples": 8192,
+        "exactBuffers": false
+      }
+    },
+    {
+      "id": "pole-negative",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856812
+      },
+      "rawHash": "b43df39fe66398acc49a1c69f50e4400a7646fe5645d032f31a9c52754e622cd",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": false,
+      "sha256": "bd547d983dac7e13375ea6d0f71c1bd96d4df0a7d0bf562785817fda7f7b1ca3",
+      "metric": {
+        "triangles": 15467,
+        "lowDot": 62,
+        "negativeDot": 62,
+        "minDot": -1,
+        "topo": {
+          "verts": 7541,
+          "tris": 15141,
+          "open": 0,
+          "multi": 20,
+          "degenerate": 312,
+          "twins": 7
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 60,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43423695440549
+      },
+      "baselineMetric": {
+        "triangles": 15111,
+        "lowDot": 14,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7517,
+          "tris": 15111,
+          "open": 8,
+          "multi": 14,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 8,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43418506006266
+      },
+      "surfaceDeviation": {
+        "max": 0.000010836380237485186,
+        "rms": 2.7668113743453686e-7,
+        "samples": 8192,
+        "exactBuffers": false
+      }
+    },
+    {
+      "id": "pole-negative",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856812
+      },
+      "rawHash": "b43df39fe66398acc49a1c69f50e4400a7646fe5645d032f31a9c52754e622cd",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": false,
+      "sha256": "62ce36d3dae2529a1cf024d9f5bb19ad0ab3467c365a169c3d4f4ba43c5a874f",
+      "metric": {
+        "triangles": 15432,
+        "lowDot": 48,
+        "negativeDot": 10,
+        "minDot": -1,
+        "topo": {
+          "verts": 7527,
+          "tris": 15114,
+          "open": 4,
+          "multi": 6,
+          "degenerate": 302,
+          "twins": 8
+        },
+        "exact": {
+          "openDirectedEdges": 7,
+          "multiDirectedEdges": 6,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43427923057129
+      },
+      "baselineMetric": {
+        "triangles": 15111,
+        "lowDot": 14,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7517,
+          "tris": 15111,
+          "open": 8,
+          "multi": 14,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 8,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43418506006266
+      },
+      "surfaceDeviation": {
+        "max": 0.00004080958302520939,
+        "rms": 6.563928814373152e-7,
+        "samples": 8192,
+        "exactBuffers": false
+      }
+    },
+    {
+      "id": "pole-negative",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856812
+      },
+      "rawHash": "b43df39fe66398acc49a1c69f50e4400a7646fe5645d032f31a9c52754e622cd",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": false,
+      "sha256": "06e68888f3722f815186e60e9886eec2f46e9f497109156831af2c24e53ae966",
+      "metric": {
+        "triangles": 15465,
+        "lowDot": 26,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7551,
+          "tris": 15147,
+          "open": 0,
+          "multi": 6,
+          "degenerate": 292,
+          "twins": 13
+        },
+        "exact": {
+          "openDirectedEdges": 4,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43423923677307
+      },
+      "baselineMetric": {
+        "triangles": 15111,
+        "lowDot": 14,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7517,
+          "tris": 15111,
+          "open": 8,
+          "multi": 14,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 8,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43418506006266
+      },
+      "surfaceDeviation": {
+        "max": 0.00007056099208278935,
+        "rms": 0.0000011249025069336563,
+        "samples": 8192,
+        "exactBuffers": false
+      }
+    },
+    {
+      "id": "pole-negative",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856812
+      },
+      "rawHash": "b43df39fe66398acc49a1c69f50e4400a7646fe5645d032f31a9c52754e622cd",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": false,
+      "sha256": "bd547d983dac7e13375ea6d0f71c1bd96d4df0a7d0bf562785817fda7f7b1ca3",
+      "metric": {
+        "triangles": 15467,
+        "lowDot": 62,
+        "negativeDot": 62,
+        "minDot": -1,
+        "topo": {
+          "verts": 7541,
+          "tris": 15141,
+          "open": 0,
+          "multi": 20,
+          "degenerate": 312,
+          "twins": 7
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 60,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43423695440549
+      },
+      "baselineMetric": {
+        "triangles": 15111,
+        "lowDot": 14,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7517,
+          "tris": 15111,
+          "open": 8,
+          "multi": 14,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 8,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43418506006266
+      },
+      "surfaceDeviation": {
+        "max": 0.000010836380237485186,
+        "rms": 2.7668113743453686e-7,
+        "samples": 8192,
+        "exactBuffers": false
+      }
+    },
+    {
+      "id": "pole-negative",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856812
+      },
+      "rawHash": "b43df39fe66398acc49a1c69f50e4400a7646fe5645d032f31a9c52754e622cd",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": false,
+      "sha256": "32ef5fa551a9fa262aab61bb3d3ceeb2e2451c30d1631a817052b7b845e02bc3",
+      "metric": {
+        "triangles": 15098,
+        "lowDot": 44,
+        "negativeDot": 25,
+        "minDot": -1,
+        "topo": {
+          "verts": 7508,
+          "tris": 15098,
+          "open": 0,
+          "multi": 10,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 10,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43430777675378
+      },
+      "baselineMetric": {
+        "triangles": 15111,
+        "lowDot": 14,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7517,
+          "tris": 15111,
+          "open": 8,
+          "multi": 14,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 8,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43418506006266
+      },
+      "surfaceDeviation": {
+        "max": 0.0000030890359782640196,
+        "rms": 3.59754918349677e-8,
+        "samples": 8192,
+        "exactBuffers": false
+      }
+    },
+    {
+      "id": "pole-negative",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856812
+      },
+      "rawHash": "b43df39fe66398acc49a1c69f50e4400a7646fe5645d032f31a9c52754e622cd",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": false,
+      "sha256": "3a3a403f353cefc32d3e519fad0b62415f082868c7d1c1a1641dc2315ccb501b",
+      "metric": {
+        "triangles": 15103,
+        "lowDot": 26,
+        "negativeDot": 11,
+        "minDot": -1,
+        "topo": {
+          "verts": 7512,
+          "tris": 15103,
+          "open": 3,
+          "multi": 10,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 3,
+          "multiDirectedEdges": 10,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43432974409164
+      },
+      "baselineMetric": {
+        "triangles": 15111,
+        "lowDot": 14,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7517,
+          "tris": 15111,
+          "open": 8,
+          "multi": 14,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 8,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43418506006266
+      },
+      "surfaceDeviation": {
+        "max": 0.0000030890359782640196,
+        "rms": 4.531122029453422e-8,
+        "samples": 8192,
+        "exactBuffers": false
+      }
+    },
+    {
+      "id": "pole-negative",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856812
+      },
+      "rawHash": "b43df39fe66398acc49a1c69f50e4400a7646fe5645d032f31a9c52754e622cd",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": true,
+      "sha256": "b5fe26f236bdd37835b87662c983bd37061da7bea2b9349177cae1a662b29a56",
+      "metric": {
+        "triangles": 15111,
+        "lowDot": 14,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7517,
+          "tris": 15111,
+          "open": 8,
+          "multi": 14,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 8,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43418506006266
+      },
+      "baselineMetric": {
+        "triangles": 15111,
+        "lowDot": 14,
+        "negativeDot": 12,
+        "minDot": -1,
+        "topo": {
+          "verts": 7517,
+          "tris": 15111,
+          "open": 8,
+          "multi": 14,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 8,
+          "multiDirectedEdges": 14,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43418506006266
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-neighbor",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856902
+      },
+      "rawHash": "84b7344b9920dfbdc0438ee650eacdb0a2334993d9f3660513544c0469e2c92a",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": true,
+      "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "metric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "baselineMetric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-neighbor",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856902
+      },
+      "rawHash": "84b7344b9920dfbdc0438ee650eacdb0a2334993d9f3660513544c0469e2c92a",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": true,
+      "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "metric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "baselineMetric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-neighbor",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856902
+      },
+      "rawHash": "84b7344b9920dfbdc0438ee650eacdb0a2334993d9f3660513544c0469e2c92a",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": true,
+      "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "metric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "baselineMetric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-neighbor",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856902
+      },
+      "rawHash": "84b7344b9920dfbdc0438ee650eacdb0a2334993d9f3660513544c0469e2c92a",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": true,
+      "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "metric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "baselineMetric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-neighbor",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856902
+      },
+      "rawHash": "84b7344b9920dfbdc0438ee650eacdb0a2334993d9f3660513544c0469e2c92a",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": true,
+      "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "metric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "baselineMetric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-neighbor",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856902
+      },
+      "rawHash": "84b7344b9920dfbdc0438ee650eacdb0a2334993d9f3660513544c0469e2c92a",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": true,
+      "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "metric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "baselineMetric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-neighbor",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856902
+      },
+      "rawHash": "84b7344b9920dfbdc0438ee650eacdb0a2334993d9f3660513544c0469e2c92a",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": true,
+      "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "metric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "baselineMetric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-neighbor",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856902
+      },
+      "rawHash": "84b7344b9920dfbdc0438ee650eacdb0a2334993d9f3660513544c0469e2c92a",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": true,
+      "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "metric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "baselineMetric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-neighbor",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856902
+      },
+      "rawHash": "84b7344b9920dfbdc0438ee650eacdb0a2334993d9f3660513544c0469e2c92a",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": true,
+      "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "metric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "baselineMetric": {
+        "triangles": 14858,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14858,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.435042073817
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-zero",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856912
+      },
+      "rawHash": "17e697e19e8dff24ce5300f372e65188adea06307a8b6de8330bb174698c0c9a",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": true,
+      "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "metric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "baselineMetric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-zero",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856912
+      },
+      "rawHash": "17e697e19e8dff24ce5300f372e65188adea06307a8b6de8330bb174698c0c9a",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": true,
+      "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "metric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "baselineMetric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-zero",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856912
+      },
+      "rawHash": "17e697e19e8dff24ce5300f372e65188adea06307a8b6de8330bb174698c0c9a",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": true,
+      "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "metric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "baselineMetric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-zero",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856912
+      },
+      "rawHash": "17e697e19e8dff24ce5300f372e65188adea06307a8b6de8330bb174698c0c9a",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": true,
+      "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "metric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "baselineMetric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-zero",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856912
+      },
+      "rawHash": "17e697e19e8dff24ce5300f372e65188adea06307a8b6de8330bb174698c0c9a",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": true,
+      "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "metric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "baselineMetric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-zero",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856912
+      },
+      "rawHash": "17e697e19e8dff24ce5300f372e65188adea06307a8b6de8330bb174698c0c9a",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": true,
+      "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "metric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "baselineMetric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-zero",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856912
+      },
+      "rawHash": "17e697e19e8dff24ce5300f372e65188adea06307a8b6de8330bb174698c0c9a",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": true,
+      "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "metric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "baselineMetric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-zero",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856912
+      },
+      "rawHash": "17e697e19e8dff24ce5300f372e65188adea06307a8b6de8330bb174698c0c9a",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": true,
+      "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "metric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "baselineMetric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-zero",
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.4856912
+      },
+      "rawHash": "17e697e19e8dff24ce5300f372e65188adea06307a8b6de8330bb174698c0c9a",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": true,
+      "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "metric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "baselineMetric": {
+        "triangles": 14822,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966595361474404,
+        "topo": {
+          "verts": 7411,
+          "tris": 14822,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 114.43511875440399
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "case-40",
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "rawHash": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": true,
+      "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "baselineMetric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "case-40",
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "rawHash": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": true,
+      "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "baselineMetric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "case-40",
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "rawHash": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+      "shortEdgeScale": 0,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": true,
+      "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "baselineMetric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "case-40",
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "rawHash": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": true,
+      "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "baselineMetric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "case-40",
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "rawHash": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": true,
+      "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "baselineMetric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "case-40",
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "rawHash": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+      "shortEdgeScale": 0.5,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": true,
+      "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "baselineMetric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "case-40",
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "rawHash": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 0,
+      "sameBuffersAsBaseline": true,
+      "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "baselineMetric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "case-40",
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "rawHash": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 0.5,
+      "sameBuffersAsBaseline": true,
+      "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "baselineMetric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "case-40",
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "rawHash": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+      "shortEdgeScale": 1,
+      "splitSearchScale": 1,
+      "sameBuffersAsBaseline": true,
+      "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "metric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "baselineMetric": {
+        "triangles": 6932,
+        "lowDot": 29,
+        "negativeDot": 1,
+        "minDot": -1,
+        "topo": {
+          "verts": 3466,
+          "tris": 6932,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 27930.213059790698
+      },
+      "surfaceDeviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    }
+  ]
+}

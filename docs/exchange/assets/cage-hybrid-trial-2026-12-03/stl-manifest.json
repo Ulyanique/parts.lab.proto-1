@@ -1,0 +1,80 @@
+[
+  {
+    "name": "default-raw",
+    "variant": "hybrid",
+    "params": {},
+    "filename": "default-hybrid-raw.stl"
+  },
+  {
+    "name": "default",
+    "variant": "hybrid",
+    "params": {},
+    "filename": "default-hybrid.stl"
+  },
+  {
+    "name": "8-raw",
+    "variant": "hybrid",
+    "params": {
+      "dm": 202.9013,
+      "Dw": 26.91468,
+      "Z": 23,
+      "heightLimit": 1000
+    },
+    "filename": "8-hybrid-raw.stl"
+  },
+  {
+    "name": "8",
+    "variant": "hybrid",
+    "params": {
+      "dm": 202.9013,
+      "Dw": 26.91468,
+      "Z": 23,
+      "heightLimit": 1000
+    },
+    "filename": "8-hybrid.stl"
+  },
+  {
+    "name": "24-raw",
+    "variant": "hybrid",
+    "params": {
+      "dm": 35.2163,
+      "Dw": 2.75128,
+      "Z": 18,
+      "heightLimit": 1.40864
+    },
+    "filename": "24-hybrid-raw.stl"
+  },
+  {
+    "name": "24",
+    "variant": "hybrid",
+    "params": {
+      "dm": 35.2163,
+      "Dw": 2.75128,
+      "Z": 18,
+      "heightLimit": 1.40864
+    },
+    "filename": "24-hybrid.stl"
+  },
+  {
+    "name": "40-raw",
+    "variant": "hybrid",
+    "params": {
+      "dm": 258.0513,
+      "Dw": 10.08268,
+      "Z": 8,
+      "heightLimit": 1000
+    },
+    "filename": "40-hybrid-raw.stl"
+  },
+  {
+    "name": "40",
+    "variant": "hybrid",
+    "params": {
+      "dm": 258.0513,
+      "Dw": 10.08268,
+      "Z": 8,
+      "heightLimit": 1000
+    },
+    "filename": "40-hybrid.stl"
+  }
+]

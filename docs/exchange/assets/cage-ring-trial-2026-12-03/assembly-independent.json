@@ -1,0 +1,397 @@
+{
+  "controls": "overlap and separation detected; containment intentionally not detected",
+  "results": [
+    {
+      "name": "6000-none",
+      "form": "crown",
+      "surface_contacts": [],
+      "surface_distances": [
+        {
+          "body": "Кольцо внутреннее",
+          "surface_distance_mm": 0.23802181591385707
+        },
+        {
+          "body": "Кольцо наружное",
+          "surface_distance_mm": 0.0911071134070976
+        },
+        {
+          "body": "Шарик 1",
+          "surface_distance_mm": 0.17954138869142636
+        },
+        {
+          "body": "Шарик 2",
+          "surface_distance_mm": 0.17954114102749208
+        },
+        {
+          "body": "Шарик 3",
+          "surface_distance_mm": 0.17954120103358825
+        },
+        {
+          "body": "Шарик 4",
+          "surface_distance_mm": 0.17954122261739688
+        },
+        {
+          "body": "Шарик 5",
+          "surface_distance_mm": 0.17954122261739688
+        },
+        {
+          "body": "Шарик 6",
+          "surface_distance_mm": 0.17954120103358825
+        },
+        {
+          "body": "Шарик 7",
+          "surface_distance_mm": 0.17954114102749208
+        }
+      ],
+      "in_project_contacts": []
+    },
+    {
+      "name": "6000-none",
+      "form": "ring",
+      "surface_contacts": [],
+      "surface_distances": [
+        {
+          "body": "Кольцо внутреннее",
+          "surface_distance_mm": 0.23802181591385707
+        },
+        {
+          "body": "Кольцо наружное",
+          "surface_distance_mm": 0.2380216593716842
+        },
+        {
+          "body": "Шарик 1",
+          "surface_distance_mm": 0.17954138869142636
+        },
+        {
+          "body": "Шарик 2",
+          "surface_distance_mm": 0.17954114102749208
+        },
+        {
+          "body": "Шарик 3",
+          "surface_distance_mm": 0.17954120103358825
+        },
+        {
+          "body": "Шарик 4",
+          "surface_distance_mm": 0.17954121488268404
+        },
+        {
+          "body": "Шарик 5",
+          "surface_distance_mm": 0.17954121488268404
+        },
+        {
+          "body": "Шарик 6",
+          "surface_distance_mm": 0.17954120103358825
+        },
+        {
+          "body": "Шарик 7",
+          "surface_distance_mm": 0.17954114102749208
+        }
+      ],
+      "in_project_contacts": []
+    },
+    {
+      "name": "6000-2rs",
+      "form": "crown",
+      "surface_contacts": [],
+      "surface_distances": [
+        {
+          "body": "Кольцо внутреннее",
+          "surface_distance_mm": 0.23802181591385707
+        },
+        {
+          "body": "Кольцо наружное",
+          "surface_distance_mm": 0.0911071134070976
+        },
+        {
+          "body": "Шарик 1",
+          "surface_distance_mm": 0.17954138869142636
+        },
+        {
+          "body": "Шарик 2",
+          "surface_distance_mm": 0.17954114102749208
+        },
+        {
+          "body": "Шарик 3",
+          "surface_distance_mm": 0.17954120103358825
+        },
+        {
+          "body": "Шарик 4",
+          "surface_distance_mm": 0.17954122261739688
+        },
+        {
+          "body": "Шарик 5",
+          "surface_distance_mm": 0.17954122261739688
+        },
+        {
+          "body": "Шарик 6",
+          "surface_distance_mm": 0.17954120103358825
+        },
+        {
+          "body": "Шарик 7",
+          "surface_distance_mm": 0.17954114102749208
+        },
+        {
+          "body": "Уплотнение верхнее",
+          "surface_distance_mm": 0.40745997428894043
+        },
+        {
+          "body": "Уплотнение нижнее",
+          "surface_distance_mm": 1.7411000728607176
+        }
+      ],
+      "in_project_contacts": []
+    },
+    {
+      "name": "6000-2rs",
+      "form": "ring",
+      "surface_contacts": [],
+      "surface_distances": [
+        {
+          "body": "Кольцо внутреннее",
+          "surface_distance_mm": 0.23802181591385707
+        },
+        {
+          "body": "Кольцо наружное",
+          "surface_distance_mm": 0.2380216593716842
+        },
+        {
+          "body": "Шарик 1",
+          "surface_distance_mm": 0.17954138869142636
+        },
+        {
+          "body": "Шарик 2",
+          "surface_distance_mm": 0.17954114102749208
+        },
+        {
+          "body": "Шарик 3",
+          "surface_distance_mm": 0.17954120103358825
+        },
+        {
+          "body": "Шарик 4",
+          "surface_distance_mm": 0.17954121488268404
+        },
+        {
+          "body": "Шарик 5",
+          "surface_distance_mm": 0.17954121488268404
+        },
+        {
+          "body": "Шарик 6",
+          "surface_distance_mm": 0.17954120103358825
+        },
+        {
+          "body": "Шарик 7",
+          "surface_distance_mm": 0.17954114102749208
+        },
+        {
+          "body": "Уплотнение верхнее",
+          "surface_distance_mm": 0.40745997428894043
+        },
+        {
+          "body": "Уплотнение нижнее",
+          "surface_distance_mm": 1.7411000728607176
+        }
+      ],
+      "in_project_contacts": []
+    },
+    {
+      "name": "6300-2rs",
+      "form": "crown",
+      "surface_contacts": [],
+      "surface_distances": [
+        {
+          "body": "Кольцо внутреннее",
+          "surface_distance_mm": 0.3570075697159722
+        },
+        {
+          "body": "Кольцо наружное",
+          "surface_distance_mm": 0.13548393373370898
+        },
+        {
+          "body": "Шарик 1",
+          "surface_distance_mm": 0.26929323204473793
+        },
+        {
+          "body": "Шарик 2",
+          "surface_distance_mm": 0.2692929431537342
+        },
+        {
+          "body": "Шарик 3",
+          "surface_distance_mm": 0.2692929431537342
+        },
+        {
+          "body": "Шарик 4",
+          "surface_distance_mm": 0.26929323204473793
+        },
+        {
+          "body": "Шарик 5",
+          "surface_distance_mm": 0.2692929431537342
+        },
+        {
+          "body": "Шарик 6",
+          "surface_distance_mm": 0.2692929431537342
+        },
+        {
+          "body": "Уплотнение верхнее",
+          "surface_distance_mm": 0.019999980926513672
+        },
+        {
+          "body": "Уплотнение нижнее",
+          "surface_distance_mm": 1.6468000411987305
+        }
+      ],
+      "in_project_contacts": []
+    },
+    {
+      "name": "6300-2rs",
+      "form": "ring",
+      "surface_contacts": [],
+      "surface_distances": [
+        {
+          "body": "Кольцо внутреннее",
+          "surface_distance_mm": 0.35700799629674795
+        },
+        {
+          "body": "Кольцо наружное",
+          "surface_distance_mm": 0.3570079239593601
+        },
+        {
+          "body": "Шарик 1",
+          "surface_distance_mm": 0.26929323204473793
+        },
+        {
+          "body": "Шарик 2",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 3",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 4",
+          "surface_distance_mm": 0.26929323204473793
+        },
+        {
+          "body": "Шарик 5",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Шарик 6",
+          "surface_distance_mm": 0.26929279464654077
+        },
+        {
+          "body": "Уплотнение верхнее",
+          "surface_distance_mm": 0.019999980926513672
+        },
+        {
+          "body": "Уплотнение нижнее",
+          "surface_distance_mm": 1.6468000411987305
+        }
+      ],
+      "in_project_contacts": []
+    },
+    {
+      "name": "6308-none",
+      "form": "crown",
+      "surface_contacts": [],
+      "surface_distances": [
+        {
+          "body": "Кольцо внутреннее",
+          "surface_distance_mm": 0.7140155123757557
+        },
+        {
+          "body": "Кольцо наружное",
+          "surface_distance_mm": 0.4398310636790455
+        },
+        {
+          "body": "Шарик 1",
+          "surface_distance_mm": 0.5385864640894759
+        },
+        {
+          "body": "Шарик 2",
+          "surface_distance_mm": 0.5385854495311159
+        },
+        {
+          "body": "Шарик 3",
+          "surface_distance_mm": 0.5385861305747103
+        },
+        {
+          "body": "Шарик 4",
+          "surface_distance_mm": 0.5385848803658828
+        },
+        {
+          "body": "Шарик 5",
+          "surface_distance_mm": 0.5385857300446357
+        },
+        {
+          "body": "Шарик 6",
+          "surface_distance_mm": 0.5385857300446357
+        },
+        {
+          "body": "Шарик 7",
+          "surface_distance_mm": 0.5385848803658828
+        },
+        {
+          "body": "Шарик 8",
+          "surface_distance_mm": 0.5385861305747103
+        },
+        {
+          "body": "Шарик 9",
+          "surface_distance_mm": 0.5385854495311159
+        }
+      ],
+      "in_project_contacts": []
+    },
+    {
+      "name": "6308-none",
+      "form": "ring",
+      "surface_contacts": [],
+      "surface_distances": [
+        {
+          "body": "Кольцо внутреннее",
+          "surface_distance_mm": 0.7140157950796994
+        },
+        {
+          "body": "Кольцо наружное",
+          "surface_distance_mm": 0.7140145215995768
+        },
+        {
+          "body": "Шарик 1",
+          "surface_distance_mm": 0.5385864640894759
+        },
+        {
+          "body": "Шарик 2",
+          "surface_distance_mm": 0.5385854495311159
+        },
+        {
+          "body": "Шарик 3",
+          "surface_distance_mm": 0.5385861884061748
+        },
+        {
+          "body": "Шарик 4",
+          "surface_distance_mm": 0.5385850669393029
+        },
+        {
+          "body": "Шарик 5",
+          "surface_distance_mm": 0.5385857300446357
+        },
+        {
+          "body": "Шарик 6",
+          "surface_distance_mm": 0.5385857300446357
+        },
+        {
+          "body": "Шарик 7",
+          "surface_distance_mm": 0.5385850669393029
+        },
+        {
+          "body": "Шарик 8",
+          "surface_distance_mm": 0.5385861884061748
+        },
+        {
+          "body": "Шарик 9",
+          "surface_distance_mm": 0.5385854495311159
+        }
+      ],
+      "in_project_contacts": []
+    }
+  ]
+}

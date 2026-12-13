@@ -1,0 +1,1200 @@
+{
+  "params": {
+    "dm": 258.0513,
+    "Dw": 10.08268,
+    "Z": 8,
+    "heightLimit": 1000
+  },
+  "stages": [
+    {
+      "stage": "base-ring",
+      "file": "base-ring.stl",
+      "sha256": "4d68d298e8e654a4ead3f4d3b52d550ca93db5410bb15eeca41d32aca12e1f3b",
+      "triangles": 768,
+      "runs": [
+        {
+          "start": 0,
+          "end": 768,
+          "kind": "ring",
+          "backside": false
+        }
+      ]
+    },
+    {
+      "stage": "union-web-0",
+      "file": "union-web-0.stl",
+      "sha256": "db62defdf47aef463915abaea34d07589c6cd9b0183879bc669d0ac8cd1e02ae",
+      "triangles": 788,
+      "runs": [
+        {
+          "start": 0,
+          "end": 755,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 755,
+          "end": 788,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        }
+      ]
+    },
+    {
+      "stage": "union-web-1",
+      "file": "union-web-1.stl",
+      "sha256": "51aad8e2ae7c4dd1fa4cb40e9ea4eb5fd1f9523a1c426f274e7650162599b24e",
+      "triangles": 808,
+      "runs": [
+        {
+          "start": 0,
+          "end": 742,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 742,
+          "end": 775,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 775,
+          "end": 808,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        }
+      ]
+    },
+    {
+      "stage": "union-web-2",
+      "file": "union-web-2.stl",
+      "sha256": "ab79dd826f65ffa2f2991518b7802a1e50c3fadf609a831a99cfbe9bd2a3c15a",
+      "triangles": 828,
+      "runs": [
+        {
+          "start": 0,
+          "end": 729,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 729,
+          "end": 762,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 762,
+          "end": 795,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 795,
+          "end": 828,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        }
+      ]
+    },
+    {
+      "stage": "union-web-3",
+      "file": "union-web-3.stl",
+      "sha256": "c1979085766df0a8cae314e5bb8142c49339548753a72b9c864997efcbd4e813",
+      "triangles": 848,
+      "runs": [
+        {
+          "start": 0,
+          "end": 716,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 716,
+          "end": 749,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 749,
+          "end": 782,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 782,
+          "end": 815,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 815,
+          "end": 848,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        }
+      ]
+    },
+    {
+      "stage": "union-web-4",
+      "file": "union-web-4.stl",
+      "sha256": "4fac7ebebb26c0ecbe43680da1af2ae6342b01be44929ed4c1b15342a6da641e",
+      "triangles": 868,
+      "runs": [
+        {
+          "start": 0,
+          "end": 703,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 703,
+          "end": 736,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 736,
+          "end": 769,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 769,
+          "end": 802,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 802,
+          "end": 835,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 835,
+          "end": 868,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        }
+      ]
+    },
+    {
+      "stage": "union-web-5",
+      "file": "union-web-5.stl",
+      "sha256": "375aa179ffe269925f0b31fc43afb37b3f91c0878d24b960ba890f5d1156b64c",
+      "triangles": 886,
+      "runs": [
+        {
+          "start": 0,
+          "end": 689,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 689,
+          "end": 722,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 722,
+          "end": 755,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 755,
+          "end": 788,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 788,
+          "end": 821,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 821,
+          "end": 854,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        },
+        {
+          "start": 854,
+          "end": 886,
+          "kind": "web",
+          "index": 5,
+          "backside": false
+        }
+      ]
+    },
+    {
+      "stage": "union-web-6",
+      "file": "union-web-6.stl",
+      "sha256": "d1e4514a0582d07378300db15153c6c43f822fe9eca957f74f2a11543919d09a",
+      "triangles": 906,
+      "runs": [
+        {
+          "start": 0,
+          "end": 676,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 676,
+          "end": 709,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 709,
+          "end": 742,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 742,
+          "end": 775,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 775,
+          "end": 808,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 808,
+          "end": 841,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        },
+        {
+          "start": 841,
+          "end": 873,
+          "kind": "web",
+          "index": 5,
+          "backside": false
+        },
+        {
+          "start": 873,
+          "end": 906,
+          "kind": "web",
+          "index": 6,
+          "backside": false
+        }
+      ]
+    },
+    {
+      "stage": "union-web-7",
+      "file": "union-web-7.stl",
+      "sha256": "d50c67d970b7d9febb28065cfcb7ad524d5a829dc95cbdc5f23cb035e60cc18c",
+      "triangles": 926,
+      "runs": [
+        {
+          "start": 0,
+          "end": 663,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 663,
+          "end": 696,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 696,
+          "end": 729,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 729,
+          "end": 762,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 762,
+          "end": 795,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 795,
+          "end": 828,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        },
+        {
+          "start": 828,
+          "end": 860,
+          "kind": "web",
+          "index": 5,
+          "backside": false
+        },
+        {
+          "start": 860,
+          "end": 893,
+          "kind": "web",
+          "index": 6,
+          "backside": false
+        },
+        {
+          "start": 893,
+          "end": 926,
+          "kind": "web",
+          "index": 7,
+          "backside": false
+        }
+      ]
+    },
+    {
+      "stage": "subtract-pocket-0",
+      "file": "subtract-pocket-0.stl",
+      "sha256": "446a65350f48944a6af6f3cb97d1b6cdd95b19e88e12eae5f0fc460a996add1e",
+      "triangles": 1678,
+      "runs": [
+        {
+          "start": 0,
+          "end": 814,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 814,
+          "end": 847,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 847,
+          "end": 880,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 880,
+          "end": 913,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 913,
+          "end": 946,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 946,
+          "end": 979,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        },
+        {
+          "start": 979,
+          "end": 1011,
+          "kind": "web",
+          "index": 5,
+          "backside": false
+        },
+        {
+          "start": 1011,
+          "end": 1044,
+          "kind": "web",
+          "index": 6,
+          "backside": false
+        },
+        {
+          "start": 1044,
+          "end": 1077,
+          "kind": "web",
+          "index": 7,
+          "backside": false
+        },
+        {
+          "start": 1077,
+          "end": 1678,
+          "kind": "pocket",
+          "index": 0,
+          "backside": true
+        }
+      ]
+    },
+    {
+      "stage": "subtract-pocket-1",
+      "file": "subtract-pocket-1.stl",
+      "sha256": "513d6ab979ea9467e804634a6c9f528fcef0d162a7bf082e411a4b97f4e954ac",
+      "triangles": 2430,
+      "runs": [
+        {
+          "start": 0,
+          "end": 965,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 965,
+          "end": 998,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 998,
+          "end": 1031,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 1031,
+          "end": 1064,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 1064,
+          "end": 1097,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 1097,
+          "end": 1130,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        },
+        {
+          "start": 1130,
+          "end": 1162,
+          "kind": "web",
+          "index": 5,
+          "backside": false
+        },
+        {
+          "start": 1162,
+          "end": 1195,
+          "kind": "web",
+          "index": 6,
+          "backside": false
+        },
+        {
+          "start": 1195,
+          "end": 1228,
+          "kind": "web",
+          "index": 7,
+          "backside": false
+        },
+        {
+          "start": 1228,
+          "end": 1829,
+          "kind": "pocket",
+          "index": 0,
+          "backside": true
+        },
+        {
+          "start": 1829,
+          "end": 2430,
+          "kind": "pocket",
+          "index": 1,
+          "backside": true
+        }
+      ]
+    },
+    {
+      "stage": "subtract-pocket-2",
+      "file": "subtract-pocket-2.stl",
+      "sha256": "360c359d81af17ca4d1c66b0634a49478368c34f12227e481cf27d3859ce982c",
+      "triangles": 3182,
+      "runs": [
+        {
+          "start": 0,
+          "end": 1116,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 1116,
+          "end": 1149,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 1149,
+          "end": 1182,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 1182,
+          "end": 1215,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 1215,
+          "end": 1248,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 1248,
+          "end": 1281,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        },
+        {
+          "start": 1281,
+          "end": 1313,
+          "kind": "web",
+          "index": 5,
+          "backside": false
+        },
+        {
+          "start": 1313,
+          "end": 1346,
+          "kind": "web",
+          "index": 6,
+          "backside": false
+        },
+        {
+          "start": 1346,
+          "end": 1379,
+          "kind": "web",
+          "index": 7,
+          "backside": false
+        },
+        {
+          "start": 1379,
+          "end": 1980,
+          "kind": "pocket",
+          "index": 0,
+          "backside": true
+        },
+        {
+          "start": 1980,
+          "end": 2581,
+          "kind": "pocket",
+          "index": 1,
+          "backside": true
+        },
+        {
+          "start": 2581,
+          "end": 3182,
+          "kind": "pocket",
+          "index": 2,
+          "backside": true
+        }
+      ]
+    },
+    {
+      "stage": "subtract-pocket-3",
+      "file": "subtract-pocket-3.stl",
+      "sha256": "8df46d6c4513388f0925c380dd21f34574afdeb37645d0e2122a6e7b6ef74a92",
+      "triangles": 3934,
+      "runs": [
+        {
+          "start": 0,
+          "end": 1267,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 1267,
+          "end": 1300,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 1300,
+          "end": 1333,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 1333,
+          "end": 1366,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 1366,
+          "end": 1399,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 1399,
+          "end": 1432,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        },
+        {
+          "start": 1432,
+          "end": 1464,
+          "kind": "web",
+          "index": 5,
+          "backside": false
+        },
+        {
+          "start": 1464,
+          "end": 1497,
+          "kind": "web",
+          "index": 6,
+          "backside": false
+        },
+        {
+          "start": 1497,
+          "end": 1530,
+          "kind": "web",
+          "index": 7,
+          "backside": false
+        },
+        {
+          "start": 1530,
+          "end": 2131,
+          "kind": "pocket",
+          "index": 0,
+          "backside": true
+        },
+        {
+          "start": 2131,
+          "end": 2732,
+          "kind": "pocket",
+          "index": 1,
+          "backside": true
+        },
+        {
+          "start": 2732,
+          "end": 3333,
+          "kind": "pocket",
+          "index": 2,
+          "backside": true
+        },
+        {
+          "start": 3333,
+          "end": 3934,
+          "kind": "pocket",
+          "index": 3,
+          "backside": true
+        }
+      ]
+    },
+    {
+      "stage": "subtract-pocket-4",
+      "file": "subtract-pocket-4.stl",
+      "sha256": "0994450612e17a075666cefbcef9248867de3ca3897c62b9513aadf41cd1aa70",
+      "triangles": 4686,
+      "runs": [
+        {
+          "start": 0,
+          "end": 1418,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 1418,
+          "end": 1451,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 1451,
+          "end": 1484,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 1484,
+          "end": 1517,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 1517,
+          "end": 1550,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 1550,
+          "end": 1583,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        },
+        {
+          "start": 1583,
+          "end": 1615,
+          "kind": "web",
+          "index": 5,
+          "backside": false
+        },
+        {
+          "start": 1615,
+          "end": 1648,
+          "kind": "web",
+          "index": 6,
+          "backside": false
+        },
+        {
+          "start": 1648,
+          "end": 1681,
+          "kind": "web",
+          "index": 7,
+          "backside": false
+        },
+        {
+          "start": 1681,
+          "end": 2282,
+          "kind": "pocket",
+          "index": 0,
+          "backside": true
+        },
+        {
+          "start": 2282,
+          "end": 2883,
+          "kind": "pocket",
+          "index": 1,
+          "backside": true
+        },
+        {
+          "start": 2883,
+          "end": 3484,
+          "kind": "pocket",
+          "index": 2,
+          "backside": true
+        },
+        {
+          "start": 3484,
+          "end": 4085,
+          "kind": "pocket",
+          "index": 3,
+          "backside": true
+        },
+        {
+          "start": 4085,
+          "end": 4686,
+          "kind": "pocket",
+          "index": 4,
+          "backside": true
+        }
+      ]
+    },
+    {
+      "stage": "subtract-pocket-5",
+      "file": "subtract-pocket-5.stl",
+      "sha256": "50cfa9223e62c71e9bb299ecff88ecdec3424da9c4f30cbf0b60e29ca54d1c04",
+      "triangles": 5438,
+      "runs": [
+        {
+          "start": 0,
+          "end": 1569,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 1569,
+          "end": 1602,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 1602,
+          "end": 1635,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 1635,
+          "end": 1668,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 1668,
+          "end": 1701,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 1701,
+          "end": 1734,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        },
+        {
+          "start": 1734,
+          "end": 1766,
+          "kind": "web",
+          "index": 5,
+          "backside": false
+        },
+        {
+          "start": 1766,
+          "end": 1799,
+          "kind": "web",
+          "index": 6,
+          "backside": false
+        },
+        {
+          "start": 1799,
+          "end": 1832,
+          "kind": "web",
+          "index": 7,
+          "backside": false
+        },
+        {
+          "start": 1832,
+          "end": 2433,
+          "kind": "pocket",
+          "index": 0,
+          "backside": true
+        },
+        {
+          "start": 2433,
+          "end": 3034,
+          "kind": "pocket",
+          "index": 1,
+          "backside": true
+        },
+        {
+          "start": 3034,
+          "end": 3635,
+          "kind": "pocket",
+          "index": 2,
+          "backside": true
+        },
+        {
+          "start": 3635,
+          "end": 4236,
+          "kind": "pocket",
+          "index": 3,
+          "backside": true
+        },
+        {
+          "start": 4236,
+          "end": 4837,
+          "kind": "pocket",
+          "index": 4,
+          "backside": true
+        },
+        {
+          "start": 4837,
+          "end": 5438,
+          "kind": "pocket",
+          "index": 5,
+          "backside": true
+        }
+      ]
+    },
+    {
+      "stage": "subtract-pocket-6",
+      "file": "subtract-pocket-6.stl",
+      "sha256": "7a8ece0330943c9491f4c418e59adb23dca668e2b360a2bd73c73d30afc5072d",
+      "triangles": 6190,
+      "runs": [
+        {
+          "start": 0,
+          "end": 1720,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 1720,
+          "end": 1753,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 1753,
+          "end": 1786,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 1786,
+          "end": 1819,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 1819,
+          "end": 1852,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 1852,
+          "end": 1885,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        },
+        {
+          "start": 1885,
+          "end": 1917,
+          "kind": "web",
+          "index": 5,
+          "backside": false
+        },
+        {
+          "start": 1917,
+          "end": 1950,
+          "kind": "web",
+          "index": 6,
+          "backside": false
+        },
+        {
+          "start": 1950,
+          "end": 1983,
+          "kind": "web",
+          "index": 7,
+          "backside": false
+        },
+        {
+          "start": 1983,
+          "end": 2584,
+          "kind": "pocket",
+          "index": 0,
+          "backside": true
+        },
+        {
+          "start": 2584,
+          "end": 3185,
+          "kind": "pocket",
+          "index": 1,
+          "backside": true
+        },
+        {
+          "start": 3185,
+          "end": 3786,
+          "kind": "pocket",
+          "index": 2,
+          "backside": true
+        },
+        {
+          "start": 3786,
+          "end": 4387,
+          "kind": "pocket",
+          "index": 3,
+          "backside": true
+        },
+        {
+          "start": 4387,
+          "end": 4988,
+          "kind": "pocket",
+          "index": 4,
+          "backside": true
+        },
+        {
+          "start": 4988,
+          "end": 5589,
+          "kind": "pocket",
+          "index": 5,
+          "backside": true
+        },
+        {
+          "start": 5589,
+          "end": 6190,
+          "kind": "pocket",
+          "index": 6,
+          "backside": true
+        }
+      ]
+    },
+    {
+      "stage": "subtract-pocket-7",
+      "file": "subtract-pocket-7.stl",
+      "sha256": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+      "triangles": 6942,
+      "runs": [
+        {
+          "start": 0,
+          "end": 1871,
+          "kind": "ring",
+          "backside": false
+        },
+        {
+          "start": 1871,
+          "end": 1904,
+          "kind": "web",
+          "index": 0,
+          "backside": false
+        },
+        {
+          "start": 1904,
+          "end": 1937,
+          "kind": "web",
+          "index": 1,
+          "backside": false
+        },
+        {
+          "start": 1937,
+          "end": 1970,
+          "kind": "web",
+          "index": 2,
+          "backside": false
+        },
+        {
+          "start": 1970,
+          "end": 2003,
+          "kind": "web",
+          "index": 3,
+          "backside": false
+        },
+        {
+          "start": 2003,
+          "end": 2036,
+          "kind": "web",
+          "index": 4,
+          "backside": false
+        },
+        {
+          "start": 2036,
+          "end": 2068,
+          "kind": "web",
+          "index": 5,
+          "backside": false
+        },
+        {
+          "start": 2068,
+          "end": 2101,
+          "kind": "web",
+          "index": 6,
+          "backside": false
+        },
+        {
+          "start": 2101,
+          "end": 2134,
+          "kind": "web",
+          "index": 7,
+          "backside": false
+        },
+        {
+          "start": 2134,
+          "end": 2735,
+          "kind": "pocket",
+          "index": 0,
+          "backside": true
+        },
+        {
+          "start": 2735,
+          "end": 3336,
+          "kind": "pocket",
+          "index": 1,
+          "backside": true
+        },
+        {
+          "start": 3336,
+          "end": 3937,
+          "kind": "pocket",
+          "index": 2,
+          "backside": true
+        },
+        {
+          "start": 3937,
+          "end": 4538,
+          "kind": "pocket",
+          "index": 3,
+          "backside": true
+        },
+        {
+          "start": 4538,
+          "end": 5139,
+          "kind": "pocket",
+          "index": 4,
+          "backside": true
+        },
+        {
+          "start": 5139,
+          "end": 5740,
+          "kind": "pocket",
+          "index": 5,
+          "backside": true
+        },
+        {
+          "start": 5740,
+          "end": 6341,
+          "kind": "pocket",
+          "index": 6,
+          "backside": true
+        },
+        {
+          "start": 6341,
+          "end": 6942,
+          "kind": "pocket",
+          "index": 7,
+          "backside": true
+        }
+      ]
+    }
+  ]
+}

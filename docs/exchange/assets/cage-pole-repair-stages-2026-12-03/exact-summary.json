@@ -1,0 +1,118 @@
+{
+  "stages": [
+    {
+      "stage": "raw",
+      "source_faces": 16602,
+      "excluded_degenerate_faces": 16,
+      "filtered_faces": 16586,
+      "candidate_pairs": 75098,
+      "counts": {
+        "disjoint": 75098
+      },
+      "fcl_pairs": 0,
+      "exact_only": 0,
+      "fcl_only": 0,
+      "coordinate_distinct_contact_pairs": 0
+    },
+    {
+      "stage": "initial-weld",
+      "source_faces": 15311,
+      "excluded_degenerate_faces": 0,
+      "filtered_faces": 15311,
+      "candidate_pairs": 41987,
+      "counts": {
+        "disjoint": 41972,
+        "noncoplanar_boundary_segment": 4,
+        "point_contact": 11
+      },
+      "fcl_pairs": 15,
+      "exact_only": 0,
+      "fcl_only": 0,
+      "coordinate_distinct_contact_pairs": 15
+    },
+    {
+      "stage": "short-edge-collapse",
+      "source_faces": 15022,
+      "excluded_degenerate_faces": 0,
+      "filtered_faces": 15022,
+      "candidate_pairs": 36312,
+      "counts": {
+        "coplanar_area_overlap": 2,
+        "disjoint": 36259,
+        "noncoplanar_boundary_segment": 6,
+        "point_contact": 45
+      },
+      "fcl_pairs": 53,
+      "exact_only": 0,
+      "fcl_only": 0,
+      "coordinate_distinct_contact_pairs": 53
+    },
+    {
+      "stage": "edge-split",
+      "source_faces": 15113,
+      "excluded_degenerate_faces": 2,
+      "filtered_faces": 15111,
+      "candidate_pairs": 37639,
+      "counts": {
+        "coplanar_area_overlap": 2,
+        "disjoint": 37567,
+        "noncoplanar_boundary_segment": 8,
+        "noncoplanar_interior_segment": 1,
+        "point_contact": 61
+      },
+      "fcl_pairs": 72,
+      "exact_only": 0,
+      "fcl_only": 0,
+      "coordinate_distinct_contact_pairs": 72
+    },
+    {
+      "stage": "final",
+      "source_faces": 15111,
+      "excluded_degenerate_faces": 0,
+      "filtered_faces": 15111,
+      "candidate_pairs": 37605,
+      "counts": {
+        "coplanar_area_overlap": 2,
+        "disjoint": 37539,
+        "noncoplanar_boundary_segment": 8,
+        "noncoplanar_interior_segment": 1,
+        "point_contact": 55
+      },
+      "fcl_pairs": 66,
+      "exact_only": 0,
+      "fcl_only": 0,
+      "coordinate_distinct_contact_pairs": 66
+    }
+  ],
+  "consecutive_coordinate_comparisons": [
+    {
+      "from": "raw",
+      "to": "initial-weld",
+      "same_coordinate_pairs": 0,
+      "only_from": 0,
+      "only_to": 15
+    },
+    {
+      "from": "initial-weld",
+      "to": "short-edge-collapse",
+      "same_coordinate_pairs": 0,
+      "only_from": 15,
+      "only_to": 53
+    },
+    {
+      "from": "short-edge-collapse",
+      "to": "edge-split",
+      "same_coordinate_pairs": 40,
+      "only_from": 13,
+      "only_to": 32
+    },
+    {
+      "from": "edge-split",
+      "to": "final",
+      "same_coordinate_pairs": 66,
+      "only_from": 6,
+      "only_to": 0
+    }
+  ],
+  "limitations": "Removed only exactly zero-area Float32 triangles, excluded pairs sharing any vertex. Not all potential contacts, not proof of solid intersection or identity/causality; different triangulations may describe the same contact."
+}

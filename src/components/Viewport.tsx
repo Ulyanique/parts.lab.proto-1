@@ -6,12 +6,13 @@ interface Props {
   result: BuildResult | null;
   keepView: boolean;
   wire: boolean;
+  ao: boolean;
   section: { on: boolean; axis: SectionAxis; t: number };
   explode: number;
   onStage: (s: Stage | null) => void;
 }
 
-export default function Viewport({ result, keepView, wire, section, explode, onStage }: Props) {
+export default function Viewport({ result, keepView, wire, ao, section, explode, onStage }: Props) {
   const host = useRef<HTMLDivElement>(null);
   const stage = useRef<Stage | null>(null);
 
@@ -37,6 +38,7 @@ export default function Viewport({ result, keepView, wire, section, explode, onS
   }, [result]);
 
   useEffect(() => { stage.current?.setWireframe(wire); }, [wire, result]);
+  useEffect(() => { stage.current?.setAO(ao); }, [ao]);
   useEffect(() => { stage.current?.setSection(section.on, section.axis, section.t); }, [section.on, section.axis, section.t, result]);
   useEffect(() => { stage.current?.setExplode(explode); }, [explode]);
 

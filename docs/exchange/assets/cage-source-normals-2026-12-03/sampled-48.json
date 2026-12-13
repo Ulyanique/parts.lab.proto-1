@@ -1,0 +1,947 @@
+{
+  "seed": "0x51a7c0de",
+  "summary": {
+    "ok": 37,
+    "bothDisconnected": 8,
+    "defects": 3,
+    "mismatches": 0
+  },
+  "cases": [
+    {
+      "i": 0,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 9.87207
+      },
+      "oldError": "Error: Сепаратор: сетка распалась на 6 компонентов (проверка по вершинам).",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "status": "both-disconnected"
+    },
+    {
+      "i": 1,
+      "params": {
+        "dm": 69.3418,
+        "Dw": 3.94289,
+        "Z": 22,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 7110,
+        "tris": 14220,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9958838790579305,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 2,
+      "params": {
+        "dm": 137.3518,
+        "Dw": 11.99968,
+        "Z": 11,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 3407,
+        "tris": 6814,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9962915857914084,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 3,
+      "params": {
+        "dm": 205.1433,
+        "Dw": 22.89195,
+        "Z": 17,
+        "heightLimit": 13.89589
+      },
+      "topology": {
+        "verts": 5942,
+        "tris": 11884,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9960545367668695,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 4,
+      "params": {
+        "dm": 254.904,
+        "Dw": 2.10628,
+        "Z": 6,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 1530,
+        "tris": 3060,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9978158121009313,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 5,
+      "params": {
+        "dm": 178.9529,
+        "Dw": 1.58485,
+        "Z": 15,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 3232,
+        "tris": 6464,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9806717225633863,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 6,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 4.48892
+      },
+      "oldError": "Error: Сепаратор: сетка распалась на 19 компонентов (проверка по вершинам).",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "status": "both-disconnected"
+    },
+    {
+      "i": 7,
+      "params": {
+        "dm": 253.0825,
+        "Dw": 20.52711,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 1792,
+        "tris": 3584,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9978257778970676,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 8,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 8851,
+        "tris": 17702,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9972455842042435,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 9,
+      "params": {
+        "dm": 252.2539,
+        "Dw": 27.58415,
+        "Z": 24,
+        "heightLimit": 16.14682
+      },
+      "topology": {
+        "verts": 8584,
+        "tris": 17168,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9978199045443517,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 10,
+      "params": {
+        "dm": 250.8929,
+        "Dw": 11.20482,
+        "Z": 22,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 7122,
+        "tris": 14244,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9961632732652665,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 11,
+      "params": {
+        "dm": 27.0739,
+        "Dw": 3.72632,
+        "Z": 5,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 1257,
+        "tris": 2514,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9974327579205006,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 12,
+      "params": {
+        "dm": 124.7073,
+        "Dw": 6.24058,
+        "Z": 11,
+        "heightLimit": 3.55067
+      },
+      "topology": {
+        "verts": 2529,
+        "tris": 5058,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9960679669973954,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 13,
+      "params": {
+        "dm": 127.7311,
+        "Dw": 3.80133,
+        "Z": 20,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 6146,
+        "tris": 12292,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9960699196492323,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 14,
+      "params": {
+        "dm": 95.4474,
+        "Dw": 11.30652,
+        "Z": 5,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 1266,
+        "tris": 2532,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9975207304741454,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 15,
+      "params": {
+        "dm": 296.1162,
+        "Dw": 1.79391,
+        "Z": 23,
+        "heightLimit": 1.05958
+      },
+      "topology": {
+        "verts": 4765,
+        "tris": 9530,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9918447872902458,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 16,
+      "params": {
+        "dm": 178.6912,
+        "Dw": 26.32258,
+        "Z": 13,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 4454,
+        "tris": 8908,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9969021429301913,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 17,
+      "params": {
+        "dm": 39.8782,
+        "Dw": 4.60822,
+        "Z": 20,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 6897,
+        "tris": 13794,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": -1,
+      "lowDotTriangles": 4,
+      "status": "defect"
+    },
+    {
+      "i": 18,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.18018
+      },
+      "oldError": "Error: Сепаратор: сетка распалась на 17 компонентов (проверка по вершинам).",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "status": "both-disconnected"
+    },
+    {
+      "i": 19,
+      "params": {
+        "dm": 115.7293,
+        "Dw": 23.42327,
+        "Z": 12,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 4216,
+        "tris": 8432,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9962271122555102,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 20,
+      "params": {
+        "dm": 224.6112,
+        "Dw": 18.54254,
+        "Z": 24,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 8048,
+        "tris": 16096,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9964028179178932,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 21,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.21234
+      },
+      "oldError": "Error: Сепаратор: сетка распалась на 9 компонентов (проверка по вершинам).",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "status": "both-disconnected"
+    },
+    {
+      "i": 22,
+      "params": {
+        "dm": 120.0339,
+        "Dw": 9.03514,
+        "Z": 17,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 5472,
+        "tris": 10944,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9965317128905335,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 23,
+      "params": {
+        "dm": 232.3312,
+        "Dw": 17.70335,
+        "Z": 18,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 5766,
+        "tris": 11532,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9966378008709841,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 24,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.40864
+      },
+      "oldError": "Error: Сепаратор: сетка распалась на 18 компонентов (проверка по вершинам).",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "status": "both-disconnected"
+    },
+    {
+      "i": 25,
+      "params": {
+        "dm": 274.7338,
+        "Dw": 10.39391,
+        "Z": 20,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 6152,
+        "tris": 12304,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9961592717801604,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 26,
+      "params": {
+        "dm": 107.2936,
+        "Dw": 12.99156,
+        "Z": 15,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 5098,
+        "tris": 10196,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9968947605907819,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 27,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.56208
+      },
+      "oldError": "Error: Сепаратор: сетка распалась на 8 компонентов (проверка по вершинам).",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "status": "both-disconnected"
+    },
+    {
+      "i": 28,
+      "params": {
+        "dm": 152.4082,
+        "Dw": 15.16791,
+        "Z": 13,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 4146,
+        "tris": 8292,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.997478324004901,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 29,
+      "params": {
+        "dm": 298.7745,
+        "Dw": 19.5182,
+        "Z": 22,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 7076,
+        "tris": 14152,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.996710877205059,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 30,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.79495
+      },
+      "oldError": "Error: Сепаратор: сетка распалась на 10 компонентов (проверка по вершинам).",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "status": "both-disconnected"
+    },
+    {
+      "i": 31,
+      "params": {
+        "dm": 230.8357,
+        "Dw": 16.80615,
+        "Z": 10,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 2777,
+        "tris": 5554,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9969645297677452,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 32,
+      "params": {
+        "dm": 147.0644,
+        "Dw": 5.12746,
+        "Z": 15,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 3941,
+        "tris": 7882,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.996372069834462,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 33,
+      "params": {
+        "dm": 108.4102,
+        "Dw": 8.94617,
+        "Z": 22,
+        "heightLimit": 4.90477
+      },
+      "topology": {
+        "verts": 7408,
+        "tris": 14816,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9962333631306067,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 34,
+      "params": {
+        "dm": 254.5814,
+        "Dw": 23.02674,
+        "Z": 13,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 4144,
+        "tris": 8288,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9974553513254028,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 35,
+      "params": {
+        "dm": 187.3267,
+        "Dw": 23.2886,
+        "Z": 6,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 1480,
+        "tris": 2960,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0,
+      "lowDotTriangles": 2,
+      "status": "defect"
+    },
+    {
+      "i": 36,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.77368
+      },
+      "oldError": "Error: Сепаратор: сетка распалась на 20 компонентов (проверка по вершинам).",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "status": "both-disconnected"
+    },
+    {
+      "i": 37,
+      "params": {
+        "dm": 108.4472,
+        "Dw": 21.6399,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 5500,
+        "tris": 11000,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9963725642361394,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 38,
+      "params": {
+        "dm": 154.1414,
+        "Dw": 22.04775,
+        "Z": 21,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 8278,
+        "tris": 16556,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9940416968033312,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 39,
+      "params": {
+        "dm": 194.9965,
+        "Dw": 18.34803,
+        "Z": 22,
+        "heightLimit": 9.6613
+      },
+      "topology": {
+        "verts": 8538,
+        "tris": 17164,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9964629187349638,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 40,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 1848,
+        "tris": 3696,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 1.7213135380766127e-7,
+      "lowDotTriangles": 22,
+      "status": "defect"
+    },
+    {
+      "i": 41,
+      "params": {
+        "dm": 249.2893,
+        "Dw": 17.23419,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 4275,
+        "tris": 8550,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9964597515746183,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 42,
+      "params": {
+        "dm": 238.9836,
+        "Dw": 26.87374,
+        "Z": 21,
+        "heightLimit": 15.72721
+      },
+      "topology": {
+        "verts": 7204,
+        "tris": 14408,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9964288435000641,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 43,
+      "params": {
+        "dm": 216.9294,
+        "Dw": 23.71536,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 4487,
+        "tris": 8974,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9971915776635805,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 44,
+      "params": {
+        "dm": 292.6019,
+        "Dw": 3.46827,
+        "Z": 23,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 4764,
+        "tris": 9528,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.986801381588127,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 45,
+      "params": {
+        "dm": 112.3005,
+        "Dw": 2.91581,
+        "Z": 23,
+        "heightLimit": 1.59736
+      },
+      "topology": {
+        "verts": 7120,
+        "tris": 14240,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.943498291780918,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 46,
+      "params": {
+        "dm": 205.1226,
+        "Dw": 14.14216,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 4325,
+        "tris": 8650,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9958289069073684,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    },
+    {
+      "i": 47,
+      "params": {
+        "dm": 273.3229,
+        "Dw": 13.55857,
+        "Z": 24,
+        "heightLimit": 1000
+      },
+      "topology": {
+        "verts": 7832,
+        "tris": 15664,
+        "open": 0,
+        "multi": 0,
+        "degenerate": 0,
+        "twins": 0
+      },
+      "differentPositions": 0,
+      "normalFaceDotMin": 0.9963714451068069,
+      "lowDotTriangles": 0,
+      "status": "ok"
+    }
+  ]
+}

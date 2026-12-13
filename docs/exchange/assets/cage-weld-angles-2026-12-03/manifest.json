@@ -1,0 +1,49 @@
+{
+  "params": {
+    "dm": 124.7073,
+    "Dw": 6.24058,
+    "Z": 11,
+    "heightLimit": 3.55067
+  },
+  "viewport": "900x900",
+  "threshold": 0.05,
+  "browser": "158.0.8127.0",
+  "counts": [
+    {
+      "shading": "normal",
+      "reference": "guard90",
+      "variant": "guard60",
+      "changed": 0,
+      "width": 900,
+      "height": 900,
+      "rgbaIdentical": true
+    },
+    {
+      "shading": "normal",
+      "reference": "guard90",
+      "variant": "guard30",
+      "changed": 0,
+      "width": 900,
+      "height": 900,
+      "rgbaIdentical": true
+    },
+    {
+      "shading": "lit",
+      "reference": "guard90",
+      "variant": "guard60",
+      "changed": 0,
+      "width": 900,
+      "height": 900,
+      "rgbaIdentical": true
+    },
+    {
+      "shading": "lit",
+      "reference": "guard90",
+      "variant": "guard30",
+      "changed": 0,
+      "width": 900,
+      "height": 900,
+      "rgbaIdentical": true
+    }
+  ]
+}

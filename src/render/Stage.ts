@@ -1,7 +1,9 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import type { BuildResult } from "../engine/types";
-import { assignBoxUV, getMaterial, makeEnvironment } from "./materials";
+import { getMaterial, makeEnvironment } from "./materials";
+import { AmbientOcclusion } from "./ambientOcclusion";
+import { fitDistance } from "./cameraFit";
 
 interface Item {
   mesh: THREE.Mesh;
@@ -33,6 +35,8 @@ export class Stage {
   wire = false;
   section = { on: false, axis: "y" as SectionAxis, t: 0 };
   plane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 0);
+  private ao: AmbientOcclusion | null = null;
+  private aoEnabled = false;
   private raf = 0;
   private disposed = false;
   private env: THREE.WebGLRenderTarget;
@@ -44,8 +48,8 @@ export class Stage {
     const r = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
     r.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     r.outputColorSpace = THREE.SRGBColorSpace;
-    r.toneMapping = THREE.ACESFilmicToneMapping;
-    r.toneMappingExposure = 1.05;
+    r.toneMapping = THREE.NeutralToneMapping;
+    r.toneMappingExposure = 1.0;
     r.shadowMap.enabled = true;
     r.shadowMap.type = THREE.PCFSoftShadowMap;
     r.localClippingEnabled = true;
@@ -71,13 +75,13 @@ export class Stage {
     this.holder.add(this.model);
     this.scene.add(this.holder);
 
-    this.key = new THREE.DirectionalLight(0xfff3e4, 2.4);
+    this.key = new THREE.DirectionalLight(0xfff4e6, 1.5);
     this.key.castShadow = true;
     this.key.shadow.mapSize.set(2048, 2048);
     this.key.shadow.radius = 5;
     this.key.shadow.blurSamples = 16;
     this.scene.add(this.key, this.key.target);
-    this.fill = new THREE.DirectionalLight(0xdbe8ff, 0.5);
+    this.fill = new THREE.DirectionalLight(0xe8f0ff, 0.5);
     this.scene.add(this.fill, this.fill.target);
 
     const gm = new THREE.ShadowMaterial({ opacity: 0.55 });
@@ -121,15 +125,25 @@ export class Stage {
     this.raf = 0;
     // update() при затухании движения вызывает событие change → следующий кадр
     this.controls.update();
-    this.renderer.render(this.scene, this.camera);
+    this.render();
   };
 
   resize() {
     const w = this.el.clientWidth || 1, h = this.el.clientHeight || 1;
     this.renderer.setSize(w, h, false);
+    this.ao?.setSize(w, h);
     this.renderer.domElement.style.width = "100%";
     this.renderer.domElement.style.height = "100%";
+    const previousAspect = this.camera.aspect;
     this.camera.aspect = w / h;
+    if (this.items.length && previousAspect !== this.camera.aspect) {
+      // Сохраняем относительный масштаб пользователя при изменении доступного угла обзора.
+      const ratio = fitDistance(this.radius, this.camera.fov, this.camera.aspect) / fitDistance(this.radius, this.camera.fov, previousAspect);
+      this.camera.position.sub(this.controls.target).multiplyScalar(ratio).add(this.controls.target);
+      this.controls.maxDistance = Math.max(this.radius * 14, fitDistance(this.radius, this.camera.fov, this.camera.aspect) * 1.5);
+      this.camera.far = Math.max(this.radius * 80, this.controls.maxDistance * 2);
+      this.controls.update();
+    }
     this.camera.updateProjectionMatrix();
     this.request();
   }
@@ -154,7 +168,6 @@ export class Stage {
     this.mats.clear();
     const prevR = this.radius;
     for (const b of res.bodies) {
-      assignBoxUV(b.geo, 14);
       const mat = getMaterial(b.material);
       this.mats.add(mat);
       const mesh = new THREE.Mesh(b.geo, mat);
@@ -180,6 +193,7 @@ export class Stage {
     const sz = box.getSize(new THREE.Vector3());
     this.size = Math.max(sz.x, sz.y, sz.z);
     this.radius = box.getBoundingSphere(new THREE.Sphere()).radius;
+    this.ao?.setRadius(this.radius);
     this.applyMatrices(this.explodeF);
     this.holder.updateMatrixWorld(true);
 
@@ -202,7 +216,7 @@ export class Stage {
 
     if (!keepView) {
       const dir = new THREE.Vector3(0.8, 0.5, 1.0).normalize();
-      const dist = (R / Math.sin(THREE.MathUtils.degToRad(this.camera.fov / 2))) * 1.05;
+      const dist = fitDistance(R, this.camera.fov, this.camera.aspect);
       this.camera.position.copy(this.center).addScaledVector(dir, dist);
     } else {
       const off = this.camera.position.clone().sub(this.controls.target);
@@ -211,10 +225,10 @@ export class Stage {
     }
     this.controls.target.copy(this.center);
     this.camera.near = R * 0.02;
-    this.camera.far = R * 80;
-    this.camera.updateProjectionMatrix();
     this.controls.minDistance = R * 0.4;
-    this.controls.maxDistance = R * 14;
+    this.controls.maxDistance = Math.max(R * 14, fitDistance(R, this.camera.fov, this.camera.aspect) * 1.5);
+    this.camera.far = Math.max(R * 80, this.controls.maxDistance * 2);
+    this.camera.updateProjectionMatrix();
     this.controls.update();
 
     this.applyWire();
@@ -224,7 +238,7 @@ export class Stage {
 
   resetView() {
     const dir = new THREE.Vector3(0.8, 0.5, 1.0).normalize();
-    const dist = (this.radius / Math.sin(THREE.MathUtils.degToRad(this.camera.fov / 2))) * 1.05;
+    const dist = fitDistance(this.radius, this.camera.fov, this.camera.aspect);
     this.camera.position.copy(this.center).addScaledVector(dir, dist);
     this.controls.target.copy(this.center);
     this.controls.update();
@@ -280,8 +294,24 @@ export class Stage {
     for (const it of this.items) it.cap.visible = on;
   }
 
+  setAO(enabled: boolean) {
+    this.aoEnabled = enabled;
+    if (enabled && !this.ao) {
+      this.ao = new AmbientOcclusion(this.renderer, this.scene, this.camera, [this.ground, this.blob]);
+      this.ao.setSize(this.el.clientWidth || 1, this.el.clientHeight || 1);
+      this.ao.setRadius(this.radius);
+    }
+    this.request();
+  }
+
+  private render() {
+    // GTAO создаёт отдельный буфер глубины без clipping/wireframe: для этих режимов используем прямой рендер.
+    if (this.aoEnabled && !this.section.on && !this.wire && this.ao) this.ao.render();
+    else this.renderer.render(this.scene, this.camera);
+  }
+
   snapshot(): string {
-    this.renderer.render(this.scene, this.camera);
+    this.render();
     return this.renderer.domElement.toDataURL("image/png");
   }
 
@@ -295,6 +325,8 @@ export class Stage {
     this.clear();
     this.scene.environment = null;
     this.env.dispose();
+    this.ao?.dispose();
+    this.ao = null;
     for (const m of this.mats) m.dispose();
     this.mats.clear();
     this.capMat.dispose();

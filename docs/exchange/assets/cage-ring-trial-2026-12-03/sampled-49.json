@@ -1,0 +1,4428 @@
+{
+  "seed": "0x51a7c0de",
+  "caveat": "Separate shape trial; ball-center distance is unsigned, not proof of clearance or containment. Surface deviations are sampled, not Hausdorff.",
+  "results": [
+    {
+      "i": -1,
+      "params": {},
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 5632,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9684615688390721,
+            "topo": {
+              "verts": 2816,
+              "tris": 5632,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 677.4931173349229
+          },
+          "bbox": {
+            "min": [
+              -17.781940460205078,
+              -17.781940460205078,
+              -2.3813998699188232
+            ],
+            "max": [
+              17.781940460205078,
+              17.781940460205078,
+              4.604040145874023
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.2992228270634958
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 6800,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9958191791030193,
+            "topo": {
+              "verts": 3400,
+              "tris": 6800,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 735.3925469302434
+          },
+          "bbox": {
+            "min": [
+              -17.781940460205078,
+              -17.781940460205078,
+              -2.3814001083374023
+            ],
+            "max": [
+              17.781940460205078,
+              17.781940460205078,
+              4.604040145874023
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.2992227931833171
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 0.8561237476958912,
+        "rms": 0.18879052483298264,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 0,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 9.87207
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 1618,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9962836293505364,
+            "topo": {
+              "verts": 821,
+              "tris": 1618,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 6,
+            "signedVolume": 39588.29727304545
+          },
+          "bbox": {
+            "min": [
+              -102.95795440673828,
+              -96.356689453125,
+              -6.0367889404296875
+            ],
+            "max": [
+              102.95795440673828,
+              96.356689453125,
+              9.8720703125
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.7770850503724844
+        },
+        {
+          "form": "ring",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 3980,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.997522528129416,
+            "topo": {
+              "verts": 2002,
+              "tris": 3980,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 6,
+            "signedVolume": 39620.574215731074
+          },
+          "bbox": {
+            "min": [
+              -96.23456573486328,
+              -96.356689453125,
+              -6.0367889404296875
+            ],
+            "max": [
+              96.23456573486328,
+              96.356689453125,
+              9.8720703125
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.7585208810110178
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 8.363173960054851,
+        "rms": 2.806969596030404,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 1,
+      "params": {
+        "dm": 69.3418,
+        "Dw": 3.94289,
+        "Z": 22,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 14220,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9958838790579305,
+            "topo": {
+              "verts": 7110,
+              "tris": 14220,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 494.912594570212
+          },
+          "bbox": {
+            "min": [
+              -35.249393463134766,
+              -35.183475494384766,
+              -1.1828670501708984
+            ],
+            "max": [
+              35.249393463134766,
+              35.183475494384766,
+              2.2868762016296387
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.14862607519169546
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 17504,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9964421533642529,
+            "topo": {
+              "verts": 8752,
+              "tris": 17504,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 511.6789797161506
+          },
+          "bbox": {
+            "min": [
+              -35.183475494384766,
+              -35.183475494384766,
+              -1.1828670501708984
+            ],
+            "max": [
+              35.183475494384766,
+              35.183475494384766,
+              2.2868762016296387
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.14862570247125428
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 0.4411090062085121,
+        "rms": 0.10078643711135446,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 2,
+      "params": {
+        "dm": 137.3518,
+        "Dw": 11.99968,
+        "Z": 11,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 6814,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9962915857914084,
+            "topo": {
+              "verts": 3407,
+              "tris": 6814,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 10445.039492058138
+          },
+          "bbox": {
+            "min": [
+              -70.23585510253906,
+              -71.45841979980469,
+              -3.5999038219451904
+            ],
+            "max": [
+              71.22630310058594,
+              71.45841979980469,
+              6.959814548492432
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.45232614875063604
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 9138,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9965223650460963,
+            "topo": {
+              "verts": 4569,
+              "tris": 9138,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 10503.592129026038
+          },
+          "bbox": {
+            "min": [
+              -70.23585510253906,
+              -70.23585510253906,
+              -3.5999040603637695
+            ],
+            "max": [
+              70.23585510253906,
+              70.23585510253906,
+              6.959814548492432
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.45232605165459283
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.678459570613391,
+        "rms": 0.4400648770850626,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 3,
+      "params": {
+        "dm": 205.1433,
+        "Dw": 22.89195,
+        "Z": 17,
+        "heightLimit": 13.89589
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 11884,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9960545367668695,
+            "topo": {
+              "verts": 5942,
+              "tris": 11884,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 34471.63990516288
+          },
+          "bbox": {
+            "min": [
+              -105.54759979248047,
+              -105.79021453857422,
+              -6.867585182189941
+            ],
+            "max": [
+              105.54759979248047,
+              105.79021453857422,
+              13.277331352233887
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8629070914894541
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 13678,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9964082645480586,
+            "topo": {
+              "verts": 6839,
+              "tris": 13678,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 37485.310061837095
+          },
+          "bbox": {
+            "min": [
+              -105.54759979248047,
+              -105.54759979248047,
+              -6.867585182189941
+            ],
+            "max": [
+              105.54759979248047,
+              105.54759979248047,
+              13.277331352233887
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8629090958398997
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.8087232907613124,
+        "rms": 0.5714228510297826,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 4,
+      "params": {
+        "dm": 254.904,
+        "Dw": 2.10628,
+        "Z": 6,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 3060,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9978158121009313,
+            "topo": {
+              "verts": 1530,
+              "tris": 3060,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 890.6345763086777
+          },
+          "bbox": {
+            "min": [
+              -143.45408630371094,
+              -127.72581481933594,
+              -0.631883978843689
+            ],
+            "max": [
+              143.45408630371094,
+              127.72581481933594,
+              1.2216423749923706
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.08133816153777951
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 5264,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9966094111444987,
+            "topo": {
+              "verts": 2632,
+              "tris": 5264,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 801.3584547932164
+          },
+          "bbox": {
+            "min": [
+              -127.72581481933594,
+              -127.72581481933594,
+              -0.631883978843689
+            ],
+            "max": [
+              127.72581481933594,
+              127.72581481933594,
+              1.2216423749923706
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.07939381545385404
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 15.948290128999037,
+        "rms": 1.8449779922072973,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 5,
+      "params": {
+        "dm": 178.9529,
+        "Dw": 1.58485,
+        "Z": 15,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 6464,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9806717225633863,
+            "topo": {
+              "verts": 3232,
+              "tris": 6464,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 338.5117010945864
+          },
+          "bbox": {
+            "min": [
+              -89.68247985839844,
+              -91.06721496582031,
+              -0.47545498609542847
+            ],
+            "max": [
+              91.45419311523438,
+              91.06721496582031,
+              0.9192129969596863
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.06120118627327531
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 12084,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9806717225633863,
+            "topo": {
+              "verts": 6042,
+              "tris": 12084,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 311.24536713114867
+          },
+          "bbox": {
+            "min": [
+              -89.68247985839844,
+              -89.68247985839844,
+              -0.47545498609542847
+            ],
+            "max": [
+              89.68247985839844,
+              89.68247985839844,
+              0.9192129969596863
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.05973855954374063
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.824914133368209,
+        "rms": 0.44033088947243915,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 6,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 4.48892
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 7770,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967794215654493,
+            "topo": {
+              "verts": 3923,
+              "tris": 7770,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 19,
+            "signedVolume": 4084.6356688350434
+          },
+          "bbox": {
+            "min": [
+              -65.82593536376953,
+              -66.08430480957031,
+              -2.8951919078826904
+            ],
+            "max": [
+              65.8912582397461,
+              66.08430480957031,
+              4.545800685882568
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.3637790472267577
+        },
+        {
+          "form": "ring",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 10802,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.996673374846546,
+            "topo": {
+              "verts": 5439,
+              "tris": 10802,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 19,
+            "signedVolume": 4338.060478373968
+          },
+          "bbox": {
+            "min": [
+              -65.82593536376953,
+              -65.82593536376953,
+              -2.8951919078826904
+            ],
+            "max": [
+              65.75251007080078,
+              65.82593536376953,
+              4.545800685882568
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.3637796533108686
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.1040767758414407,
+        "rms": 0.26729271461445375,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 7,
+      "params": {
+        "dm": 253.0825,
+        "Dw": 20.52711,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 3584,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9978257778970676,
+            "topo": {
+              "verts": 1792,
+              "tris": 3584,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 65318.413407469176
+          },
+          "bbox": {
+            "min": [
+              -134.46311950683594,
+              -134.46311950683594,
+              -6.158132553100586
+            ],
+            "max": [
+              134.46311950683594,
+              134.46311950683594,
+              11.905723571777344
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.7927043087276786
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 6800,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9969158710228408,
+            "topo": {
+              "verts": 3400,
+              "tris": 6800,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 63118.767676929034
+          },
+          "bbox": {
+            "min": [
+              -129.20977783203125,
+              -129.20977783203125,
+              -6.158133029937744
+            ],
+            "max": [
+              129.20977783203125,
+              129.20977783203125,
+              11.905723571777344
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.7737663261075571
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 6.408865671383925,
+        "rms": 1.8714127860494674,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 8,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 17702,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9972455842042435,
+            "topo": {
+              "verts": 8851,
+              "tris": 17702,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 17606.66567491214
+          },
+          "bbox": {
+            "min": [
+              -104.9495620727539,
+              -104.9495620727539,
+              -8.074403762817383
+            ],
+            "max": [
+              104.9495620727539,
+              104.9495620727539,
+              15.610514640808105
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 1.0170670670206725
+        },
+        {
+          "form": "ring",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 17572,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967524961447275,
+            "topo": {
+              "verts": 8826,
+              "tris": 17572,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 21,
+            "signedVolume": 19065.96845756127
+          },
+          "bbox": {
+            "min": [
+              -104.9495620727539,
+              -104.9495620727539,
+              -8.074403762817383
+            ],
+            "max": [
+              104.9495620727539,
+              104.9495620727539,
+              15.610514640808105
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 1.017094297453557
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.5371936162312831,
+        "rms": 0.20309560011906486,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 9,
+      "params": {
+        "dm": 252.2539,
+        "Dw": 27.58415,
+        "Z": 24,
+        "heightLimit": 16.14682
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 17168,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9978199045443517,
+            "topo": {
+              "verts": 8584,
+              "tris": 17168,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 34376.13738996136
+          },
+          "bbox": {
+            "min": [
+              -129.712890625,
+              -129.712890625,
+              -8.27524471282959
+            ],
+            "max": [
+              129.712890625,
+              129.712890625,
+              15.998806953430176
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 1.0397826659389615
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 18704,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9975230868486535,
+            "topo": {
+              "verts": 9352,
+              "tris": 18704,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 39725.182700044665
+          },
+          "bbox": {
+            "min": [
+              -129.712890625,
+              -129.712890625,
+              -8.27524471282959
+            ],
+            "max": [
+              129.712890625,
+              129.712890625,
+              15.998806953430176
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 1.0397826659389615
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.878281593322754,
+        "rms": 0.5119979737822253,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 10,
+      "params": {
+        "dm": 250.8929,
+        "Dw": 11.20482,
+        "Z": 22,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 14244,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9961632732652665,
+            "topo": {
+              "verts": 7122,
+              "tris": 14244,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 16320.174446942101
+          },
+          "bbox": {
+            "min": [
+              -127.36346435546875,
+              -126.903076171875,
+              -3.3614461421966553
+            ],
+            "max": [
+              127.36346435546875,
+              126.903076171875,
+              6.498795509338379
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.42236031662055584
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 17592,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9960731722205449,
+            "topo": {
+              "verts": 8796,
+              "tris": 17592,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 16598.2619046163
+          },
+          "bbox": {
+            "min": [
+              -126.903076171875,
+              -126.903076171875,
+              -3.361445903778076
+            ],
+            "max": [
+              126.903076171875,
+              126.903076171875,
+              6.498795509338379
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.4223619761510289
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.3457826896922633,
+        "rms": 0.3241609003886647,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 11,
+      "params": {
+        "dm": 27.0739,
+        "Dw": 3.72632,
+        "Z": 5,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 2514,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9974327579205006,
+            "topo": {
+              "verts": 1257,
+              "tris": 2514,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 229.76050867617914
+          },
+          "bbox": {
+            "min": [
+              -14.021371841430664,
+              -15.387718200683594,
+              -1.1178960800170898
+            ],
+            "max": [
+              15.247807502746582,
+              15.387718200683594,
+              2.1612656116485596
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.1439011535704251
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 4576,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9968505935714358,
+            "topo": {
+              "verts": 2288,
+              "tris": 4576,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 219.61154339655573
+          },
+          "bbox": {
+            "min": [
+              -14.021371841430664,
+              -14.021371841430664,
+              -1.1178959608078003
+            ],
+            "max": [
+              14.021371841430664,
+              14.021371841430664,
+              2.1612656116485596
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.14046359762020733
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.6547074432565045,
+        "rms": 0.4870549884986179,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 12,
+      "params": {
+        "dm": 124.7073,
+        "Dw": 6.24058,
+        "Z": 11,
+        "heightLimit": 3.55067
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 5058,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9960679669973954,
+            "topo": {
+              "verts": 2529,
+              "tris": 5058,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 3015.0777924998724
+          },
+          "bbox": {
+            "min": [
+              -63.16492462158203,
+              -64.61229705810547,
+              -1.8721740245819092
+            ],
+            "max": [
+              64.74435424804688,
+              64.61229705810547,
+              3.5506699085235596
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.2402390146434339
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 9144,
+            "lowDot": 1,
+            "negativeDot": 1,
+            "minDot": -0.19655476213678552,
+            "topo": {
+              "verts": 4572,
+              "tris": 9144,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 2924.094495995399
+          },
+          "bbox": {
+            "min": [
+              -63.16492462158203,
+              -63.16492462158203,
+              -1.8721740245819092
+            ],
+            "max": [
+              63.16492462158203,
+              63.16492462158203,
+              3.5506699085235596
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.23523790854746274
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.8223693098049527,
+        "rms": 0.5459342035882412,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 13,
+      "params": {
+        "dm": 127.7311,
+        "Dw": 3.80133,
+        "Z": 20,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 12292,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9960699196492323,
+            "topo": {
+              "verts": 6146,
+              "tris": 12292,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 1124.8802844851714
+          },
+          "bbox": {
+            "min": [
+              -64.83937072753906,
+              -64.83937072753906,
+              -1.1403990983963013
+            ],
+            "max": [
+              64.83937072753906,
+              64.83937072753906,
+              2.2047715187072754
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.1432907215040422
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 16056,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.995861161524256,
+            "topo": {
+              "verts": 8028,
+              "tris": 16056,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 1111.8348976871296
+          },
+          "bbox": {
+            "min": [
+              -64.35972595214844,
+              -64.35972595214844,
+              -1.1403989791870117
+            ],
+            "max": [
+              64.35972595214844,
+              64.35972595214844,
+              2.2047715187072754
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.1432907215040422
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 0.6098773447751227,
+        "rms": 0.17867048035653862,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 14,
+      "params": {
+        "dm": 95.4474,
+        "Dw": 11.30652,
+        "Z": 5,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 2532,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9975207304741454,
+            "topo": {
+              "verts": 1266,
+              "tris": 2532,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 7764.398194874366
+          },
+          "bbox": {
+            "min": [
+              -49.193546295166016,
+              -54.30497360229492,
+              -3.391956090927124
+            ],
+            "max": [
+              54.10065460205078,
+              54.30497360229492,
+              6.55778169631958
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.43662935060175556
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 4574,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967355191725279,
+            "topo": {
+              "verts": 2287,
+              "tris": 4574,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 7356.215033000257
+          },
+          "bbox": {
+            "min": [
+              -49.193546295166016,
+              -49.193546295166016,
+              -3.391956090927124
+            ],
+            "max": [
+              49.193546295166016,
+              49.193546295166016,
+              6.55778169631958
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.4261988246473134
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 6.256155648860596,
+        "rms": 1.8827541067809201,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 15,
+      "params": {
+        "dm": 296.1162,
+        "Dw": 1.79391,
+        "Z": 23,
+        "heightLimit": 1.05958
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 9530,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9918447872902458,
+            "topo": {
+              "verts": 4765,
+              "tris": 9530,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 711.6766329541806
+          },
+          "bbox": {
+            "min": [
+              -148.2913055419922,
+              -149.2644805908203,
+              -0.5381730198860168
+            ],
+            "max": [
+              149.54173278808594,
+              149.2644805908203,
+              1.0404678583145142
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.06927176733557383
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 18232,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9918447872902458,
+            "topo": {
+              "verts": 9116,
+              "tris": 18232,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 658.6972175512311
+          },
+          "bbox": {
+            "min": [
+              -148.2913055419922,
+              -148.2913055419922,
+              -0.5381730198860168
+            ],
+            "max": [
+              148.2913055419922,
+              148.2913055419922,
+              1.0404678583145142
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.06761665571297126
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.3504400085676762,
+        "rms": 0.3854693211559825,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 16,
+      "params": {
+        "dm": 178.6912,
+        "Dw": 26.32258,
+        "Z": 13,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 8908,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9969021429301913,
+            "topo": {
+              "verts": 4454,
+              "tris": 8908,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 39229.80142662229
+          },
+          "bbox": {
+            "min": [
+              -92.76753234863281,
+              -93.10728454589844,
+              -7.896773815155029
+            ],
+            "max": [
+              92.76753234863281,
+              93.10728454589844,
+              15.267096519470215
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.9922282637241757
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 10682,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9969561571157315,
+            "topo": {
+              "verts": 5341,
+              "tris": 10682,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 42722.884208997224
+          },
+          "bbox": {
+            "min": [
+              -92.76753234863281,
+              -92.76753234863281,
+              -7.896773815155029
+            ],
+            "max": [
+              92.76753234863281,
+              92.76753234863281,
+              15.267096519470215
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.9922282637241757
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 3.2731409072875977,
+        "rms": 0.5891563704271536,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 17,
+      "params": {
+        "dm": 39.8782,
+        "Dw": 4.60822,
+        "Z": 20,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 13794,
+            "lowDot": 4,
+            "negativeDot": 4,
+            "minDot": -1,
+            "topo": {
+              "verts": 6897,
+              "tris": 13794,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 197.23125563853773
+          },
+          "bbox": {
+            "min": [
+              -20.53816795349121,
+              -20.53816795349121,
+              -1.3824659585952759
+            ],
+            "max": [
+              20.53816795349121,
+              20.53816795349121,
+              2.6727676391601562
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.17370663035383993
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 15976,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967055993205547,
+            "topo": {
+              "verts": 7988,
+              "tris": 15976,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 226.9477137464921
+          },
+          "bbox": {
+            "min": [
+              -20.53816795349121,
+              -20.53816795349121,
+              -1.3824659585952759
+            ],
+            "max": [
+              20.53816795349121,
+              20.53816795349121,
+              2.6727676391601562
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.17370663035383993
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 0.554476970730369,
+        "rms": 0.10775400745090791,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 18,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.18018
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 9256,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9960769687536362,
+            "topo": {
+              "verts": 4662,
+              "tris": 9256,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 17,
+            "signedVolume": 15338.72093704329
+          },
+          "bbox": {
+            "min": [
+              -86.89762878417969,
+              -87.11912536621094,
+              -5.519141674041748
+            ],
+            "max": [
+              86.79863739013672,
+              87.11912536621094,
+              9.180179595947266
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6934767673553175
+        },
+        {
+          "form": "ring",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 11064,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9964012914737915,
+            "topo": {
+              "verts": 5566,
+              "tris": 11064,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 17,
+            "signedVolume": 16930.0374257022
+          },
+          "bbox": {
+            "min": [
+              -86.89762878417969,
+              -86.89762878417969,
+              -5.519142150878906
+            ],
+            "max": [
+              86.79863739013672,
+              86.89762878417969,
+              9.180179595947266
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6934785750437928
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.265813754863653,
+        "rms": 0.44791438401602207,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 19,
+      "params": {
+        "dm": 115.7293,
+        "Dw": 23.42327,
+        "Z": 12,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 8432,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9962271122555102,
+            "topo": {
+              "verts": 4216,
+              "tris": 8432,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 13178.433394741774
+          },
+          "bbox": {
+            "min": [
+              -60.90967559814453,
+              -60.90967559814453,
+              -7.026981353759766
+            ],
+            "max": [
+              60.90967559814453,
+              60.90967559814453,
+              13.58549690246582
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8829399228304737
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 10024,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9961170432352859,
+            "topo": {
+              "verts": 5012,
+              "tris": 10024,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 15532.363093748747
+          },
+          "bbox": {
+            "min": [
+              -60.90967559814453,
+              -60.90967559814453,
+              -7.026980876922607
+            ],
+            "max": [
+              60.90967559814453,
+              60.90967559814453,
+              13.58549690246582
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8829393992475403
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.947289043430441,
+        "rms": 0.5342322423036001,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 20,
+      "params": {
+        "dm": 224.6112,
+        "Dw": 18.54254,
+        "Z": 24,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 16096,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9964028179178932,
+            "topo": {
+              "verts": 8048,
+              "tris": 16096,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 23383.74448029441
+          },
+          "bbox": {
+            "min": [
+              -114.71613311767578,
+              -114.71613311767578,
+              -5.5627617835998535
+            ],
+            "max": [
+              114.71613311767578,
+              114.71613311767578,
+              10.75467300415039
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6989571776578529
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 18800,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.996871937495396,
+            "topo": {
+              "verts": 9400,
+              "tris": 18800,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 25665.47090981124
+          },
+          "bbox": {
+            "min": [
+              -114.71613311767578,
+              -114.71613311767578,
+              -5.5627617835998535
+            ],
+            "max": [
+              114.71613311767578,
+              114.71613311767578,
+              10.75467300415039
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6989593504029852
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.2171739933991503,
+        "rms": 0.4223827603503432,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 21,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.21234
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 4042,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9962041415919889,
+            "topo": {
+              "verts": 2039,
+              "tris": 4042,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 9,
+            "signedVolume": 62.29583024073425
+          },
+          "bbox": {
+            "min": [
+              -9.873900413513184,
+              -9.873900413513184,
+              -1.4694240093231201
+            ],
+            "max": [
+              9.803739547729492,
+              9.873900413513184,
+              2.3120975494384766
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.1846330768029314
+        },
+        {
+          "form": "ring",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 5532,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9960353955867971,
+            "topo": {
+              "verts": 2784,
+              "tris": 5532,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 9,
+            "signedVolume": 78.56033845422043
+          },
+          "bbox": {
+            "min": [
+              -9.873900413513184,
+              -9.873900413513184,
+              -1.4694240093231201
+            ],
+            "max": [
+              9.803739547729492,
+              9.873900413513184,
+              2.3120975494384766
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.18463308068017747
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 0.6158057053883872,
+        "rms": 0.1396019498734511,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 22,
+      "params": {
+        "dm": 120.0339,
+        "Dw": 9.03514,
+        "Z": 17,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 10944,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9965317128905335,
+            "topo": {
+              "verts": 5472,
+              "tris": 10944,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 4444.029444520038
+          },
+          "bbox": {
+            "min": [
+              -61.1915168762207,
+              -61.53701400756836,
+              -2.7105419635772705
+            ],
+            "max": [
+              61.35749816894531,
+              61.53701400756836,
+              5.240381240844727
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.34057798581087706
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 13682,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9966651011405165,
+            "topo": {
+              "verts": 6841,
+              "tris": 13682,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 4596.054599607338
+          },
+          "bbox": {
+            "min": [
+              -61.1915168762207,
+              -61.1915168762207,
+              -2.7105419635772705
+            ],
+            "max": [
+              61.1915168762207,
+              61.1915168762207,
+              5.240381240844727
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.3405774649983817
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.1164421240488691,
+        "rms": 0.22585828337056593,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 23,
+      "params": {
+        "dm": 232.3312,
+        "Dw": 17.70335,
+        "Z": 18,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 11532,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9966378008709841,
+            "topo": {
+              "verts": 5766,
+              "tris": 11532,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 31554.698750142117
+          },
+          "bbox": {
+            "min": [
+              -118.65084075927734,
+              -118.46703338623047,
+              -5.311005115509033
+            ],
+            "max": [
+              118.65084075927734,
+              118.46703338623047,
+              10.267943382263184
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6673244060642194
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 14400,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9966714691724501,
+            "topo": {
+              "verts": 7200,
+              "tris": 14400,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 32848.64465719244
+          },
+          "bbox": {
+            "min": [
+              -118.46703338623047,
+              -118.46703338623047,
+              -5.311005115509033
+            ],
+            "max": [
+              118.46703338623047,
+              118.46703338623047,
+              10.267943382263184
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6673248810502805
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.1350154876708984,
+        "rms": 0.4296822904060492,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 24,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.40864
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 9552,
+            "lowDot": 4,
+            "negativeDot": 4,
+            "minDot": -0.9503166826595772,
+            "topo": {
+              "verts": 4812,
+              "tris": 9552,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 18,
+            "signedVolume": 98.78288750164049
+          },
+          "bbox": {
+            "min": [
+              -17.987653732299805,
+              -17.965816497802734,
+              -0.8253840208053589
+            ],
+            "max": [
+              17.987653732299805,
+              17.965816497802734,
+              1.4086400270462036
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.10370908997367656
+        },
+        {
+          "form": "ring",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 12384,
+            "lowDot": 2,
+            "negativeDot": 2,
+            "minDot": -0.9503166826595772,
+            "topo": {
+              "verts": 6228,
+              "tris": 12384,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 18,
+            "signedVolume": 104.10101890743621
+          },
+          "bbox": {
+            "min": [
+              -17.955888748168945,
+              -17.965816497802734,
+              -0.8253840208053589
+            ],
+            "max": [
+              17.955888748168945,
+              17.965816497802734,
+              1.4086400270462036
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.10370912759262718
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 0.329102505510492,
+        "rms": 0.07373206797072995,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 25,
+      "params": {
+        "dm": 274.7338,
+        "Dw": 10.39391,
+        "Z": 20,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 12304,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9961592717801604,
+            "topo": {
+              "verts": 6152,
+              "tris": 12304,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 16926.57220496318
+          },
+          "bbox": {
+            "min": [
+              -139.57275390625,
+              -139.57275390625,
+              -3.1181728839874268
+            ],
+            "max": [
+              139.57275390625,
+              139.57275390625,
+              6.028467655181885
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.39179401397768654
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 16080,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.995858349849856,
+            "topo": {
+              "verts": 8040,
+              "tris": 16080,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 16945.596811821288
+          },
+          "bbox": {
+            "min": [
+              -138.71810913085938,
+              -138.71810913085938,
+              -3.1181728839874268
+            ],
+            "max": [
+              138.71810913085938,
+              138.71810913085938,
+              6.028467655181885
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.39179352451285077
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.3716316669858182,
+        "rms": 0.3747113530050683,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 26,
+      "params": {
+        "dm": 107.2936,
+        "Dw": 12.99156,
+        "Z": 15,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 10196,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9968947605907819,
+            "topo": {
+              "verts": 5098,
+              "tris": 10196,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 6119.406328632644
+          },
+          "bbox": {
+            "min": [
+              -55.33570098876953,
+              -55.52803039550781,
+              -3.897467851638794
+            ],
+            "max": [
+              55.33570098876953,
+              55.52803039550781,
+              7.535104751586914
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.48971603533142716
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 12164,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967012551008978,
+            "topo": {
+              "verts": 6082,
+              "tris": 12164,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 6598.881869116965
+          },
+          "bbox": {
+            "min": [
+              -55.33570098876953,
+              -55.33570098876953,
+              -3.897468090057373
+            ],
+            "max": [
+              55.33570098876953,
+              55.33570098876953,
+              7.535104751586914
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.48971603533142716
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.5633045371662033,
+        "rms": 0.33336769851220666,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 27,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.56208
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 2008,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9794527349229118,
+            "topo": {
+              "verts": 1020,
+              "tris": 2008,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 8,
+            "signedVolume": 1027.4459330452992
+          },
+          "bbox": {
+            "min": [
+              -85.06024932861328,
+              -85.06024932861328,
+              -0.9781500101089478
+            ],
+            "max": [
+              85.06024932861328,
+              85.06024932861328,
+              1.5620800256729126
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.12613145690175087
+        },
+        {
+          "form": "ring",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 5000,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.996607730008305,
+            "topo": {
+              "verts": 2516,
+              "tris": 5000,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 8,
+            "signedVolume": 1020.8561222500359
+          },
+          "bbox": {
+            "min": [
+              -79.8050308227539,
+              -79.8050308227539,
+              -0.9781500101089478
+            ],
+            "max": [
+              79.8050308227539,
+              79.8050308227539,
+              1.5620800256729126
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.12290239609575626
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 5.335812300720673,
+        "rms": 1.201151950598594,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 28,
+      "params": {
+        "dm": 152.4082,
+        "Dw": 15.16791,
+        "Z": 13,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 8292,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.997478324004901,
+            "topo": {
+              "verts": 4146,
+              "tris": 8292,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 15826.768495650953
+          },
+          "bbox": {
+            "min": [
+              -78.1759262084961,
+              -78.91154479980469,
+              -4.550373077392578
+            ],
+            "max": [
+              78.49644470214844,
+              78.91154479980469,
+              8.797388076782227
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.5717523261146624
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 10638,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9963321829862665,
+            "topo": {
+              "verts": 5319,
+              "tris": 10638,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 16348.261836955267
+          },
+          "bbox": {
+            "min": [
+              -78.1759262084961,
+              -78.1759262084961,
+              -4.550373077392578
+            ],
+            "max": [
+              78.1759262084961,
+              78.1759262084961,
+              8.797388076782227
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.5717532892262494
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.799514214536013,
+        "rms": 0.4056384791282443,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 29,
+      "params": {
+        "dm": 298.7745,
+        "Dw": 19.5182,
+        "Z": 22,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 14152,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.996710877205059,
+            "topo": {
+              "verts": 7076,
+              "tris": 14152,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 47672.05894350431
+          },
+          "bbox": {
+            "min": [
+              -152.0253143310547,
+              -151.92462158203125,
+              -5.855459690093994
+            ],
+            "max": [
+              152.0253143310547,
+              151.92462158203125,
+              11.320555686950684
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.7357342018298283
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 17500,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967759661980453,
+            "topo": {
+              "verts": 8750,
+              "tris": 17500,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 49895.01162182233
+          },
+          "bbox": {
+            "min": [
+              -151.92462158203125,
+              -151.92462158203125,
+              -5.855460166931152
+            ],
+            "max": [
+              151.92462158203125,
+              151.92462158203125,
+              11.320555686950684
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.7357348512942767
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.1659469604492188,
+        "rms": 0.4726937504450328,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 30,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.79495
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 3238,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9979523207073339,
+            "topo": {
+              "verts": 1639,
+              "tris": 3238,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 10,
+            "signedVolume": 4765.909830262186
+          },
+          "bbox": {
+            "min": [
+              -129.56280517578125,
+              -124.49322509765625,
+              -1.6570920944213867
+            ],
+            "max": [
+              129.56280517578125,
+              124.49322509765625,
+              2.794950008392334
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.21330851499176617
+        },
+        {
+          "form": "ring",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 7072,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9960660016068185,
+            "topo": {
+              "verts": 3556,
+              "tris": 7072,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 10,
+            "signedVolume": 4643.595428404043
+          },
+          "bbox": {
+            "min": [
+              -124.46855926513672,
+              -124.49322509765625,
+              -1.6570919752120972
+            ],
+            "max": [
+              124.46855926513672,
+              124.49322509765625,
+              2.794950008392334
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.20821069603923448
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 5.201511742083583,
+        "rms": 1.5260652068298348,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 31,
+      "params": {
+        "dm": 230.8357,
+        "Dw": 16.80615,
+        "Z": 10,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 5554,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9969645297677452,
+            "topo": {
+              "verts": 2777,
+              "tris": 5554,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 38252.290812565865
+          },
+          "bbox": {
+            "min": [
+              -120.45489501953125,
+              -117.60264587402344,
+              -5.041844844818115
+            ],
+            "max": [
+              120.45489501953125,
+              117.60264587402344,
+              9.747567176818848
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6335067339515312
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 8344,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9966943663398522,
+            "topo": {
+              "verts": 4172,
+              "tris": 8344,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 37585.50779541633
+          },
+          "bbox": {
+            "min": [
+              -117.60264587402344,
+              -117.60264587402344,
+              -5.041844844818115
+            ],
+            "max": [
+              117.60264587402344,
+              117.60264587402344,
+              9.747567176818848
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6335060624497508
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 3.628026626268584,
+        "rms": 1.036668591565514,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 32,
+      "params": {
+        "dm": 147.0644,
+        "Dw": 5.12746,
+        "Z": 15,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 7882,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.996372069834462,
+            "topo": {
+              "verts": 3941,
+              "tris": 7882,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 2448.46625050414
+          },
+          "bbox": {
+            "min": [
+              -74.19876861572266,
+              -75.13410949707031,
+              -1.5382379293441772
+            ],
+            "max": [
+              75.24626922607422,
+              75.13410949707031,
+              2.9739267826080322
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.19327742712387463
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 12188,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9958336119121386,
+            "topo": {
+              "verts": 6094,
+              "tris": 12188,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 2383.4412270854614
+          },
+          "bbox": {
+            "min": [
+              -74.19876861572266,
+              -74.19876861572266,
+              -1.5382380485534668
+            ],
+            "max": [
+              74.19876861572266,
+              74.19876861572266,
+              2.9739267826080322
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.19327731498398126
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.194246878089476,
+        "rms": 0.3510161160537376,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 33,
+      "params": {
+        "dm": 108.4102,
+        "Dw": 8.94617,
+        "Z": 22,
+        "heightLimit": 4.90477
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 14816,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9962333631306067,
+            "topo": {
+              "verts": 7408,
+              "tris": 14816,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 2705.378678988122
+          },
+          "bbox": {
+            "min": [
+              -55.36810302734375,
+              -55.36810302734375,
+              -2.6838510036468506
+            ],
+            "max": [
+              55.36810302734375,
+              55.36810302734375,
+              4.9047698974609375
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.3372244683342327
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 17512,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9965808766528947,
+            "topo": {
+              "verts": 8756,
+              "tris": 17512,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 2939.0815302874375
+          },
+          "bbox": {
+            "min": [
+              -55.36810302734375,
+              -55.36810302734375,
+              -2.6838510036468506
+            ],
+            "max": [
+              55.36810302734375,
+              55.36810302734375,
+              4.9047698974609375
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.33722360715115407
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 0.9843274189987167,
+        "rms": 0.1818223538181402,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 34,
+      "params": {
+        "dm": 254.5814,
+        "Dw": 23.02674,
+        "Z": 13,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 8288,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9974553513254028,
+            "topo": {
+              "verts": 4144,
+              "tris": 8288,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 64466.56010554961
+          },
+          "bbox": {
+            "min": [
+              -130.2841796875,
+              -131.65432739257812,
+              -6.908021926879883
+            ],
+            "max": [
+              131.1046600341797,
+              131.65432739257812,
+              13.355508804321289
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8679906113268139
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 10658,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9964792593112479,
+            "topo": {
+              "verts": 5329,
+              "tris": 10658,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 66039.97443346275
+          },
+          "bbox": {
+            "min": [
+              -130.2841796875,
+              -130.2841796875,
+              -6.908021926879883
+            ],
+            "max": [
+              130.2841796875,
+              130.2841796875,
+              13.355508804321289
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8679906113268139
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.845337549845378,
+        "rms": 0.6692474730805059,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 35,
+      "params": {
+        "dm": 187.3267,
+        "Dw": 23.2886,
+        "Z": 6,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 2960,
+            "lowDot": 2,
+            "negativeDot": 0,
+            "minDot": 0,
+            "topo": {
+              "verts": 1480,
+              "tris": 2960,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 60209.85581376861
+          },
+          "bbox": {
+            "min": [
+              -102.43560028076172,
+              -96.69086456298828,
+              -6.986579418182373
+            ],
+            "max": [
+              102.43560028076172,
+              96.69086456298828,
+              13.5073881149292
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.899348049128772
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 5324,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9968301147889793,
+            "topo": {
+              "verts": 2662,
+              "tris": 5324,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 58210.80435222958
+          },
+          "bbox": {
+            "min": [
+              -96.69086456298828,
+              -96.69086456298828,
+              -6.986579895019531
+            ],
+            "max": [
+              96.69086456298828,
+              96.69086456298828,
+              13.5073881149292
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8778618824760276
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 7.756580274069124,
+        "rms": 2.1888185607727833,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 36,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.77368
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 13130,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9979247789279974,
+            "topo": {
+              "verts": 6605,
+              "tris": 13130,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 20,
+            "signedVolume": 110.32157086000556
+          },
+          "bbox": {
+            "min": [
+              -19.915918350219727,
+              -19.915918350219727,
+              -1.6310908794403076
+            ],
+            "max": [
+              19.915918350219727,
+              19.915918350219727,
+              2.7736799716949463
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.204946225091319
+        },
+        {
+          "form": "ring",
+          "trialError": "Error: Сетка распалась на компоненты",
+          "metric": {
+            "triangles": 13560,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9968692461499449,
+            "topo": {
+              "verts": 6820,
+              "tris": 13560,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 20,
+            "signedVolume": 129.6419596363558
+          },
+          "bbox": {
+            "min": [
+              -19.915918350219727,
+              -19.915918350219727,
+              -1.6310909986495972
+            ],
+            "max": [
+              19.915918350219727,
+              19.915918350219727,
+              2.7736799716949463
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.204946225091319
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 0.4625415878040626,
+        "rms": 0.06818532040219152,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 37,
+      "params": {
+        "dm": 108.4472,
+        "Dw": 21.6399,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 11000,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9963725642361394,
+            "topo": {
+              "verts": 5500,
+              "tris": 11000,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 7882.297372823562
+          },
+          "bbox": {
+            "min": [
+              -57.03678512573242,
+              -57.03678512573242,
+              -6.491970062255859
+            ],
+            "max": [
+              57.03678512573242,
+              57.03678512573242,
+              12.551141738891602
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8157146011080822
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 11500,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9961317335003431,
+            "topo": {
+              "verts": 5750,
+              "tris": 11500,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 8810.16932701755
+          },
+          "bbox": {
+            "min": [
+              -57.03678512573242,
+              -57.03678512573242,
+              -6.491970062255859
+            ],
+            "max": [
+              57.03678512573242,
+              57.03678512573242,
+              12.551141738891602
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8157140215532568
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.9078235626221527,
+        "rms": 0.2743963808586935,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 38,
+      "params": {
+        "dm": 154.1414,
+        "Dw": 22.04775,
+        "Z": 21,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 16556,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9940416968033312,
+            "topo": {
+              "verts": 8278,
+              "tris": 16556,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 9341.262329721034
+          },
+          "bbox": {
+            "min": [
+              -79.93690490722656,
+              -79.93690490722656,
+              -6.614324569702148
+            ],
+            "max": [
+              79.93690490722656,
+              79.93690490722656,
+              12.787694931030273
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8319441825388196
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 16718,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9969001111109819,
+            "topo": {
+              "verts": 8359,
+              "tris": 16718,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 10176.696948190647
+          },
+          "bbox": {
+            "min": [
+              -79.93690490722656,
+              -79.93690490722656,
+              -6.614325046539307
+            ],
+            "max": [
+              79.93690490722656,
+              79.93690490722656,
+              12.787694931030273
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8319441825388196
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.2454957086154896,
+        "rms": 0.15275755159679827,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 39,
+      "params": {
+        "dm": 194.9965,
+        "Dw": 18.34803,
+        "Z": 22,
+        "heightLimit": 9.6613
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 17164,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9964629187349638,
+            "topo": {
+              "verts": 8538,
+              "tris": 17164,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 15796.684560821837
+          },
+          "bbox": {
+            "min": [
+              -99.88349151611328,
+              -99.88349151611328,
+              -5.504408836364746
+            ],
+            "max": [
+              99.88349151611328,
+              99.88349151611328,
+              9.661299705505371
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6916269208065149
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 19664,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9964195931510086,
+            "topo": {
+              "verts": 9788,
+              "tris": 19664,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 17852.86847710557
+          },
+          "bbox": {
+            "min": [
+              -99.88349151611328,
+              -99.88349151611328,
+              -5.504408836364746
+            ],
+            "max": [
+              99.88349151611328,
+              99.88349151611328,
+              9.661299705505371
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6916281669385107
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.17245220683277,
+        "rms": 0.4074704155482543,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 40,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 3696,
+            "lowDot": 22,
+            "negativeDot": 0,
+            "minDot": 1.7213135380766127e-7,
+            "topo": {
+              "verts": 1848,
+              "tris": 3696,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 18502.066808796735
+          },
+          "bbox": {
+            "min": [
+              -137.87579345703125,
+              -137.87579345703125,
+              -3.02480411529541
+            ],
+            "max": [
+              137.87579345703125,
+              137.87579345703125,
+              5.847954750061035
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.38936638128379464
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 6784,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9966096081034166,
+            "topo": {
+              "verts": 3392,
+              "tris": 6784,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 17246.277576010587
+          },
+          "bbox": {
+            "min": [
+              -130.33639526367188,
+              -130.33639526367188,
+              -3.02480411529541
+            ],
+            "max": [
+              130.33639526367188,
+              130.33639526367188,
+              5.847954273223877
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.3800643969556763
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 7.788070797524458,
+        "rms": 2.344198098068616,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 41,
+      "params": {
+        "dm": 249.2893,
+        "Dw": 17.23419,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 8550,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9964597515746183,
+            "topo": {
+              "verts": 4275,
+              "tris": 8550,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 38814.633659571096
+          },
+          "bbox": {
+            "min": [
+              -128.01028442382812,
+              -126.88509368896484,
+              -5.170257091522217
+            ],
+            "max": [
+              128.01028442382812,
+              126.88509368896484,
+              9.995830535888672
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6496404515612024
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 11372,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967438186099455,
+            "topo": {
+              "verts": 5686,
+              "tris": 11372,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 39225.94332023583
+          },
+          "bbox": {
+            "min": [
+              -126.88509368896484,
+              -126.88509368896484,
+              -5.170257091522217
+            ],
+            "max": [
+              126.88509368896484,
+              126.88509368896484,
+              9.995830535888672
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.6496411231058321
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.0677583864442464,
+        "rms": 0.5486728131047115,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 42,
+      "params": {
+        "dm": 238.9836,
+        "Dw": 26.87374,
+        "Z": 21,
+        "heightLimit": 15.72721
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 14408,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9964288435000641,
+            "topo": {
+              "verts": 7204,
+              "tris": 14408,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 38367.70554856061
+          },
+          "bbox": {
+            "min": [
+              -122.98538970947266,
+              -122.98538970947266,
+              -8.062122344970703
+            ],
+            "max": [
+              122.98538970947266,
+              122.98538970947266,
+              15.586769104003906
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 1.0130041033860167
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 16708,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9966309408959402,
+            "topo": {
+              "verts": 8354,
+              "tris": 16708,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 44564.20146323826
+          },
+          "bbox": {
+            "min": [
+              -122.98538970947266,
+              -122.98538970947266,
+              -8.062122344970703
+            ],
+            "max": [
+              122.98538970947266,
+              122.98538970947266,
+              15.586769104003906
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 1.0130041033860167
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.9540488628129866,
+        "rms": 0.6092052767086177,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 43,
+      "params": {
+        "dm": 216.9294,
+        "Dw": 23.71536,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 8974,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9971915776635805,
+            "topo": {
+              "verts": 4487,
+              "tris": 8974,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 48732.579488965224
+          },
+          "bbox": {
+            "min": [
+              -111.54769897460938,
+              -111.54769897460938,
+              -7.114607810974121
+            ],
+            "max": [
+              111.54769897460938,
+              111.54769897460938,
+              13.754908561706543
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8939484433528175
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 11416,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9964150747859757,
+            "topo": {
+              "verts": 5708,
+              "tris": 11416,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 51254.43370211996
+          },
+          "bbox": {
+            "min": [
+              -111.54769897460938,
+              -111.54769897460938,
+              -7.114607810974121
+            ],
+            "max": [
+              111.54769897460938,
+              111.54769897460938,
+              13.754908561706543
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.8939484433528175
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 2.763221965708954,
+        "rms": 0.5716130147619559,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 44,
+      "params": {
+        "dm": 292.6019,
+        "Dw": 3.46827,
+        "Z": 23,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 9528,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.986801381588127,
+            "topo": {
+              "verts": 4764,
+              "tris": 9528,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 2464.1955208183717
+          },
+          "bbox": {
+            "min": [
+              -146.7518310546875,
+              -147.65509033203125,
+              -1.0404809713363647
+            ],
+            "max": [
+              147.8699188232422,
+              147.65509033203125,
+              2.0115966796875
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.1339331629108247
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 18280,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9958725491591804,
+            "topo": {
+              "verts": 9140,
+              "tris": 18280,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 2341.4080577631294
+          },
+          "bbox": {
+            "min": [
+              -146.7518310546875,
+              -146.7518310546875,
+              -1.0404809713363647
+            ],
+            "max": [
+              146.7518310546875,
+              146.7518310546875,
+              2.0115966796875
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.1307322782848841
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.2452470939843743,
+        "rms": 0.3690941054283986,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 45,
+      "params": {
+        "dm": 112.3005,
+        "Dw": 2.91581,
+        "Z": 23,
+        "heightLimit": 1.59736
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 14240,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.943498291780918,
+            "topo": {
+              "verts": 7120,
+              "tris": 14240,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 551.1799712677476
+          },
+          "bbox": {
+            "min": [
+              -56.52930450439453,
+              -56.8214225769043,
+              -0.8747430443763733
+            ],
+            "max": [
+              56.84861373901367,
+              56.8214225769043,
+              1.5973600149154663
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.10991030307267136
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 18388,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.943498291780918,
+            "topo": {
+              "verts": 9194,
+              "tris": 18388,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 549.7045535014109
+          },
+          "bbox": {
+            "min": [
+              -56.52930450439453,
+              -56.52930450439453,
+              -0.8747429847717285
+            ],
+            "max": [
+              56.52930450439453,
+              56.52930450439453,
+              1.5973600149154663
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.10991010891037334
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 0.4270529559955064,
+        "rms": 0.13112528512876132,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 46,
+      "params": {
+        "dm": 205.1226,
+        "Dw": 14.14216,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 8650,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9958289069073684,
+            "topo": {
+              "verts": 4325,
+              "tris": 8650,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 21530.70934510579
+          },
+          "bbox": {
+            "min": [
+              -105.33004760742188,
+              -104.3997802734375,
+              -4.242648124694824
+            ],
+            "max": [
+              105.33004760742188,
+              104.3997802734375,
+              8.202452659606934
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.5330866905192115
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 11364,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967433968398347,
+            "topo": {
+              "verts": 5682,
+              "tris": 11364,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 21754.754157342435
+          },
+          "bbox": {
+            "min": [
+              -104.3997802734375,
+              -104.3997802734375,
+              -4.242648124694824
+            ],
+            "max": [
+              104.3997802734375,
+              104.3997802734375,
+              8.202452659606934
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.5330842172992947
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.6859773660794348,
+        "rms": 0.47188545699703044,
+        "samples": 2048
+      }
+    },
+    {
+      "i": 47,
+      "params": {
+        "dm": 273.3229,
+        "Dw": 13.55857,
+        "Z": 24,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "form": "crown",
+          "metric": {
+            "triangles": 15664,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9963714451068069,
+            "topo": {
+              "verts": 7832,
+              "tris": 15664,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 23715.10453862204
+          },
+          "bbox": {
+            "min": [
+              -138.68992614746094,
+              -138.68992614746094,
+              -4.067570686340332
+            ],
+            "max": [
+              138.68992614746094,
+              138.68992614746094,
+              7.863970756530762
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.5110860541285662
+        },
+        {
+          "form": "ring",
+          "metric": {
+            "triangles": 18752,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9966073347624222,
+            "topo": {
+              "verts": 9376,
+              "tris": 18752,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 24441.428414716127
+          },
+          "bbox": {
+            "min": [
+              -138.42405700683594,
+              -138.42405700683594,
+              -4.06757116317749
+            ],
+            "max": [
+              138.42405700683594,
+              138.42405700683594,
+              7.863970756530762
+            ]
+          },
+          "ballCenterSurfaceDistanceMinusRadius": 0.5110885395464422
+        }
+      ],
+      "surfaceDeviation": {
+        "max": 1.5097386564483282,
+        "rms": 0.36209312954652034,
+        "samples": 2048
+      }
+    }
+  ]
+}

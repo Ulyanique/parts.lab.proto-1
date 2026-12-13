@@ -1,0 +1,235 @@
+{
+  "trimesh": "4.12.2",
+  "controls": "passed",
+  "results": [
+    {
+      "name": "24",
+      "variant": "sample-0",
+      "vertices": 8265,
+      "faces": 16602,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 114.3540103688896,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 211744,
+      "fcl_examples": [],
+      "passes_selected_checks": true
+    },
+    {
+      "name": "24",
+      "variant": "sample-1",
+      "vertices": 8326,
+      "faces": 16724,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 114.42701100198775,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 218196,
+      "fcl_examples": [],
+      "passes_selected_checks": true
+    },
+    {
+      "name": "24",
+      "variant": "sample-2",
+      "vertices": 7517,
+      "faces": 15111,
+      "watertight": false,
+      "winding_consistent": true,
+      "positive_volume": false,
+      "volume": 114.43430780048125,
+      "surface_components": 1,
+      "bad_vertex_links": 15,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 66,
+      "broadphase_pairs": 156009,
+      "fcl_examples": [
+        [
+          10676,
+          585
+        ],
+        [
+          10675,
+          585
+        ],
+        [
+          10669,
+          585
+        ],
+        [
+          10666,
+          585
+        ],
+        [
+          10667,
+          585
+        ]
+      ],
+      "passes_selected_checks": false
+    },
+    {
+      "name": "24",
+      "variant": "sample-3",
+      "vertices": 7411,
+      "faces": 14858,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 114.43504207381642,
+      "surface_components": 1,
+      "bad_vertex_links": 18,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 161433,
+      "fcl_examples": [],
+      "passes_selected_checks": false
+    },
+    {
+      "name": "24",
+      "variant": "sample-4",
+      "vertices": 7480,
+      "faces": 14996,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 114.43511398546696,
+      "surface_components": 1,
+      "bad_vertex_links": 18,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 164928,
+      "fcl_examples": [],
+      "passes_selected_checks": false
+    },
+    {
+      "name": "24",
+      "variant": "sample-5",
+      "vertices": 7411,
+      "faces": 14822,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 114.4351187544044,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 912,
+      "broadphase_pairs": 158992,
+      "fcl_examples": [
+        [
+          343,
+          10885
+        ],
+        [
+          343,
+          10879
+        ],
+        [
+          343,
+          10878
+        ],
+        [
+          343,
+          10886
+        ],
+        [
+          343,
+          10887
+        ]
+      ],
+      "passes_selected_checks": false
+    },
+    {
+      "name": "24",
+      "variant": "sample-6",
+      "vertices": 7442,
+      "faces": 14884,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 114.43512818930743,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 158033,
+      "fcl_examples": [],
+      "passes_selected_checks": true
+    },
+    {
+      "name": "24",
+      "variant": "sample-7",
+      "vertices": 7442,
+      "faces": 14884,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 114.43519587464378,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 158033,
+      "fcl_examples": [],
+      "passes_selected_checks": true
+    },
+    {
+      "name": "24",
+      "variant": "sample-8",
+      "vertices": 7411,
+      "faces": 14822,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 114.43593097843939,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 156932,
+      "fcl_examples": [],
+      "passes_selected_checks": true
+    },
+    {
+      "name": "24",
+      "variant": "sample-9",
+      "vertices": 7442,
+      "faces": 14884,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 114.44323109099072,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 158032,
+      "fcl_examples": [],
+      "passes_selected_checks": true
+    },
+    {
+      "name": "24",
+      "variant": "sample-10",
+      "vertices": 7444,
+      "faces": 14888,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 114.51623384277,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 156953,
+      "fcl_examples": [],
+      "passes_selected_checks": true
+    }
+  ]
+}

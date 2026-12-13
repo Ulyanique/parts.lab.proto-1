@@ -4,6 +4,7 @@ import { OBJExporter } from "three/examples/jsm/exporters/OBJExporter.js";
 import { GLTFExporter } from "three/examples/jsm/exporters/GLTFExporter.js";
 import { getMaterial } from "../render/materials";
 import { MAT_DATA } from "./materialData";
+import { publicParams } from "./params";
 import type { Stats } from "./stats";
 import type { BuildResult } from "./types";
 
@@ -61,7 +62,7 @@ export async function exportModel(kind: ExportKind, res: BuildResult, stats: Sta
       part: res.def.id,
       designation: res.designation,
       standards: res.def.standards.map((s) => s.code),
-      parameters: res.params,
+      parameters: publicParams(res.def, res.params),
       dimensions: Object.fromEntries(res.dims.map((d) => [d.k, d.value])),
       units: "mm",
       volume_mm3: +stats.volume.toFixed(3),

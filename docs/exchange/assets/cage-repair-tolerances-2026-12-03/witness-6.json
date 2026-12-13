@@ -1,0 +1,6 @@
+{
+  "verified_witness_pairs": 0,
+  "kinds": {},
+  "area_fallbacks": [],
+  "limitations": "Witness membership and strictly interior area point prove reported contacts, not completeness, maximal intersection or solid penetration."
+}

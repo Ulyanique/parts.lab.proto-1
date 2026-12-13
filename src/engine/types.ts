@@ -19,6 +19,8 @@ export interface ParamDef {
   /** выражение, ограничивающее допустимые значения ряда (переменная v) */
   filter?: string;
   hint?: string;
+  /** Внутренний параметр компонента, задаваемый сборкой; не показывается и не записывается в URL. */
+  hidden?: boolean;
 }
 
 export interface DimDef {

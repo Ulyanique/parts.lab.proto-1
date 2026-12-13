@@ -1,0 +1,286 @@
+{
+  "browser": "158.0.8127.0",
+  "threshold": 0.05,
+  "cases": [
+    {
+      "name": "cage-default",
+      "hash": "#brg_cage",
+      "section": false,
+      "viewport": "1440x900",
+      "canvas": "816x900",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "changed": 19,
+      "fraction": 0.000025871459694989106,
+      "candidatePngIdentical": false,
+      "rollbackChanged": 0,
+      "rollbackPngIdentical": true,
+      "probe": {
+        "created": 1,
+        "errors": 0,
+        "requests": [
+          {
+            "mode": "current",
+            "partId": "brg_cage",
+            "params": {
+              "dm": 33.5,
+              "Dw": 7.938,
+              "Z": 8,
+              "heightLimit": 1000
+            }
+          },
+          {
+            "mode": "experimental",
+            "partId": "brg_cage",
+            "params": {
+              "dm": 33.5,
+              "Dw": 7.938,
+              "Z": 8,
+              "heightLimit": 1000
+            }
+          }
+        ],
+        "responses": 2
+      }
+    },
+    {
+      "name": "cage-small",
+      "hash": "#brg_cage?dm=5&Dw=1.5&Z=5",
+      "section": false,
+      "viewport": "1440x900",
+      "canvas": "816x900",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "changed": 15,
+      "fraction": 0.000020424836601307188,
+      "candidatePngIdentical": false,
+      "rollbackChanged": 0,
+      "rollbackPngIdentical": true,
+      "probe": {
+        "created": 1,
+        "errors": 0,
+        "requests": [
+          {
+            "mode": "current",
+            "partId": "brg_cage",
+            "params": {
+              "dm": 5,
+              "Dw": 1.5,
+              "Z": 5,
+              "heightLimit": 1000
+            }
+          },
+          {
+            "mode": "experimental",
+            "partId": "brg_cage",
+            "params": {
+              "dm": 5,
+              "Dw": 1.5,
+              "Z": 5,
+              "heightLimit": 1000
+            }
+          }
+        ],
+        "responses": 2
+      }
+    },
+    {
+      "name": "cage-case-17",
+      "hash": "#brg_cage?dm=39.8782&Dw=4.60822&Z=20",
+      "section": false,
+      "viewport": "1440x900",
+      "canvas": "816x900",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "changed": 29,
+      "fraction": 0.0000394880174291939,
+      "candidatePngIdentical": false,
+      "rollbackChanged": 0,
+      "rollbackPngIdentical": true,
+      "probe": {
+        "created": 1,
+        "errors": 0,
+        "requests": [
+          {
+            "mode": "current",
+            "partId": "brg_cage",
+            "params": {
+              "dm": 39.8782,
+              "Dw": 4.60822,
+              "Z": 20,
+              "heightLimit": 1000
+            }
+          },
+          {
+            "mode": "experimental",
+            "partId": "brg_cage",
+            "params": {
+              "dm": 39.8782,
+              "Dw": 4.60822,
+              "Z": 20,
+              "heightLimit": 1000
+            }
+          }
+        ],
+        "responses": 2
+      }
+    },
+    {
+      "name": "bearing-open",
+      "hash": "#brg_6000",
+      "section": false,
+      "viewport": "1440x900",
+      "canvas": "816x900",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "changed": 0,
+      "fraction": 0,
+      "candidatePngIdentical": false,
+      "rollbackChanged": 0,
+      "rollbackPngIdentical": true,
+      "probe": {
+        "created": 1,
+        "errors": 0,
+        "requests": [
+          {
+            "mode": "current",
+            "partId": "brg_6000",
+            "params": {
+              "size": "6000",
+              "seal": "none",
+              "cage": "steel",
+              "ballmat": "bearing_steel"
+            }
+          },
+          {
+            "mode": "experimental",
+            "partId": "brg_6000",
+            "params": {
+              "size": "6000",
+              "seal": "none",
+              "cage": "steel",
+              "ballmat": "bearing_steel"
+            }
+          }
+        ],
+        "responses": 2
+      }
+    },
+    {
+      "name": "bearing-2rs",
+      "hash": "#brg_6000?seal=2rs",
+      "section": false,
+      "viewport": "1440x900",
+      "canvas": "816x900",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "changed": 0,
+      "fraction": 0,
+      "candidatePngIdentical": false,
+      "rollbackChanged": 0,
+      "rollbackPngIdentical": true,
+      "probe": {
+        "created": 1,
+        "errors": 0,
+        "requests": [
+          {
+            "mode": "current",
+            "partId": "brg_6000",
+            "params": {
+              "size": "6000",
+              "seal": "2rs",
+              "cage": "steel",
+              "ballmat": "bearing_steel"
+            }
+          },
+          {
+            "mode": "experimental",
+            "partId": "brg_6000",
+            "params": {
+              "size": "6000",
+              "seal": "2rs",
+              "cage": "steel",
+              "ballmat": "bearing_steel"
+            }
+          }
+        ],
+        "responses": 2
+      }
+    },
+    {
+      "name": "bearing-open-section",
+      "hash": "#brg_6000",
+      "section": true,
+      "viewport": "1440x900",
+      "canvas": "816x900",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "changed": 9,
+      "fraction": 0.000012254901960784313,
+      "candidatePngIdentical": false,
+      "rollbackChanged": 0,
+      "rollbackPngIdentical": true,
+      "probe": {
+        "created": 1,
+        "errors": 0,
+        "requests": [
+          {
+            "mode": "current",
+            "partId": "brg_6000",
+            "params": {
+              "size": "6000",
+              "seal": "none",
+              "cage": "steel",
+              "ballmat": "bearing_steel"
+            }
+          },
+          {
+            "mode": "experimental",
+            "partId": "brg_6000",
+            "params": {
+              "size": "6000",
+              "seal": "none",
+              "cage": "steel",
+              "ballmat": "bearing_steel"
+            }
+          }
+        ],
+        "responses": 2
+      }
+    },
+    {
+      "name": "bearing-2rs-section",
+      "hash": "#brg_6000?seal=2rs",
+      "section": true,
+      "viewport": "1440x900",
+      "canvas": "816x900",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "changed": 8,
+      "fraction": 0.000010893246187363834,
+      "candidatePngIdentical": false,
+      "rollbackChanged": 0,
+      "rollbackPngIdentical": true,
+      "probe": {
+        "created": 1,
+        "errors": 0,
+        "requests": [
+          {
+            "mode": "current",
+            "partId": "brg_6000",
+            "params": {
+              "size": "6000",
+              "seal": "2rs",
+              "cage": "steel",
+              "ballmat": "bearing_steel"
+            }
+          },
+          {
+            "mode": "experimental",
+            "partId": "brg_6000",
+            "params": {
+              "size": "6000",
+              "seal": "2rs",
+              "cage": "steel",
+              "ballmat": "bearing_steel"
+            }
+          }
+        ],
+        "responses": 2
+      }
+    }
+  ]
+}

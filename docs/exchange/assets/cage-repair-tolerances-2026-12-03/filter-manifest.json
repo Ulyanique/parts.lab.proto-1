@@ -1,0 +1,266 @@
+{
+  "limitations": "Exact zero-area triangles removed only for diagnostics. Remaining triangles preserve input order; kth filtered face corresponds to kth unremoved source face. No claims for removed faces or pairs sharing a vertex.",
+  "groups": [
+    {
+      "source_sha256": "62ce36d3dae2529a1cf024d9f5bb19ad0ab3467c365a169c3d4f4ba43c5a874f",
+      "source_face_count": 15432,
+      "removed_zero_area_face_indices": [],
+      "filtered_sha256": "62ce36d3dae2529a1cf024d9f5bb19ad0ab3467c365a169c3d4f4ba43c5a874f",
+      "filename": "filtered-0.stl",
+      "variants": [
+        {
+          "name": "pole-negative",
+          "variant": "short-0-split-0",
+          "source_filename": "pole-negative-short-0-split-0.stl"
+        },
+        {
+          "name": "pole-negative",
+          "variant": "short-0.5-split-0",
+          "source_filename": "pole-negative-short-0.5-split-0.stl"
+        }
+      ]
+    },
+    {
+      "source_sha256": "06e68888f3722f815186e60e9886eec2f46e9f497109156831af2c24e53ae966",
+      "source_face_count": 15465,
+      "removed_zero_area_face_indices": [],
+      "filtered_sha256": "06e68888f3722f815186e60e9886eec2f46e9f497109156831af2c24e53ae966",
+      "filename": "filtered-1.stl",
+      "variants": [
+        {
+          "name": "pole-negative",
+          "variant": "short-0-split-0.5",
+          "source_filename": "pole-negative-short-0-split-0.5.stl"
+        },
+        {
+          "name": "pole-negative",
+          "variant": "short-0.5-split-0.5",
+          "source_filename": "pole-negative-short-0.5-split-0.5.stl"
+        }
+      ]
+    },
+    {
+      "source_sha256": "bd547d983dac7e13375ea6d0f71c1bd96d4df0a7d0bf562785817fda7f7b1ca3",
+      "source_face_count": 15467,
+      "removed_zero_area_face_indices": [],
+      "filtered_sha256": "bd547d983dac7e13375ea6d0f71c1bd96d4df0a7d0bf562785817fda7f7b1ca3",
+      "filename": "filtered-2.stl",
+      "variants": [
+        {
+          "name": "pole-negative",
+          "variant": "short-0-split-1",
+          "source_filename": "pole-negative-short-0-split-1.stl"
+        },
+        {
+          "name": "pole-negative",
+          "variant": "short-0.5-split-1",
+          "source_filename": "pole-negative-short-0.5-split-1.stl"
+        }
+      ]
+    },
+    {
+      "source_sha256": "32ef5fa551a9fa262aab61bb3d3ceeb2e2451c30d1631a817052b7b845e02bc3",
+      "source_face_count": 15098,
+      "removed_zero_area_face_indices": [],
+      "filtered_sha256": "32ef5fa551a9fa262aab61bb3d3ceeb2e2451c30d1631a817052b7b845e02bc3",
+      "filename": "filtered-3.stl",
+      "variants": [
+        {
+          "name": "pole-negative",
+          "variant": "short-1-split-0",
+          "source_filename": "pole-negative-short-1-split-0.stl"
+        }
+      ]
+    },
+    {
+      "source_sha256": "3a3a403f353cefc32d3e519fad0b62415f082868c7d1c1a1641dc2315ccb501b",
+      "source_face_count": 15103,
+      "removed_zero_area_face_indices": [],
+      "filtered_sha256": "3a3a403f353cefc32d3e519fad0b62415f082868c7d1c1a1641dc2315ccb501b",
+      "filename": "filtered-4.stl",
+      "variants": [
+        {
+          "name": "pole-negative",
+          "variant": "short-1-split-0.5",
+          "source_filename": "pole-negative-short-1-split-0.5.stl"
+        }
+      ]
+    },
+    {
+      "source_sha256": "b5fe26f236bdd37835b87662c983bd37061da7bea2b9349177cae1a662b29a56",
+      "source_face_count": 15111,
+      "removed_zero_area_face_indices": [],
+      "filtered_sha256": "b5fe26f236bdd37835b87662c983bd37061da7bea2b9349177cae1a662b29a56",
+      "filename": "filtered-5.stl",
+      "variants": [
+        {
+          "name": "pole-negative",
+          "variant": "short-1-split-1",
+          "source_filename": "pole-negative-short-1-split-1.stl"
+        }
+      ]
+    },
+    {
+      "source_sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "source_face_count": 14858,
+      "removed_zero_area_face_indices": [],
+      "filtered_sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "filename": "filtered-6.stl",
+      "variants": [
+        {
+          "name": "pole-neighbor",
+          "variant": "short-0-split-0",
+          "source_filename": "pole-neighbor-short-0-split-0.stl"
+        },
+        {
+          "name": "pole-neighbor",
+          "variant": "short-0-split-0.5",
+          "source_filename": "pole-neighbor-short-0-split-0.5.stl"
+        },
+        {
+          "name": "pole-neighbor",
+          "variant": "short-0-split-1",
+          "source_filename": "pole-neighbor-short-0-split-1.stl"
+        },
+        {
+          "name": "pole-neighbor",
+          "variant": "short-0.5-split-0",
+          "source_filename": "pole-neighbor-short-0.5-split-0.stl"
+        },
+        {
+          "name": "pole-neighbor",
+          "variant": "short-0.5-split-0.5",
+          "source_filename": "pole-neighbor-short-0.5-split-0.5.stl"
+        },
+        {
+          "name": "pole-neighbor",
+          "variant": "short-0.5-split-1",
+          "source_filename": "pole-neighbor-short-0.5-split-1.stl"
+        },
+        {
+          "name": "pole-neighbor",
+          "variant": "short-1-split-0",
+          "source_filename": "pole-neighbor-short-1-split-0.stl"
+        },
+        {
+          "name": "pole-neighbor",
+          "variant": "short-1-split-0.5",
+          "source_filename": "pole-neighbor-short-1-split-0.5.stl"
+        },
+        {
+          "name": "pole-neighbor",
+          "variant": "short-1-split-1",
+          "source_filename": "pole-neighbor-short-1-split-1.stl"
+        }
+      ]
+    },
+    {
+      "source_sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "source_face_count": 14822,
+      "removed_zero_area_face_indices": [],
+      "filtered_sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "filename": "filtered-7.stl",
+      "variants": [
+        {
+          "name": "pole-zero",
+          "variant": "short-0-split-0",
+          "source_filename": "pole-zero-short-0-split-0.stl"
+        },
+        {
+          "name": "pole-zero",
+          "variant": "short-0-split-0.5",
+          "source_filename": "pole-zero-short-0-split-0.5.stl"
+        },
+        {
+          "name": "pole-zero",
+          "variant": "short-0-split-1",
+          "source_filename": "pole-zero-short-0-split-1.stl"
+        },
+        {
+          "name": "pole-zero",
+          "variant": "short-0.5-split-0",
+          "source_filename": "pole-zero-short-0.5-split-0.stl"
+        },
+        {
+          "name": "pole-zero",
+          "variant": "short-0.5-split-0.5",
+          "source_filename": "pole-zero-short-0.5-split-0.5.stl"
+        },
+        {
+          "name": "pole-zero",
+          "variant": "short-0.5-split-1",
+          "source_filename": "pole-zero-short-0.5-split-1.stl"
+        },
+        {
+          "name": "pole-zero",
+          "variant": "short-1-split-0",
+          "source_filename": "pole-zero-short-1-split-0.stl"
+        },
+        {
+          "name": "pole-zero",
+          "variant": "short-1-split-0.5",
+          "source_filename": "pole-zero-short-1-split-0.5.stl"
+        },
+        {
+          "name": "pole-zero",
+          "variant": "short-1-split-1",
+          "source_filename": "pole-zero-short-1-split-1.stl"
+        }
+      ]
+    },
+    {
+      "source_sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "source_face_count": 6932,
+      "removed_zero_area_face_indices": [],
+      "filtered_sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "filename": "filtered-8.stl",
+      "variants": [
+        {
+          "name": "case-40",
+          "variant": "short-0-split-0",
+          "source_filename": "case-40-short-0-split-0.stl"
+        },
+        {
+          "name": "case-40",
+          "variant": "short-0-split-0.5",
+          "source_filename": "case-40-short-0-split-0.5.stl"
+        },
+        {
+          "name": "case-40",
+          "variant": "short-0-split-1",
+          "source_filename": "case-40-short-0-split-1.stl"
+        },
+        {
+          "name": "case-40",
+          "variant": "short-0.5-split-0",
+          "source_filename": "case-40-short-0.5-split-0.stl"
+        },
+        {
+          "name": "case-40",
+          "variant": "short-0.5-split-0.5",
+          "source_filename": "case-40-short-0.5-split-0.5.stl"
+        },
+        {
+          "name": "case-40",
+          "variant": "short-0.5-split-1",
+          "source_filename": "case-40-short-0.5-split-1.stl"
+        },
+        {
+          "name": "case-40",
+          "variant": "short-1-split-0",
+          "source_filename": "case-40-short-1-split-0.stl"
+        },
+        {
+          "name": "case-40",
+          "variant": "short-1-split-0.5",
+          "source_filename": "case-40-short-1-split-0.5.stl"
+        },
+        {
+          "name": "case-40",
+          "variant": "short-1-split-1",
+          "source_filename": "case-40-short-1-split-1.stl"
+        }
+      ]
+    }
+  ]
+}

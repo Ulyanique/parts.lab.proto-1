@@ -1,0 +1,2949 @@
+{
+  "params": {
+    "dm": 258.0513,
+    "Dw": 10.08268,
+    "Z": 8,
+    "heightLimit": 1000
+  },
+  "raw_sha256": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+  "repaired_sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+  "unique_target_faces": 18,
+  "target_pairs": 13,
+  "stages": [
+    {
+      "stage": "base-ring",
+      "sha256": "4d68d298e8e654a4ead3f4d3b52d550ca93db5410bb15eeca41d32aca12e1f3b",
+      "triangles": 768,
+      "target_faces_found": 0,
+      "target_pairs_found": 0,
+      "face_matches": {},
+      "pairs": []
+    },
+    {
+      "stage": "union-web-0",
+      "sha256": "db62defdf47aef463915abaea34d07589c6cd9b0183879bc669d0ac8cd1e02ae",
+      "triangles": 788,
+      "target_faces_found": 0,
+      "target_pairs_found": 0,
+      "face_matches": {},
+      "pairs": []
+    },
+    {
+      "stage": "union-web-1",
+      "sha256": "51aad8e2ae7c4dd1fa4cb40e9ea4eb5fd1f9523a1c426f274e7650162599b24e",
+      "triangles": 808,
+      "target_faces_found": 3,
+      "target_pairs_found": 2,
+      "face_matches": {
+        "1604": [
+          {
+            "face": 680,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 790,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 797,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "union-web-2",
+      "sha256": "ab79dd826f65ffa2f2991518b7802a1e50c3fadf609a831a99cfbe9bd2a3c15a",
+      "triangles": 828,
+      "target_faces_found": 7,
+      "target_pairs_found": 5,
+      "face_matches": {
+        "860": [
+          {
+            "face": 357,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 806,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 811,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 820,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 667,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 777,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 784,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "union-web-3",
+      "sha256": "c1979085766df0a8cae314e5bb8142c49339548753a72b9c864997efcbd4e813",
+      "triangles": 848,
+      "target_faces_found": 10,
+      "target_pairs_found": 7,
+      "face_matches": {
+        "671": [
+          {
+            "face": 293,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 829,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 837,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 337,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 792,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 798,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 806,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 652,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 764,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 771,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "union-web-4",
+      "sha256": "4fac7ebebb26c0ecbe43680da1af2ae6342b01be44929ed4c1b15342a6da641e",
+      "triangles": 868,
+      "target_faces_found": 14,
+      "target_pairs_found": 10,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 848,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 851,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 860,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 126,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 280,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 816,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 824,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 324,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 779,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 785,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 793,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 639,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 751,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 758,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "union-web-5",
+      "sha256": "375aa179ffe269925f0b31fc43afb37b3f91c0878d24b960ba890f5d1156b64c",
+      "triangles": 886,
+      "target_faces_found": 14,
+      "target_pairs_found": 10,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 833,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 837,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 845,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 119,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 265,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 803,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 810,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 310,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 765,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 771,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 779,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 623,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 737,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 744,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "union-web-6",
+      "sha256": "d1e4514a0582d07378300db15153c6c43f822fe9eca957f74f2a11543919d09a",
+      "triangles": 906,
+      "target_faces_found": 18,
+      "target_pairs_found": 13,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 820,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 824,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 832,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 119,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 265,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 790,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 797,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 310,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 752,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 758,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 766,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "2063": [
+          {
+            "face": 876,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2071": [
+          {
+            "face": 885,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2080": [
+          {
+            "face": 894,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "1136": [
+          {
+            "face": 433,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 610,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 724,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 731,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          2063,
+          2071
+        ],
+        [
+          2063,
+          2080
+        ],
+        [
+          1136,
+          2063
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "union-web-7",
+      "sha256": "d50c67d970b7d9febb28065cfcb7ad524d5a829dc95cbdc5f23cb035e60cc18c",
+      "triangles": 926,
+      "target_faces_found": 18,
+      "target_pairs_found": 13,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 807,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 811,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 819,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 119,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 265,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 777,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 784,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 310,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 739,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 745,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 753,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "2063": [
+          {
+            "face": 863,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2071": [
+          {
+            "face": 872,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2080": [
+          {
+            "face": 881,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "1136": [
+          {
+            "face": 430,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 597,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 711,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 718,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          2063,
+          2071
+        ],
+        [
+          2063,
+          2080
+        ],
+        [
+          1136,
+          2063
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "subtract-pocket-0",
+      "sha256": "446a65350f48944a6af6f3cb97d1b6cdd95b19e88e12eae5f0fc460a996add1e",
+      "triangles": 1678,
+      "target_faces_found": 18,
+      "target_pairs_found": 13,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 958,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 962,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 970,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 119,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 265,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 928,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 935,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 310,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 890,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 896,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 904,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "2063": [
+          {
+            "face": 1014,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2071": [
+          {
+            "face": 1023,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2080": [
+          {
+            "face": 1032,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "1136": [
+          {
+            "face": 453,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 696,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 862,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 869,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          2063,
+          2071
+        ],
+        [
+          2063,
+          2080
+        ],
+        [
+          1136,
+          2063
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "subtract-pocket-1",
+      "sha256": "513d6ab979ea9467e804634a6c9f528fcef0d162a7bf082e411a4b97f4e954ac",
+      "triangles": 2430,
+      "target_faces_found": 18,
+      "target_pairs_found": 13,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 1109,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 1113,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 1121,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 119,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 265,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 1079,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 1086,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 310,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 1041,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 1047,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 1055,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "2063": [
+          {
+            "face": 1165,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2071": [
+          {
+            "face": 1174,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2080": [
+          {
+            "face": 1183,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "1136": [
+          {
+            "face": 453,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 743,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 1013,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 1020,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          2063,
+          2071
+        ],
+        [
+          2063,
+          2080
+        ],
+        [
+          1136,
+          2063
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "subtract-pocket-2",
+      "sha256": "360c359d81af17ca4d1c66b0634a49478368c34f12227e481cf27d3859ce982c",
+      "triangles": 3182,
+      "target_faces_found": 18,
+      "target_pairs_found": 13,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 1260,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 1264,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 1272,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 119,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 289,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 1230,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 1237,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 334,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 1192,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 1198,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 1206,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "2063": [
+          {
+            "face": 1316,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2071": [
+          {
+            "face": 1325,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2080": [
+          {
+            "face": 1334,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "1136": [
+          {
+            "face": 529,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 854,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 1164,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 1171,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          2063,
+          2071
+        ],
+        [
+          2063,
+          2080
+        ],
+        [
+          1136,
+          2063
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "subtract-pocket-3",
+      "sha256": "8df46d6c4513388f0925c380dd21f34574afdeb37645d0e2122a6e7b6ef74a92",
+      "triangles": 3934,
+      "target_faces_found": 18,
+      "target_pairs_found": 13,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 1411,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 1415,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 1423,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 119,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 336,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 1381,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 1388,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 485,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 1343,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 1349,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 1357,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "2063": [
+          {
+            "face": 1467,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2071": [
+          {
+            "face": 1476,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2080": [
+          {
+            "face": 1485,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "1136": [
+          {
+            "face": 680,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 1005,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 1315,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 1322,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          2063,
+          2071
+        ],
+        [
+          2063,
+          2080
+        ],
+        [
+          1136,
+          2063
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "subtract-pocket-4",
+      "sha256": "0994450612e17a075666cefbcef9248867de3ca3897c62b9513aadf41cd1aa70",
+      "triangles": 4686,
+      "target_faces_found": 18,
+      "target_pairs_found": 13,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 1562,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 1566,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 1574,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 143,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 447,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 1532,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 1539,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 636,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 1494,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 1500,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 1508,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "2063": [
+          {
+            "face": 1618,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2071": [
+          {
+            "face": 1627,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2080": [
+          {
+            "face": 1636,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "1136": [
+          {
+            "face": 831,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 1156,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 1466,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 1473,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          2063,
+          2071
+        ],
+        [
+          2063,
+          2080
+        ],
+        [
+          1136,
+          2063
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "subtract-pocket-5",
+      "sha256": "50cfa9223e62c71e9bb299ecff88ecdec3424da9c4f30cbf0b60e29ca54d1c04",
+      "triangles": 5438,
+      "target_faces_found": 18,
+      "target_pairs_found": 13,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 1713,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 1717,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 1725,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 294,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 598,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 1683,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 1690,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 787,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 1645,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 1651,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 1659,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "2063": [
+          {
+            "face": 1769,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2071": [
+          {
+            "face": 1778,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2080": [
+          {
+            "face": 1787,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "1136": [
+          {
+            "face": 982,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 1307,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 1617,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 1624,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          2063,
+          2071
+        ],
+        [
+          2063,
+          2080
+        ],
+        [
+          1136,
+          2063
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "subtract-pocket-6",
+      "sha256": "7a8ece0330943c9491f4c418e59adb23dca668e2b360a2bd73c73d30afc5072d",
+      "triangles": 6190,
+      "target_faces_found": 18,
+      "target_pairs_found": 13,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 1864,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 1868,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 1876,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 317,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 673,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 1834,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 1841,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 862,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 1796,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 1802,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 1810,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "2063": [
+          {
+            "face": 1920,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2071": [
+          {
+            "face": 1929,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2080": [
+          {
+            "face": 1938,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "1136": [
+          {
+            "face": 1093,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 1458,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 1768,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 1775,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          2063,
+          2071
+        ],
+        [
+          2063,
+          2080
+        ],
+        [
+          1136,
+          2063
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    },
+    {
+      "stage": "subtract-pocket-7",
+      "sha256": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c",
+      "triangles": 6942,
+      "target_faces_found": 18,
+      "target_pairs_found": 13,
+      "face_matches": {
+        "2008": [
+          {
+            "face": 2015,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2012": [
+          {
+            "face": 2019,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "2020": [
+          {
+            "face": 2027,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        "315": [
+          {
+            "face": 317,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "671": [
+          {
+            "face": 673,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1979": [
+          {
+            "face": 1985,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "1986": [
+          {
+            "face": 1992,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        "860": [
+          {
+            "face": 862,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1941": [
+          {
+            "face": 1947,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1947": [
+          {
+            "face": 1953,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "1955": [
+          {
+            "face": 1961,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        "2063": [
+          {
+            "face": 2071,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2071": [
+          {
+            "face": 2080,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "2080": [
+          {
+            "face": 2089,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        "1136": [
+          {
+            "face": 1140,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1604": [
+          {
+            "face": 1609,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        "1913": [
+          {
+            "face": 1919,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        "1920": [
+          {
+            "face": 1926,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      },
+      "pairs": [
+        [
+          2008,
+          2012
+        ],
+        [
+          2008,
+          2020
+        ],
+        [
+          315,
+          2008
+        ],
+        [
+          671,
+          1979
+        ],
+        [
+          1979,
+          1986
+        ],
+        [
+          860,
+          1941
+        ],
+        [
+          1941,
+          1947
+        ],
+        [
+          1941,
+          1955
+        ],
+        [
+          2063,
+          2071
+        ],
+        [
+          2063,
+          2080
+        ],
+        [
+          1136,
+          2063
+        ],
+        [
+          1604,
+          1913
+        ],
+        [
+          1913,
+          1920
+        ]
+      ]
+    }
+  ],
+  "first_seen": [
+    {
+      "faces": [
+        2008,
+        2012
+      ],
+      "kind": "noncoplanar_boundary_segment",
+      "first_stage": "union-web-4",
+      "matches": [
+        [
+          {
+            "face": 848,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 851,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        2008,
+        2020
+      ],
+      "kind": "point_contact",
+      "first_stage": "union-web-4",
+      "matches": [
+        [
+          {
+            "face": 848,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 860,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        315,
+        2008
+      ],
+      "kind": "point_contact",
+      "first_stage": "union-web-4",
+      "matches": [
+        [
+          {
+            "face": 126,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 848,
+            "kind": "web",
+            "index": 4,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        671,
+        1979
+      ],
+      "kind": "point_contact",
+      "first_stage": "union-web-3",
+      "matches": [
+        [
+          {
+            "face": 293,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 829,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        1979,
+        1986
+      ],
+      "kind": "point_contact",
+      "first_stage": "union-web-3",
+      "matches": [
+        [
+          {
+            "face": 829,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 837,
+            "kind": "web",
+            "index": 3,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        860,
+        1941
+      ],
+      "kind": "point_contact",
+      "first_stage": "union-web-2",
+      "matches": [
+        [
+          {
+            "face": 357,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 806,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        1941,
+        1947
+      ],
+      "kind": "noncoplanar_boundary_segment",
+      "first_stage": "union-web-2",
+      "matches": [
+        [
+          {
+            "face": 806,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 811,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        1941,
+        1955
+      ],
+      "kind": "point_contact",
+      "first_stage": "union-web-2",
+      "matches": [
+        [
+          {
+            "face": 806,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 820,
+            "kind": "web",
+            "index": 2,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        2063,
+        2071
+      ],
+      "kind": "noncoplanar_boundary_segment",
+      "first_stage": "union-web-6",
+      "matches": [
+        [
+          {
+            "face": 876,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 885,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        2063,
+        2080
+      ],
+      "kind": "point_contact",
+      "first_stage": "union-web-6",
+      "matches": [
+        [
+          {
+            "face": 876,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 894,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        1136,
+        2063
+      ],
+      "kind": "point_contact",
+      "first_stage": "union-web-6",
+      "matches": [
+        [
+          {
+            "face": 433,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 876,
+            "kind": "web",
+            "index": 6,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        1604,
+        1913
+      ],
+      "kind": "point_contact",
+      "first_stage": "union-web-1",
+      "matches": [
+        [
+          {
+            "face": 680,
+            "kind": "ring",
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 790,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      ]
+    },
+    {
+      "faces": [
+        1913,
+        1920
+      ],
+      "kind": "point_contact",
+      "first_stage": "union-web-1",
+      "matches": [
+        [
+          {
+            "face": 790,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ],
+        [
+          {
+            "face": 797,
+            "kind": "web",
+            "index": 1,
+            "backside": false
+          }
+        ]
+      ]
+    }
+  ],
+  "limitations": "Matches unordered exact coordinate triples in Float32 STL, preserving all duplicate matches; runs identify contributing operand surfaces, not original face identity or why intersection arose."
+}

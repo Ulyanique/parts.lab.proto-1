@@ -1,0 +1,3002 @@
+{
+  "sourceTopologySha256": "0fc3f7c64c0be91b84e0f678c1dccc98e2830c3aa9df911a13ba94fbf1d43f5c",
+  "seed": "0x51a7c0de",
+  "selected": [],
+  "mismatch": 0,
+  "results": [
+    {
+      "i": 0,
+      "params": {
+        "dm": 187.4815,
+        "Dw": 20.12263,
+        "Z": 6,
+        "heightLimit": 9.87207
+      },
+      "priorStatus": "both-disconnected",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 13,
+        "accepted": 13,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 26
+      },
+      "baseline": {
+        "triangles": 1618,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9962836293505364,
+        "topo": {
+          "verts": 821,
+          "tris": 1618,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 6,
+        "signedVolume": 39588.29727304545
+      },
+      "guarded": {
+        "triangles": 1618,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9962836293505364,
+        "topo": {
+          "verts": 821,
+          "tris": 1618,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 6,
+        "signedVolume": 39588.29727304545
+      }
+    },
+    {
+      "i": 1,
+      "params": {
+        "dm": 69.3418,
+        "Dw": 3.94289,
+        "Z": 22,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 14220,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9958838790579305,
+        "topo": {
+          "verts": 7110,
+          "tris": 14220,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 494.912594570212
+      },
+      "guarded": {
+        "triangles": 14220,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9958838790579305,
+        "topo": {
+          "verts": 7110,
+          "tris": 14220,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 494.912594570212
+      }
+    },
+    {
+      "i": 2,
+      "params": {
+        "dm": 137.3518,
+        "Dw": 11.99968,
+        "Z": 11,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 6814,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9962915857914084,
+        "topo": {
+          "verts": 3407,
+          "tris": 6814,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 10445.039492058138
+      },
+      "guarded": {
+        "triangles": 6814,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9962915857914084,
+        "topo": {
+          "verts": 3407,
+          "tris": 6814,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 10445.039492058138
+      }
+    },
+    {
+      "i": 3,
+      "params": {
+        "dm": 205.1433,
+        "Dw": 22.89195,
+        "Z": 17,
+        "heightLimit": 13.89589
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 11884,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960545367668695,
+        "topo": {
+          "verts": 5942,
+          "tris": 11884,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 34471.63990516288
+      },
+      "guarded": {
+        "triangles": 11884,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960545367668695,
+        "topo": {
+          "verts": 5942,
+          "tris": 11884,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 34471.63990516288
+      }
+    },
+    {
+      "i": 4,
+      "params": {
+        "dm": 254.904,
+        "Dw": 2.10628,
+        "Z": 6,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 15,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 3060,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9978158121009313,
+        "topo": {
+          "verts": 1530,
+          "tris": 3060,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 890.6345763086777
+      },
+      "guarded": {
+        "triangles": 3060,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9978158121009313,
+        "topo": {
+          "verts": 1530,
+          "tris": 3060,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 890.6345763086777
+      }
+    },
+    {
+      "i": 5,
+      "params": {
+        "dm": 178.9529,
+        "Dw": 1.58485,
+        "Z": 15,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 8,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 6464,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9806717225633863,
+        "topo": {
+          "verts": 3232,
+          "tris": 6464,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 338.5117010945864
+      },
+      "guarded": {
+        "triangles": 6464,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9806717225633863,
+        "topo": {
+          "verts": 3232,
+          "tris": 6464,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 338.5117010945864
+      }
+    },
+    {
+      "i": 6,
+      "params": {
+        "dm": 129.1427,
+        "Dw": 9.65064,
+        "Z": 19,
+        "heightLimit": 4.48892
+      },
+      "priorStatus": "both-disconnected",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 7770,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967794215654493,
+        "topo": {
+          "verts": 3923,
+          "tris": 7770,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 19,
+        "signedVolume": 4084.6356688350434
+      },
+      "guarded": {
+        "triangles": 7770,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9967794215654493,
+        "topo": {
+          "verts": 3923,
+          "tris": 7770,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 19,
+        "signedVolume": 4084.6356688350434
+      }
+    },
+    {
+      "i": 7,
+      "params": {
+        "dm": 253.0825,
+        "Dw": 20.52711,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 3584,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9978257778970676,
+        "topo": {
+          "verts": 1792,
+          "tris": 3584,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 65318.413407469176
+      },
+      "guarded": {
+        "triangles": 3584,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9978257778970676,
+        "topo": {
+          "verts": 1792,
+          "tris": 3584,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 65318.413407469176
+      }
+    },
+    {
+      "i": 8,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 249,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 17702,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9972455842042435,
+        "topo": {
+          "verts": 8851,
+          "tris": 17702,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 17606.66567491214
+      },
+      "guarded": {
+        "triangles": 17702,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9972455842042435,
+        "topo": {
+          "verts": 8851,
+          "tris": 17702,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 17606.66567491214
+      }
+    },
+    {
+      "i": 9,
+      "params": {
+        "dm": 252.2539,
+        "Dw": 27.58415,
+        "Z": 24,
+        "heightLimit": 16.14682
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 36,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 17168,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9978199045443517,
+        "topo": {
+          "verts": 8584,
+          "tris": 17168,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 34376.13738996136
+      },
+      "guarded": {
+        "triangles": 17168,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9978199045443517,
+        "topo": {
+          "verts": 8584,
+          "tris": 17168,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 34376.13738996136
+      }
+    },
+    {
+      "i": 10,
+      "params": {
+        "dm": 250.8929,
+        "Dw": 11.20482,
+        "Z": 22,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 14244,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9961632732652665,
+        "topo": {
+          "verts": 7122,
+          "tris": 14244,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 16320.174446942101
+      },
+      "guarded": {
+        "triangles": 14244,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9961632732652665,
+        "topo": {
+          "verts": 7122,
+          "tris": 14244,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 16320.174446942101
+      }
+    },
+    {
+      "i": 11,
+      "params": {
+        "dm": 27.0739,
+        "Dw": 3.72632,
+        "Z": 5,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 2514,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9974327579205006,
+        "topo": {
+          "verts": 1257,
+          "tris": 2514,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 229.76050867617914
+      },
+      "guarded": {
+        "triangles": 2514,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9974327579205006,
+        "topo": {
+          "verts": 1257,
+          "tris": 2514,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 229.76050867617914
+      }
+    },
+    {
+      "i": 12,
+      "params": {
+        "dm": 124.7073,
+        "Dw": 6.24058,
+        "Z": 11,
+        "heightLimit": 3.55067
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 5,
+        "accepted": 4,
+        "rejectedFlip": 1,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 8
+      },
+      "baseline": {
+        "triangles": 5058,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960679669973954,
+        "topo": {
+          "verts": 2529,
+          "tris": 5058,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 3015.0777924998724
+      },
+      "guarded": {
+        "triangles": 5058,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960679669973954,
+        "topo": {
+          "verts": 2529,
+          "tris": 5058,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 3015.0777924998724
+      }
+    },
+    {
+      "i": 13,
+      "params": {
+        "dm": 127.7311,
+        "Dw": 3.80133,
+        "Z": 20,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 8,
+        "accepted": 8,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 16
+      },
+      "baseline": {
+        "triangles": 12292,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960699196492323,
+        "topo": {
+          "verts": 6146,
+          "tris": 12292,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 1124.8802844851714
+      },
+      "guarded": {
+        "triangles": 12292,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960699196492323,
+        "topo": {
+          "verts": 6146,
+          "tris": 12292,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 1124.8802844851714
+      }
+    },
+    {
+      "i": 14,
+      "params": {
+        "dm": 95.4474,
+        "Dw": 11.30652,
+        "Z": 5,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 2532,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9975207304741454,
+        "topo": {
+          "verts": 1266,
+          "tris": 2532,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 7764.398194874366
+      },
+      "guarded": {
+        "triangles": 2532,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9975207304741454,
+        "topo": {
+          "verts": 1266,
+          "tris": 2532,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 7764.398194874366
+      }
+    },
+    {
+      "i": 15,
+      "params": {
+        "dm": 296.1162,
+        "Dw": 1.79391,
+        "Z": 23,
+        "heightLimit": 1.05958
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 9530,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9918447872902458,
+        "topo": {
+          "verts": 4765,
+          "tris": 9530,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 711.6766329541806
+      },
+      "guarded": {
+        "triangles": 9530,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9918447872902458,
+        "topo": {
+          "verts": 4765,
+          "tris": 9530,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 711.6766329541806
+      }
+    },
+    {
+      "i": 16,
+      "params": {
+        "dm": 178.6912,
+        "Dw": 26.32258,
+        "Z": 13,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 8908,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9969021429301913,
+        "topo": {
+          "verts": 4454,
+          "tris": 8908,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 39229.80142662229
+      },
+      "guarded": {
+        "triangles": 8908,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9969021429301913,
+        "topo": {
+          "verts": 4454,
+          "tris": 8908,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 39229.80142662229
+      }
+    },
+    {
+      "i": 17,
+      "params": {
+        "dm": 39.8782,
+        "Dw": 4.60822,
+        "Z": 20,
+        "heightLimit": 1000
+      },
+      "priorStatus": "defect",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": false,
+      "guard": {
+        "proposed": 14,
+        "accepted": 10,
+        "rejectedFlip": 4,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 20
+      },
+      "baseline": {
+        "triangles": 13794,
+        "lowDot": 4,
+        "negativeDot": 4,
+        "minDot": -1,
+        "topo": {
+          "verts": 6897,
+          "tris": 13794,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 197.23125563853773
+      },
+      "guarded": {
+        "triangles": 13794,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964760615150089,
+        "topo": {
+          "verts": 6897,
+          "tris": 13794,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 197.23125446845643
+      },
+      "surfaceDeviation": {
+        "max": 0.000001186193615876611,
+        "rms": 1.5229935876537825e-8,
+        "samples": 110352
+      }
+    },
+    {
+      "i": 18,
+      "params": {
+        "dm": 169.012,
+        "Dw": 18.39714,
+        "Z": 17,
+        "heightLimit": 9.18018
+      },
+      "priorStatus": "both-disconnected",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 9256,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960769687536362,
+        "topo": {
+          "verts": 4662,
+          "tris": 9256,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 17,
+        "signedVolume": 15338.72093704329
+      },
+      "guarded": {
+        "triangles": 9256,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9960769687536362,
+        "topo": {
+          "verts": 4662,
+          "tris": 9256,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 17,
+        "signedVolume": 15338.72093704329
+      }
+    },
+    {
+      "i": 19,
+      "params": {
+        "dm": 115.7293,
+        "Dw": 23.42327,
+        "Z": 12,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 24,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 8432,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9962271122555102,
+        "topo": {
+          "verts": 4216,
+          "tris": 8432,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 13178.433394741774
+      },
+      "guarded": {
+        "triangles": 8432,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9962271122555102,
+        "topo": {
+          "verts": 4216,
+          "tris": 8432,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 13178.433394741774
+      }
+    },
+    {
+      "i": 20,
+      "params": {
+        "dm": 224.6112,
+        "Dw": 18.54254,
+        "Z": 24,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 64,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 16096,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964028179178932,
+        "topo": {
+          "verts": 8048,
+          "tris": 16096,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 23383.74448029441
+      },
+      "guarded": {
+        "triangles": 16096,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964028179178932,
+        "topo": {
+          "verts": 8048,
+          "tris": 16096,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 23383.74448029441
+      }
+    },
+    {
+      "i": 21,
+      "params": {
+        "dm": 18.4743,
+        "Dw": 4.89808,
+        "Z": 9,
+        "heightLimit": 2.21234
+      },
+      "priorStatus": "both-disconnected",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 4042,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9962041415919889,
+        "topo": {
+          "verts": 2039,
+          "tris": 4042,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 9,
+        "signedVolume": 62.29583024073425
+      },
+      "guarded": {
+        "triangles": 4042,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9962041415919889,
+        "topo": {
+          "verts": 2039,
+          "tris": 4042,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 9,
+        "signedVolume": 62.29583024073425
+      }
+    },
+    {
+      "i": 22,
+      "params": {
+        "dm": 120.0339,
+        "Dw": 9.03514,
+        "Z": 17,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 10944,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9965317128905335,
+        "topo": {
+          "verts": 5472,
+          "tris": 10944,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 4444.029444520038
+      },
+      "guarded": {
+        "triangles": 10944,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9965317128905335,
+        "topo": {
+          "verts": 5472,
+          "tris": 10944,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 4444.029444520038
+      }
+    },
+    {
+      "i": 23,
+      "params": {
+        "dm": 232.3312,
+        "Dw": 17.70335,
+        "Z": 18,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 16,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 11532,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966378008709841,
+        "topo": {
+          "verts": 5766,
+          "tris": 11532,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 31554.698750142117
+      },
+      "guarded": {
+        "triangles": 11532,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9966378008709841,
+        "topo": {
+          "verts": 5766,
+          "tris": 11532,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 31554.698750142117
+      }
+    },
+    {
+      "i": 24,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.40864
+      },
+      "priorStatus": "both-disconnected",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": false,
+      "guard": {
+        "proposed": 26,
+        "accepted": 22,
+        "rejectedFlip": 4,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 44
+      },
+      "baseline": {
+        "triangles": 9552,
+        "lowDot": 4,
+        "negativeDot": 4,
+        "minDot": -0.9503166826595772,
+        "topo": {
+          "verts": 4812,
+          "tris": 9552,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 18,
+        "signedVolume": 98.78288750164049
+      },
+      "guarded": {
+        "triangles": 9552,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9503166322079791,
+        "topo": {
+          "verts": 4812,
+          "tris": 9552,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 18,
+        "signedVolume": 98.78288783964456
+      },
+      "surfaceDeviation": {
+        "max": 0.00006979697456494771,
+        "rms": 0.0000012710489077168445,
+        "samples": 76416
+      }
+    },
+    {
+      "i": 25,
+      "params": {
+        "dm": 274.7338,
+        "Dw": 10.39391,
+        "Z": 20,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 12304,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9961592717801604,
+        "topo": {
+          "verts": 6152,
+          "tris": 12304,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 16926.57220496318
+      },
+      "guarded": {
+        "triangles": 12304,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9961592717801604,
+        "topo": {
+          "verts": 6152,
+          "tris": 12304,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 16926.57220496318
+      }
+    },
+    {
+      "i": 26,
+      "params": {
+        "dm": 107.2936,
+        "Dw": 12.99156,
+        "Z": 15,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 8,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 4,
+        "accepted": 4,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 8
+      },
+      "baseline": {
+        "triangles": 10196,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9968947605907819,
+        "topo": {
+          "verts": 5098,
+          "tris": 10196,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 6119.406328632644
+      },
+      "guarded": {
+        "triangles": 10196,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9968947605907819,
+        "topo": {
+          "verts": 5098,
+          "tris": 10196,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 6119.406328632644
+      }
+    },
+    {
+      "i": 27,
+      "params": {
+        "dm": 158.808,
+        "Dw": 3.2605,
+        "Z": 8,
+        "heightLimit": 1.56208
+      },
+      "priorStatus": "both-disconnected",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 2008,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9794527349229118,
+        "topo": {
+          "verts": 1020,
+          "tris": 2008,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 8,
+        "signedVolume": 1027.4459330452992
+      },
+      "guarded": {
+        "triangles": 2008,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9794527349229118,
+        "topo": {
+          "verts": 1020,
+          "tris": 2008,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 8,
+        "signedVolume": 1027.4459330452992
+      }
+    },
+    {
+      "i": 28,
+      "params": {
+        "dm": 152.4082,
+        "Dw": 15.16791,
+        "Z": 13,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 8292,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997478324004901,
+        "topo": {
+          "verts": 4146,
+          "tris": 8292,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 15826.768495650953
+      },
+      "guarded": {
+        "triangles": 8292,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.997478324004901,
+        "topo": {
+          "verts": 4146,
+          "tris": 8292,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 15826.768495650953
+      }
+    },
+    {
+      "i": 29,
+      "params": {
+        "dm": 298.7745,
+        "Dw": 19.5182,
+        "Z": 22,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 14152,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996710877205059,
+        "topo": {
+          "verts": 7076,
+          "tris": 14152,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 47672.05894350431
+      },
+      "guarded": {
+        "triangles": 14152,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996710877205059,
+        "topo": {
+          "verts": 7076,
+          "tris": 14152,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 47672.05894350431
+      }
+    },
+    {
+      "i": 30,
+      "params": {
+        "dm": 247.5503,
+        "Dw": 5.52364,
+        "Z": 10,
+        "heightLimit": 2.79495
+      },
+      "priorStatus": "both-disconnected",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 3238,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9979523207073339,
+        "topo": {
+          "verts": 1639,
+          "tris": 3238,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 10,
+        "signedVolume": 4765.909830262186
+      },
+      "guarded": {
+        "triangles": 3238,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9979523207073339,
+        "topo": {
+          "verts": 1639,
+          "tris": 3238,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 10,
+        "signedVolume": 4765.909830262186
+      }
+    },
+    {
+      "i": 31,
+      "params": {
+        "dm": 230.8357,
+        "Dw": 16.80615,
+        "Z": 10,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 5554,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9969645297677452,
+        "topo": {
+          "verts": 2777,
+          "tris": 5554,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 38252.290812565865
+      },
+      "guarded": {
+        "triangles": 5554,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9969645297677452,
+        "topo": {
+          "verts": 2777,
+          "tris": 5554,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 38252.290812565865
+      }
+    },
+    {
+      "i": 32,
+      "params": {
+        "dm": 147.0644,
+        "Dw": 5.12746,
+        "Z": 15,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 8,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 7882,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996372069834462,
+        "topo": {
+          "verts": 3941,
+          "tris": 7882,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 2448.46625050414
+      },
+      "guarded": {
+        "triangles": 7882,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.996372069834462,
+        "topo": {
+          "verts": 3941,
+          "tris": 7882,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 2448.46625050414
+      }
+    },
+    {
+      "i": 33,
+      "params": {
+        "dm": 108.4102,
+        "Dw": 8.94617,
+        "Z": 22,
+        "heightLimit": 4.90477
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 14816,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9962333631306067,
+        "topo": {
+          "verts": 7408,
+          "tris": 14816,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 2705.378678988122
+      },
+      "guarded": {
+        "triangles": 14816,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9962333631306067,
+        "topo": {
+          "verts": 7408,
+          "tris": 14816,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 2705.378678988122
+      }
+    },
+    {
+      "i": 34,
+      "params": {
+        "dm": 254.5814,
+        "Dw": 23.02674,
+        "Z": 13,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 8288,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9974553513254028,
+        "topo": {
+          "verts": 4144,
+          "tris": 8288,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 64466.56010554961
+      },
+      "guarded": {
+        "triangles": 8288,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9974553513254028,
+        "topo": {
+          "verts": 4144,
+          "tris": 8288,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 64466.56010554961
+      }
+    },
+    {
+      "i": 35,
+      "params": {
+        "dm": 187.3267,
+        "Dw": 23.2886,
+        "Z": 6,
+        "heightLimit": 1000
+      },
+      "priorStatus": "defect",
+      "rawLowDot": 18,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 2960,
+        "lowDot": 2,
+        "negativeDot": 0,
+        "minDot": 0,
+        "topo": {
+          "verts": 1480,
+          "tris": 2960,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 60209.85581376861
+      },
+      "guarded": {
+        "triangles": 2960,
+        "lowDot": 2,
+        "negativeDot": 0,
+        "minDot": 0,
+        "topo": {
+          "verts": 1480,
+          "tris": 2960,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 60209.85581376861
+      }
+    },
+    {
+      "i": 36,
+      "params": {
+        "dm": 38.4605,
+        "Dw": 5.43697,
+        "Z": 20,
+        "heightLimit": 2.77368
+      },
+      "priorStatus": "both-disconnected",
+      "trialError": "Error: Сетка распалась на компоненты",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 2,
+        "accepted": 2,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 4
+      },
+      "baseline": {
+        "triangles": 13130,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9979247789279974,
+        "topo": {
+          "verts": 6605,
+          "tris": 13130,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 20,
+        "signedVolume": 110.32157086000556
+      },
+      "guarded": {
+        "triangles": 13130,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9979247789279974,
+        "topo": {
+          "verts": 6605,
+          "tris": 13130,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 20,
+        "signedVolume": 110.32157086000556
+      }
+    },
+    {
+      "i": 37,
+      "params": {
+        "dm": 108.4472,
+        "Dw": 21.6399,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 11000,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9963725642361394,
+        "topo": {
+          "verts": 5500,
+          "tris": 11000,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 7882.297372823562
+      },
+      "guarded": {
+        "triangles": 11000,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9963725642361394,
+        "topo": {
+          "verts": 5500,
+          "tris": 11000,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 7882.297372823562
+      }
+    },
+    {
+      "i": 38,
+      "params": {
+        "dm": 154.1414,
+        "Dw": 22.04775,
+        "Z": 21,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 191,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 10,
+        "accepted": 10,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 20
+      },
+      "baseline": {
+        "triangles": 16556,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9940416968033312,
+        "topo": {
+          "verts": 8278,
+          "tris": 16556,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 9341.262329721034
+      },
+      "guarded": {
+        "triangles": 16556,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9940416968033312,
+        "topo": {
+          "verts": 8278,
+          "tris": 16556,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 9341.262329721034
+      }
+    },
+    {
+      "i": 39,
+      "params": {
+        "dm": 194.9965,
+        "Dw": 18.34803,
+        "Z": 22,
+        "heightLimit": 9.6613
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 17164,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964629187349638,
+        "topo": {
+          "verts": 8538,
+          "tris": 17164,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 15796.684560821837
+      },
+      "guarded": {
+        "triangles": 17164,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964629187349638,
+        "topo": {
+          "verts": 8538,
+          "tris": 17164,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 15796.684560821837
+      }
+    },
+    {
+      "i": 40,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "priorStatus": "defect",
+      "rawLowDot": 22,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 3696,
+        "lowDot": 22,
+        "negativeDot": 0,
+        "minDot": 1.7213135380766127e-7,
+        "topo": {
+          "verts": 1848,
+          "tris": 3696,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 18502.066808796735
+      },
+      "guarded": {
+        "triangles": 3696,
+        "lowDot": 22,
+        "negativeDot": 0,
+        "minDot": 1.7213135380766127e-7,
+        "topo": {
+          "verts": 1848,
+          "tris": 3696,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 18502.066808796735
+      }
+    },
+    {
+      "i": 41,
+      "params": {
+        "dm": 249.2893,
+        "Dw": 17.23419,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 8550,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964597515746183,
+        "topo": {
+          "verts": 4275,
+          "tris": 8550,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 38814.633659571096
+      },
+      "guarded": {
+        "triangles": 8550,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964597515746183,
+        "topo": {
+          "verts": 4275,
+          "tris": 8550,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 38814.633659571096
+      }
+    },
+    {
+      "i": 42,
+      "params": {
+        "dm": 238.9836,
+        "Dw": 26.87374,
+        "Z": 21,
+        "heightLimit": 15.72721
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 6,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 14408,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964288435000641,
+        "topo": {
+          "verts": 7204,
+          "tris": 14408,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 38367.70554856061
+      },
+      "guarded": {
+        "triangles": 14408,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9964288435000641,
+        "topo": {
+          "verts": 7204,
+          "tris": 14408,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 38367.70554856061
+      }
+    },
+    {
+      "i": 43,
+      "params": {
+        "dm": 216.9294,
+        "Dw": 23.71536,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 8974,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9971915776635805,
+        "topo": {
+          "verts": 4487,
+          "tris": 8974,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 48732.579488965224
+      },
+      "guarded": {
+        "triangles": 8974,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9971915776635805,
+        "topo": {
+          "verts": 4487,
+          "tris": 8974,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 48732.579488965224
+      }
+    },
+    {
+      "i": 44,
+      "params": {
+        "dm": 292.6019,
+        "Dw": 3.46827,
+        "Z": 23,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 9528,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.986801381588127,
+        "topo": {
+          "verts": 4764,
+          "tris": 9528,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 2464.1955208183717
+      },
+      "guarded": {
+        "triangles": 9528,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.986801381588127,
+        "topo": {
+          "verts": 4764,
+          "tris": 9528,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 2464.1955208183717
+      }
+    },
+    {
+      "i": 45,
+      "params": {
+        "dm": 112.3005,
+        "Dw": 2.91581,
+        "Z": 23,
+        "heightLimit": 1.59736
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 14240,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.943498291780918,
+        "topo": {
+          "verts": 7120,
+          "tris": 14240,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 551.1799712677476
+      },
+      "guarded": {
+        "triangles": 14240,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.943498291780918,
+        "topo": {
+          "verts": 7120,
+          "tris": 14240,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 551.1799712677476
+      }
+    },
+    {
+      "i": 46,
+      "params": {
+        "dm": 205.1226,
+        "Dw": 14.14216,
+        "Z": 14,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 0,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 8650,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9958289069073684,
+        "topo": {
+          "verts": 4325,
+          "tris": 8650,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 21530.70934510579
+      },
+      "guarded": {
+        "triangles": 8650,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9958289069073684,
+        "topo": {
+          "verts": 4325,
+          "tris": 8650,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 21530.70934510579
+      }
+    },
+    {
+      "i": 47,
+      "params": {
+        "dm": 273.3229,
+        "Dw": 13.55857,
+        "Z": 24,
+        "heightLimit": 1000
+      },
+      "priorStatus": "ok",
+      "rawLowDot": 56,
+      "sameUnprotectedCopy": true,
+      "sameGuarded": true,
+      "guard": {
+        "proposed": 0,
+        "accepted": 0,
+        "rejectedFlip": 0,
+        "rejectedUndefined": 0,
+        "deletedTriangles": 0
+      },
+      "baseline": {
+        "triangles": 15664,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9963714451068069,
+        "topo": {
+          "verts": 7832,
+          "tris": 15664,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 23715.10453862204
+      },
+      "guarded": {
+        "triangles": 15664,
+        "lowDot": 0,
+        "negativeDot": 0,
+        "minDot": 0.9963714451068069,
+        "topo": {
+          "verts": 7832,
+          "tris": 15664,
+          "open": 0,
+          "multi": 0,
+          "degenerate": 0,
+          "twins": 0
+        },
+        "exact": {
+          "openDirectedEdges": 0,
+          "multiDirectedEdges": 0,
+          "repeatedVerticesTriangles": 0
+        },
+        "components": 1,
+        "signedVolume": 23715.10453862204
+      }
+    }
+  ]
+}

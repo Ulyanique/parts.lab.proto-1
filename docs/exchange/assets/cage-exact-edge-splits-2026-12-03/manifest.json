@@ -1,0 +1,50 @@
+[
+  {
+    "name": "pole-negative",
+    "variant": "short-0-exact",
+    "filename": "pole-negative-short-0-exact.stl",
+    "sha256": "62ce36d3dae2529a1cf024d9f5bb19ad0ab3467c365a169c3d4f4ba43c5a874f"
+  },
+  {
+    "name": "pole-negative",
+    "variant": "short-1-exact",
+    "filename": "pole-negative-short-1-exact.stl",
+    "sha256": "32ef5fa551a9fa262aab61bb3d3ceeb2e2451c30d1631a817052b7b845e02bc3"
+  },
+  {
+    "name": "pole-neighbor",
+    "variant": "short-0-exact",
+    "filename": "pole-neighbor-short-0-exact.stl",
+    "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+  },
+  {
+    "name": "pole-neighbor",
+    "variant": "short-1-exact",
+    "filename": "pole-neighbor-short-1-exact.stl",
+    "sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3"
+  },
+  {
+    "name": "pole-zero",
+    "variant": "short-0-exact",
+    "filename": "pole-zero-short-0-exact.stl",
+    "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9"
+  },
+  {
+    "name": "pole-zero",
+    "variant": "short-1-exact",
+    "filename": "pole-zero-short-1-exact.stl",
+    "sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9"
+  },
+  {
+    "name": "case-40",
+    "variant": "short-0-exact",
+    "filename": "case-40-short-0-exact.stl",
+    "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac"
+  },
+  {
+    "name": "case-40",
+    "variant": "short-1-exact",
+    "filename": "case-40-short-1-exact.stl",
+    "sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac"
+  }
+]

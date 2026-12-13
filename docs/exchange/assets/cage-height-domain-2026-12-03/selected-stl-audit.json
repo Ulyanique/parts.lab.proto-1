@@ -1,0 +1,95 @@
+{
+  "trimesh": "4.12.2",
+  "controls": "passed",
+  "results": [
+    {
+      "name": "24",
+      "variant": "original",
+      "vertices": 6465,
+      "faces": 12858,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 108.6269934770171,
+      "surface_components": 18,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 136832,
+      "fcl_examples": [],
+      "passes_selected_checks": false
+    },
+    {
+      "name": "24",
+      "variant": "0.52",
+      "vertices": 6887,
+      "faces": 13702,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 110.20255929242961,
+      "surface_components": 18,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 159199,
+      "fcl_examples": [],
+      "passes_selected_checks": false
+    },
+    {
+      "name": "24",
+      "variant": "0.54",
+      "vertices": 7411,
+      "faces": 14822,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 114.4351187544044,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 912,
+      "broadphase_pairs": 158992,
+      "fcl_examples": [
+        [
+          343,
+          10885
+        ],
+        [
+          343,
+          10879
+        ],
+        [
+          343,
+          10878
+        ],
+        [
+          343,
+          10886
+        ],
+        [
+          343,
+          10887
+        ]
+      ],
+      "passes_selected_checks": false
+    },
+    {
+      "name": "24",
+      "variant": "0.58",
+      "vertices": 7442,
+      "faces": 14884,
+      "watertight": true,
+      "winding_consistent": true,
+      "positive_volume": true,
+      "volume": 123.36161534706132,
+      "surface_components": 1,
+      "bad_vertex_links": 0,
+      "zero_area_faces": 0,
+      "fcl_nonadjacent_pairs": 0,
+      "broadphase_pairs": 156027,
+      "fcl_examples": [],
+      "passes_selected_checks": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "verified_witness_pairs": 13,
+  "kinds": {
+    "noncoplanar_boundary_segment": 3,
+    "point_contact": 10
+  },
+  "limitations": "Validates membership and midpoint relations, not completeness, maximality or solid-volume intersection."
+}

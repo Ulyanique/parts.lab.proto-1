@@ -1,0 +1,90 @@
+[
+  {
+    "name": "12-x1.5",
+    "params": {
+      "dm": 187.06095,
+      "Dw": 9.360869999999998,
+      "Z": 11,
+      "heightLimit": 5.326005
+    },
+    "variant": "raw",
+    "filename": "12-x1.5-raw.stl"
+  },
+  {
+    "name": "12-x1.5",
+    "params": {
+      "dm": 187.06095,
+      "Dw": 9.360869999999998,
+      "Z": 11,
+      "heightLimit": 5.326005
+    },
+    "variant": "guard90",
+    "filename": "12-x1.5-guard90.stl"
+  },
+  {
+    "name": "12-x1.5",
+    "params": {
+      "dm": 187.06095,
+      "Dw": 9.360869999999998,
+      "Z": 11,
+      "heightLimit": 5.326005
+    },
+    "variant": "guard60",
+    "filename": "12-x1.5-guard60.stl"
+  },
+  {
+    "name": "12-x1.5",
+    "params": {
+      "dm": 187.06095,
+      "Dw": 9.360869999999998,
+      "Z": 11,
+      "heightLimit": 5.326005
+    },
+    "variant": "guard30",
+    "filename": "12-x1.5-guard30.stl"
+  },
+  {
+    "name": "24-x2",
+    "params": {
+      "dm": 70.4326,
+      "Dw": 5.50256,
+      "Z": 18,
+      "heightLimit": 2.81728
+    },
+    "variant": "raw",
+    "filename": "24-x2-raw.stl"
+  },
+  {
+    "name": "24-x2",
+    "params": {
+      "dm": 70.4326,
+      "Dw": 5.50256,
+      "Z": 18,
+      "heightLimit": 2.81728
+    },
+    "variant": "guard90",
+    "filename": "24-x2-guard90.stl"
+  },
+  {
+    "name": "24-x2",
+    "params": {
+      "dm": 70.4326,
+      "Dw": 5.50256,
+      "Z": 18,
+      "heightLimit": 2.81728
+    },
+    "variant": "guard60",
+    "filename": "24-x2-guard60.stl"
+  },
+  {
+    "name": "24-x2",
+    "params": {
+      "dm": 70.4326,
+      "Dw": 5.50256,
+      "Z": 18,
+      "heightLimit": 2.81728
+    },
+    "variant": "guard30",
+    "filename": "24-x2-guard30.stl"
+  }
+]

@@ -1,0 +1,728 @@
+{
+  "caveat": "Not production; height perturbations change input geometry. Sampled deviations are not Hausdorff.",
+  "results": [
+    {
+      "i": -1,
+      "params": {},
+      "variants": [
+        {
+          "probe": "baseline",
+          "metric": {
+            "triangles": 6976,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9684615688390721,
+            "topo": {
+              "verts": 3488,
+              "tris": 6976,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 755.8312951681365
+          },
+          "bbox": {
+            "min": [
+              -17.781940460205078,
+              -17.781940460205078,
+              -2.3814001083374023
+            ],
+            "max": [
+              17.781940460205078,
+              17.781940460205078,
+              4.604040145874023
+            ]
+          }
+        },
+        {
+          "probe": "top-aligned",
+          "metric": {
+            "triangles": 6992,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9918273533390808,
+            "topo": {
+              "verts": 3496,
+              "tris": 6992,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 755.8313029822713
+          },
+          "bbox": {
+            "min": [
+              -17.781940460205078,
+              -17.781940460205078,
+              -2.3814001083374023
+            ],
+            "max": [
+              17.781940460205078,
+              17.781940460205078,
+              4.604040145874023
+            ]
+          }
+        },
+        {
+          "probe": "bottom-up",
+          "metric": {
+            "triangles": 7024,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9684615688390721,
+            "topo": {
+              "verts": 3512,
+              "tris": 7024,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 755.828369218155
+          },
+          "bbox": {
+            "min": [
+              -17.781940460205078,
+              -17.781940460205078,
+              -2.3814001083374023
+            ],
+            "max": [
+              17.781940460205078,
+              17.781940460205078,
+              4.604040145874023
+            ]
+          }
+        },
+        {
+          "probe": "bottom-down",
+          "metric": {
+            "triangles": 6912,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9684615688390721,
+            "topo": {
+              "verts": 3456,
+              "tris": 6912,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 755.9174241035208
+          },
+          "bbox": {
+            "min": [
+              -17.781940460205078,
+              -17.781940460205078,
+              -2.382399797439575
+            ],
+            "max": [
+              17.781940460205078,
+              17.781940460205078,
+              4.604040145874023
+            ]
+          }
+        }
+      ],
+      "deviations": [
+        {
+          "probe": "top-aligned",
+          "sample": {
+            "max": 4.76837158203125e-7,
+            "rms": 3.967280359247943e-8,
+            "samples": 2048
+          }
+        },
+        {
+          "probe": "bottom-up",
+          "sample": {
+            "max": 0.0010001659393301596,
+            "rms": 0.00007830236977746823,
+            "samples": 2048
+          }
+        },
+        {
+          "probe": "bottom-down",
+          "sample": {
+            "max": 0.0009999275207517773,
+            "rms": 0.00010043163654371649,
+            "samples": 2048
+          }
+        }
+      ]
+    },
+    {
+      "i": 8,
+      "params": {
+        "dm": 202.9013,
+        "Dw": 26.91468,
+        "Z": 23,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "probe": "baseline",
+          "metric": {
+            "triangles": 18216,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967524961447275,
+            "topo": {
+              "verts": 9108,
+              "tris": 18216,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 19155.64990139469
+          },
+          "bbox": {
+            "min": [
+              -104.9495620727539,
+              -104.9495620727539,
+              -8.074403762817383
+            ],
+            "max": [
+              104.9495620727539,
+              104.9495620727539,
+              15.610514640808105
+            ]
+          }
+        },
+        {
+          "probe": "top-aligned",
+          "metric": {
+            "triangles": 18260,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967524961447275,
+            "topo": {
+              "verts": 9130,
+              "tris": 18260,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 19155.650258045804
+          },
+          "bbox": {
+            "min": [
+              -104.9495620727539,
+              -104.9495620727539,
+              -8.074403762817383
+            ],
+            "max": [
+              104.9495620727539,
+              104.9495620727539,
+              15.610514640808105
+            ]
+          }
+        },
+        {
+          "probe": "bottom-up",
+          "metric": {
+            "triangles": 18390,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967524961447275,
+            "topo": {
+              "verts": 9195,
+              "tris": 18390,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 19155.644102480343
+          },
+          "bbox": {
+            "min": [
+              -104.9495620727539,
+              -104.9495620727539,
+              -8.074403762817383
+            ],
+            "max": [
+              104.9495620727539,
+              104.9495620727539,
+              15.610514640808105
+            ]
+          }
+        },
+        {
+          "probe": "bottom-down",
+          "metric": {
+            "triangles": 18320,
+            "lowDot": 0,
+            "negativeDot": 0,
+            "minDot": 0.9967524961447275,
+            "topo": {
+              "verts": 9160,
+              "tris": 18320,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 19156.292649475254
+          },
+          "bbox": {
+            "min": [
+              -104.9495620727539,
+              -104.9495620727539,
+              -8.075404167175293
+            ],
+            "max": [
+              104.9495620727539,
+              104.9495620727539,
+              15.610514640808105
+            ]
+          }
+        }
+      ],
+      "deviations": [
+        {
+          "probe": "top-aligned",
+          "sample": {
+            "max": 9.5367431640625e-7,
+            "rms": 9.33938132167878e-8,
+            "samples": 2048
+          }
+        },
+        {
+          "probe": "bottom-up",
+          "sample": {
+            "max": 0.001225700060239574,
+            "rms": 0.00006607181955056628,
+            "samples": 2048
+          }
+        },
+        {
+          "probe": "bottom-down",
+          "sample": {
+            "max": 0.0012251716276571094,
+            "rms": 0.0001760208043719288,
+            "samples": 2048
+          }
+        }
+      ]
+    },
+    {
+      "i": 24,
+      "params": {
+        "dm": 35.2163,
+        "Dw": 2.75128,
+        "Z": 18,
+        "heightLimit": 1.40864
+      },
+      "variants": [
+        {
+          "probe": "baseline",
+          "metric": {
+            "triangles": 12858,
+            "lowDot": 2,
+            "negativeDot": 2,
+            "minDot": -0.9503166826595772,
+            "topo": {
+              "verts": 6465,
+              "tris": 12858,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 18,
+            "signedVolume": 108.62699347701857
+          },
+          "error": "Сетка распалась на компоненты",
+          "bbox": {
+            "min": [
+              -17.987653732299805,
+              -17.965816497802734,
+              -0.8253840208053589
+            ],
+            "max": [
+              17.987653732299805,
+              17.965816497802734,
+              1.4086400270462036
+            ]
+          }
+        },
+        {
+          "probe": "top-aligned",
+          "metric": {
+            "triangles": 12858,
+            "lowDot": 2,
+            "negativeDot": 2,
+            "minDot": -0.9503166826595772,
+            "topo": {
+              "verts": 6465,
+              "tris": 12858,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 18,
+            "signedVolume": 108.62699347701857
+          },
+          "error": "Сетка распалась на компоненты",
+          "bbox": {
+            "min": [
+              -17.987653732299805,
+              -17.965816497802734,
+              -0.8253840208053589
+            ],
+            "max": [
+              17.987653732299805,
+              17.965816497802734,
+              1.4086400270462036
+            ]
+          }
+        },
+        {
+          "probe": "bottom-up",
+          "metric": {
+            "triangles": 12920,
+            "lowDot": 2,
+            "negativeDot": 2,
+            "minDot": -0.9503166826595772,
+            "topo": {
+              "verts": 6496,
+              "tris": 12920,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 18,
+            "signedVolume": 108.62496369227125
+          },
+          "error": "Сетка распалась на компоненты",
+          "bbox": {
+            "min": [
+              -17.987653732299805,
+              -17.965816497802734,
+              -0.8253840208053589
+            ],
+            "max": [
+              17.987653732299805,
+              17.965816497802734,
+              1.4086400270462036
+            ]
+          }
+        },
+        {
+          "probe": "bottom-down",
+          "metric": {
+            "triangles": 12848,
+            "lowDot": 2,
+            "negativeDot": 2,
+            "minDot": -0.9503166826595772,
+            "topo": {
+              "verts": 6460,
+              "tris": 12848,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 18,
+            "signedVolume": 108.67070844864367
+          },
+          "error": "Сетка распалась на компоненты",
+          "bbox": {
+            "min": [
+              -17.987653732299805,
+              -17.965816497802734,
+              -0.8263840079307556
+            ],
+            "max": [
+              17.987653732299805,
+              17.965816497802734,
+              1.4086400270462036
+            ]
+          }
+        }
+      ],
+      "deviations": [
+        {
+          "probe": "top-aligned",
+          "sample": {
+            "max": 4.5670638632634024e-12,
+            "rms": 1.4368930876920604e-13,
+            "samples": 2048
+          }
+        },
+        {
+          "probe": "bottom-up",
+          "sample": {
+            "max": 0.0009999871253967285,
+            "rms": 0.00006948693923715132,
+            "samples": 2048
+          }
+        },
+        {
+          "probe": "bottom-down",
+          "sample": {
+            "max": 0.0009999871253967285,
+            "rms": 0.00006421182032729676,
+            "samples": 2048
+          }
+        }
+      ]
+    },
+    {
+      "i": 40,
+      "params": {
+        "dm": 258.0513,
+        "Dw": 10.08268,
+        "Z": 8,
+        "heightLimit": 1000
+      },
+      "variants": [
+        {
+          "probe": "baseline",
+          "metric": {
+            "triangles": 6932,
+            "lowDot": 29,
+            "negativeDot": 1,
+            "minDot": -1,
+            "topo": {
+              "verts": 3466,
+              "tris": 6932,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 27930.213059790698
+          },
+          "bbox": {
+            "min": [
+              -137.87579345703125,
+              -137.87579345703125,
+              -3.02480411529541
+            ],
+            "max": [
+              137.87579345703125,
+              137.87579345703125,
+              5.847954750061035
+            ]
+          }
+        },
+        {
+          "probe": "top-aligned",
+          "metric": {
+            "triangles": 7028,
+            "lowDot": 5,
+            "negativeDot": 1,
+            "minDot": -1,
+            "topo": {
+              "verts": 3514,
+              "tris": 7028,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 27930.21238576234
+          },
+          "bbox": {
+            "min": [
+              -137.87579345703125,
+              -137.87579345703125,
+              -3.02480411529541
+            ],
+            "max": [
+              137.87579345703125,
+              137.87579345703125,
+              5.847954273223877
+            ]
+          }
+        },
+        {
+          "probe": "bottom-up",
+          "metric": {
+            "triangles": 7040,
+            "lowDot": 24,
+            "negativeDot": 0,
+            "minDot": 1.7213135380766127e-7,
+            "topo": {
+              "verts": 3520,
+              "tris": 7040,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 27929.009019269306
+          },
+          "bbox": {
+            "min": [
+              -137.87579345703125,
+              -137.87579345703125,
+              -3.02480411529541
+            ],
+            "max": [
+              137.87579345703125,
+              137.87579345703125,
+              5.847954750061035
+            ]
+          }
+        },
+        {
+          "probe": "bottom-down",
+          "metric": {
+            "triangles": 6848,
+            "lowDot": 40,
+            "negativeDot": 0,
+            "minDot": 1.7213135380766127e-7,
+            "topo": {
+              "verts": 3424,
+              "tris": 6848,
+              "open": 0,
+              "multi": 0,
+              "degenerate": 0,
+              "twins": 0
+            },
+            "exact": {
+              "openDirectedEdges": 0,
+              "multiDirectedEdges": 0,
+              "repeatedVerticesTriangles": 0
+            },
+            "components": 1,
+            "signedVolume": 27932.12668522004
+          },
+          "bbox": {
+            "min": [
+              -137.87579345703125,
+              -137.87579345703125,
+              -3.025804042816162
+            ],
+            "max": [
+              137.87579345703125,
+              137.87579345703125,
+              5.847954750061035
+            ]
+          }
+        }
+      ],
+      "deviations": [
+        {
+          "probe": "top-aligned",
+          "sample": {
+            "max": 0.000001750228716637452,
+            "rms": 5.930531937265158e-8,
+            "samples": 2048
+          }
+        },
+        {
+          "probe": "bottom-up",
+          "sample": {
+            "max": 0.0009999275207519531,
+            "rms": 0.0000988140762117284,
+            "samples": 2048
+          }
+        },
+        {
+          "probe": "bottom-down",
+          "sample": {
+            "max": 0.0009999275207519531,
+            "rms": 0.00008990328148715468,
+            "samples": 2048
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "baseline": {
+    "comparison": {
+      "identical_coordinate_faces_present_in_raw": 18,
+      "involved_distinct_faces": 18,
+      "missing_repaired_face_ids": [],
+      "note": "Identical coordinate triples occur in raw STL; orientation, original face identity and internal CSG precision are not inferred.",
+      "raw_stl_sha256": "74d49c4f0804f2aa222483d592defb2712bda1abbef89424bc0892828024ee2c"
+    },
+    "raw_faces": 6942,
+    "raw_zero_area_faces": 10
+  },
+  "top-aligned": {
+    "comparison": {
+      "identical_coordinate_faces_present_in_raw": 18,
+      "involved_distinct_faces": 18,
+      "missing_repaired_face_ids": [],
+      "note": "Identical coordinate triples occur in raw STL; orientation, original face identity and internal CSG precision are not inferred.",
+      "raw_stl_sha256": "7d16bddb02a51b36358a3338111d46e98c0f834352659c7d524483bbb1891986"
+    },
+    "raw_faces": 7038,
+    "raw_zero_area_faces": 10
+  },
+  "bottom-up": {
+    "comparison": {
+      "identical_coordinate_faces_present_in_raw": 0,
+      "involved_distinct_faces": 0,
+      "missing_repaired_face_ids": [],
+      "note": "Identical coordinate triples occur in raw STL; orientation, original face identity and internal CSG precision are not inferred.",
+      "raw_stl_sha256": "6e988fded3944c61843159ca6a21c16d1a28c19dce622a412e6605bdaa2533fd"
+    },
+    "raw_faces": 7040,
+    "raw_zero_area_faces": 0
+  },
+  "bottom-down": {
+    "comparison": {
+      "identical_coordinate_faces_present_in_raw": 0,
+      "involved_distinct_faces": 0,
+      "missing_repaired_face_ids": [],
+      "note": "Identical coordinate triples occur in raw STL; orientation, original face identity and internal CSG precision are not inferred.",
+      "raw_stl_sha256": "522593fef1897405fd6ec87438ba566e833dd5494005219afd4f9a679e15f55f"
+    },
+    "raw_faces": 6848,
+    "raw_zero_area_faces": 0
+  }
+}
