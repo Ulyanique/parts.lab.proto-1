@@ -1,0 +1,301 @@
+{
+  "results_sha256": "a4e5f54f1a72fa424fde6e7cb28f3b2f32938516db9af9a90f553f4c32606392",
+  "verified_visits": 205,
+  "rows": [
+    {
+      "id": "pole-negative",
+      "short_edge_scale": 0,
+      "source_sha256": "62ce36d3dae2529a1cf024d9f5bb19ad0ab3467c365a169c3d4f4ba43c5a874f",
+      "stats": {
+        "candidateVisits": 166,
+        "acceptedVisits": 0,
+        "rejectedVisits": 166
+      },
+      "same_buffers_as_off": true,
+      "same_buffers_as_baseline": false,
+      "edge_components": 1,
+      "vertex_components": 1,
+      "open_directed_edges": 7,
+      "multi_directed_edges": 6,
+      "bad_vertex_links": 10,
+      "watertight": false,
+      "zero_area_faces": 0,
+      "fcl_pairs": 19,
+      "prior_exact_pairs": 19,
+      "prior_exact_classifications": {
+        "coplanar_area_overlap": 4,
+        "noncoplanar_boundary_segment": 4,
+        "point_contact": 11
+      },
+      "prior_exact_audit_index": 0,
+      "baseline_fcl_pairs": 66,
+      "baseline_exact_classifications": {
+        "coplanar_area_overlap": 2,
+        "noncoplanar_boundary_segment": 8,
+        "noncoplanar_interior_segment": 1,
+        "point_contact": 55
+      },
+      "low_dot": 48,
+      "surface_deviation": {
+        "max": 4.080958302520939e-05,
+        "rms": 6.563928814373152e-07,
+        "samples": 8192,
+        "exactBuffers": false
+      }
+    },
+    {
+      "id": "pole-negative",
+      "short_edge_scale": 1,
+      "source_sha256": "32ef5fa551a9fa262aab61bb3d3ceeb2e2451c30d1631a817052b7b845e02bc3",
+      "stats": {
+        "candidateVisits": 39,
+        "acceptedVisits": 0,
+        "rejectedVisits": 39
+      },
+      "same_buffers_as_off": true,
+      "same_buffers_as_baseline": false,
+      "edge_components": 1,
+      "vertex_components": 1,
+      "open_directed_edges": 0,
+      "multi_directed_edges": 10,
+      "bad_vertex_links": 9,
+      "watertight": false,
+      "zero_area_faces": 0,
+      "fcl_pairs": 109,
+      "prior_exact_pairs": 109,
+      "prior_exact_classifications": {
+        "coplanar_area_overlap": 10,
+        "noncoplanar_boundary_segment": 11,
+        "point_contact": 88
+      },
+      "prior_exact_audit_index": 3,
+      "baseline_fcl_pairs": 66,
+      "baseline_exact_classifications": {
+        "coplanar_area_overlap": 2,
+        "noncoplanar_boundary_segment": 8,
+        "noncoplanar_interior_segment": 1,
+        "point_contact": 55
+      },
+      "low_dot": 44,
+      "surface_deviation": {
+        "max": 3.0890359782640196e-06,
+        "rms": 3.59754918349677e-08,
+        "samples": 8192,
+        "exactBuffers": false
+      }
+    },
+    {
+      "id": "pole-neighbor",
+      "short_edge_scale": 0,
+      "source_sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "stats": {
+        "candidateVisits": 0,
+        "acceptedVisits": 0,
+        "rejectedVisits": 0
+      },
+      "same_buffers_as_off": true,
+      "same_buffers_as_baseline": true,
+      "edge_components": 1,
+      "vertex_components": 1,
+      "open_directed_edges": 0,
+      "multi_directed_edges": 0,
+      "bad_vertex_links": 18,
+      "watertight": true,
+      "zero_area_faces": 0,
+      "fcl_pairs": 0,
+      "prior_exact_pairs": 0,
+      "prior_exact_classifications": {},
+      "prior_exact_audit_index": 6,
+      "baseline_fcl_pairs": 0,
+      "baseline_exact_classifications": {},
+      "low_dot": 0,
+      "surface_deviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-neighbor",
+      "short_edge_scale": 1,
+      "source_sha256": "806e3dfd22161ad31fcfc7d786a376dc3418fd7e4e170fa391a7f130fd5f5ae3",
+      "stats": {
+        "candidateVisits": 0,
+        "acceptedVisits": 0,
+        "rejectedVisits": 0
+      },
+      "same_buffers_as_off": true,
+      "same_buffers_as_baseline": true,
+      "edge_components": 1,
+      "vertex_components": 1,
+      "open_directed_edges": 0,
+      "multi_directed_edges": 0,
+      "bad_vertex_links": 18,
+      "watertight": true,
+      "zero_area_faces": 0,
+      "fcl_pairs": 0,
+      "prior_exact_pairs": 0,
+      "prior_exact_classifications": {},
+      "prior_exact_audit_index": 6,
+      "baseline_fcl_pairs": 0,
+      "baseline_exact_classifications": {},
+      "low_dot": 0,
+      "surface_deviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-zero",
+      "short_edge_scale": 0,
+      "source_sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "stats": {
+        "candidateVisits": 0,
+        "acceptedVisits": 0,
+        "rejectedVisits": 0
+      },
+      "same_buffers_as_off": true,
+      "same_buffers_as_baseline": true,
+      "edge_components": 1,
+      "vertex_components": 1,
+      "open_directed_edges": 0,
+      "multi_directed_edges": 0,
+      "bad_vertex_links": 0,
+      "watertight": true,
+      "zero_area_faces": 0,
+      "fcl_pairs": 912,
+      "prior_exact_pairs": 912,
+      "prior_exact_classifications": {
+        "point_contact": 912
+      },
+      "prior_exact_audit_index": 7,
+      "baseline_fcl_pairs": 912,
+      "baseline_exact_classifications": {
+        "point_contact": 912
+      },
+      "low_dot": 0,
+      "surface_deviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "pole-zero",
+      "short_edge_scale": 1,
+      "source_sha256": "474a0d3fa892da195ace29c5f7f782ea96333e0bc8994105279651ba78d085a9",
+      "stats": {
+        "candidateVisits": 0,
+        "acceptedVisits": 0,
+        "rejectedVisits": 0
+      },
+      "same_buffers_as_off": true,
+      "same_buffers_as_baseline": true,
+      "edge_components": 1,
+      "vertex_components": 1,
+      "open_directed_edges": 0,
+      "multi_directed_edges": 0,
+      "bad_vertex_links": 0,
+      "watertight": true,
+      "zero_area_faces": 0,
+      "fcl_pairs": 912,
+      "prior_exact_pairs": 912,
+      "prior_exact_classifications": {
+        "point_contact": 912
+      },
+      "prior_exact_audit_index": 7,
+      "baseline_fcl_pairs": 912,
+      "baseline_exact_classifications": {
+        "point_contact": 912
+      },
+      "low_dot": 0,
+      "surface_deviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "case-40",
+      "short_edge_scale": 0,
+      "source_sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "stats": {
+        "candidateVisits": 0,
+        "acceptedVisits": 0,
+        "rejectedVisits": 0
+      },
+      "same_buffers_as_off": true,
+      "same_buffers_as_baseline": true,
+      "edge_components": 1,
+      "vertex_components": 1,
+      "open_directed_edges": 0,
+      "multi_directed_edges": 0,
+      "bad_vertex_links": 0,
+      "watertight": true,
+      "zero_area_faces": 0,
+      "fcl_pairs": 13,
+      "prior_exact_pairs": 13,
+      "prior_exact_classifications": {
+        "noncoplanar_boundary_segment": 3,
+        "point_contact": 10
+      },
+      "prior_exact_audit_index": 8,
+      "baseline_fcl_pairs": 13,
+      "baseline_exact_classifications": {
+        "noncoplanar_boundary_segment": 3,
+        "point_contact": 10
+      },
+      "low_dot": 29,
+      "surface_deviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    },
+    {
+      "id": "case-40",
+      "short_edge_scale": 1,
+      "source_sha256": "8aabfc143acd5b4c521f0138a63c9b05a4ac5959993c458b9fce164546ea1cac",
+      "stats": {
+        "candidateVisits": 0,
+        "acceptedVisits": 0,
+        "rejectedVisits": 0
+      },
+      "same_buffers_as_off": true,
+      "same_buffers_as_baseline": true,
+      "edge_components": 1,
+      "vertex_components": 1,
+      "open_directed_edges": 0,
+      "multi_directed_edges": 0,
+      "bad_vertex_links": 0,
+      "watertight": true,
+      "zero_area_faces": 0,
+      "fcl_pairs": 13,
+      "prior_exact_pairs": 13,
+      "prior_exact_classifications": {
+        "noncoplanar_boundary_segment": 3,
+        "point_contact": 10
+      },
+      "prior_exact_audit_index": 8,
+      "baseline_fcl_pairs": 13,
+      "baseline_exact_classifications": {
+        "noncoplanar_boundary_segment": 3,
+        "point_contact": 10
+      },
+      "low_dot": 29,
+      "surface_deviation": {
+        "max": 0,
+        "rms": 0,
+        "samples": 0,
+        "exactBuffers": true
+      }
+    }
+  ],
+  "limitations": "Exact collinearity only for visited candidates already passing the ordinary numerical proximity and interior tests. Repeated visits are not distinct points. Surface contacts exclude shared vertices; no volume or mechanical-suitability conclusion."
+}

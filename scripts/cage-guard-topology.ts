@@ -2,6 +2,7 @@
  * Снимок оригинала SHA-256 0fc3f7c64c0be91b84e0f678c1dccc98e2830c3aa9df911a13ba94fbf1d43f5c. */
 import * as THREE from "three";
 import { faceChangeRejection, type GuardRejection } from "./cage-guard-criterion";
+import { collinearFloat32 } from "./cage-exact-collinear";
 
 /**
  * Топология треугольной сетки: сварка вершин по позиции и ремонт T-стыков.
@@ -82,7 +83,8 @@ export type GuardObserver = (event: GuardRejectionEvent) => void;
 // Отдельные Float32-снимки для изучения копии ремонта; observer вызывается синхронно.
 export type RepairStageObserver = (stage: string, geometry: THREE.BufferGeometry, sourceTriangles?: readonly number[], parentTriangles?: readonly number[]) => void;
 /** Только для эксперимента: доли штатных расстояний; остальные допуски не меняются. */
-export interface RepairToleranceStudy { shortEdgeScale?: number; splitSearchScale?: number }
+export interface ExactSplitStats { candidateVisits: number; acceptedVisits: number; rejectedVisits: number }
+export interface RepairToleranceStudy { shortEdgeScale?: number; splitSearchScale?: number; exactSplitOnly?: boolean; exactSplitStats?: ExactSplitStats; exactSplitObserver?: (a: number[], b: number[], p: number[], accepted: boolean) => void }
 
 function weld(geo: THREE.BufferGeometry, eps: number, guard?: GuardStats, minFaceCos = 0, observer?: GuardObserver, observeStage?: RepairStageObserver, shortEdgeScale = 1): Welded {
   const pos = geo.getAttribute("position");
@@ -326,6 +328,11 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?
   const shortEdgeScale = study?.shortEdgeScale ?? 1, splitSearchScale = study?.splitSearchScale ?? 1;
   if (![shortEdgeScale, splitSearchScale].every(x => Number.isFinite(x) && x >= 0 && x <= 1)) throw new Error("Недопустимый исследовательский масштаб допуска");
   const splitSearchEps = ON_EDGE_EPS * splitSearchScale;
+  if (study?.exactSplitOnly) {
+    const p = geo.getAttribute("position");
+    for (let i = 0; i < p.count; i++) for (const x of [p.getX(i), p.getY(i), p.getZ(i)])
+      if (!Number.isFinite(x) || Math.fround(x) !== x) throw new Error("Для точного исследования нужны координаты Float32");
+  }
   const nor = geo.getAttribute("normal");
   const { W, rep, tris, corners, X, Y, Z } = weld(geo, eps, guard, minFaceCos, observer, observeStage, shortEdgeScale);
   const T = tris.length / 3;
@@ -383,7 +390,16 @@ export function repairGeometry(geo: THREE.BufferGeometry, eps = WELD_EPS, guard?
               const t = ((X[j] - ax) * dx + (Y[j] - ay) * dy + (Z[j] - az) * dz) / L2;
               if (t <= 0 || t >= 1) continue;
               const qx = ax + t * dx - X[j], qy = ay + t * dy - Y[j], qz = az + t * dz - Z[j];
-              if (qx * qx + qy * qy + qz * qz < splitSearchEps * splitSearchEps) out.push({ v, t });
+              if (qx * qx + qy * qy + qz * qz < splitSearchEps * splitSearchEps) {
+                if (study?.exactSplitOnly) {
+                  const stats = study.exactSplitStats; if (stats) stats.candidateVisits++;
+                  const exact = collinearFloat32([ax, ay, az], [X[ib], Y[ib], Z[ib]], [X[j], Y[j], Z[j]]);
+                  study.exactSplitObserver?.([ax, ay, az], [X[ib], Y[ib], Z[ib]], [X[j], Y[j], Z[j]], exact);
+                  if (stats) { if (exact) stats.acceptedVisits++; else stats.rejectedVisits++; }
+                  if (!exact) continue;
+                }
+                out.push({ v, t });
+              }
             }
           }
     }

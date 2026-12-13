@@ -1,0 +1,49 @@
+{
+  "verified_examples": 205,
+  "types": {
+    "rejected": 205
+  },
+  "by_variant": [
+    {
+      "id": "pole-negative",
+      "shortEdgeScale": 0,
+      "sample_count": 166
+    },
+    {
+      "id": "pole-negative",
+      "shortEdgeScale": 1,
+      "sample_count": 39
+    },
+    {
+      "id": "pole-neighbor",
+      "shortEdgeScale": 0,
+      "sample_count": 0
+    },
+    {
+      "id": "pole-neighbor",
+      "shortEdgeScale": 1,
+      "sample_count": 0
+    },
+    {
+      "id": "pole-zero",
+      "shortEdgeScale": 0,
+      "sample_count": 0
+    },
+    {
+      "id": "pole-zero",
+      "shortEdgeScale": 1,
+      "sample_count": 0
+    },
+    {
+      "id": "case-40",
+      "shortEdgeScale": 0,
+      "sample_count": 0
+    },
+    {
+      "id": "case-40",
+      "shortEdgeScale": 1,
+      "sample_count": 0
+    }
+  ],
+  "limitations": "Checks all recorded visits, not completeness of candidate enumeration or all downstream topology. Visits can repeat the same geometry."
+}
